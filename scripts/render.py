@@ -60,10 +60,10 @@ def legend(lang: str = "en") -> str:
     if lang == "id":
         return ("> 💰 Bounty berbayar · 🛡️ *Safe harbor* tertulis · 🏆 Hall of Fame · 📜 Sertifikat · "
                 "🏅 Kredit publik · ✉️ Surat apresiasi · 🎁 Suvenir · 🔒 Terbatas/khusus undangan · 📩 Pasif saja\n"
-                "> *Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia — selalu periksa kebijakan resmi.*")
+                "> *Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*")
     return ("> 💰 Monetary bounty · 🛡️ Safe harbor (as stated) · 🏆 Hall of Fame · 📜 Certificate · "
             "🏅 Public credit · ✉️ Appreciation letter · 🎁 Swag · 🔒 Restricted / invite-only · 📩 Passive only\n"
-            "> *Absence of an icon does not prove a feature is unavailable — always check the official policy.*")
+            "> *Absence of an icon does not prove a feature is unavailable; always check the official policy.*")
 
 
 def _details_block(detail_lines: list[str], lang: str, indent: str = "  ") -> list[str]:

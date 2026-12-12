@@ -5,7 +5,7 @@
 **5 VDP & bounty aktif** · **8 kontak pasif** · [Pemerintah pusat (4)](#pemerintah-pusat-4) · [Perusahaan & platform (8)](#perusahaan--platform-8) · [Universitas & institusi (1)](#universitas--institusi-1)
 
 > 💰 Bounty berbayar · 🛡️ *Safe harbor* tertulis · 🏆 Hall of Fame · 📜 Sertifikat · 🏅 Kredit publik · ✉️ Surat apresiasi · 🎁 Suvenir · 🔒 Terbatas/khusus undangan · 📩 Pasif saja
-> *Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia — selalu periksa kebijakan resmi.*
+> *Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
 
 ## Pemerintah pusat (4)
 

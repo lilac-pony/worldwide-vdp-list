@@ -5,7 +5,7 @@
 **44 active VDPs/bounties** · **28 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (30)](#subnational-governments-30) · [Companies & platforms (30)](#companies--platforms-30) · [Universities & institutions (10)](#universities--institutions-10)
 
 > 💰 Monetary bounty · 🛡️ Safe harbor (as stated) · 🏆 Hall of Fame · 📜 Certificate · 🏅 Public credit · ✉️ Appreciation letter · 🎁 Swag · 🔒 Restricted / invite-only · 📩 Passive only
-> *Absence of an icon does not prove a feature is unavailable — always check the official policy.*
+> *Absence of an icon does not prove a feature is unavailable; always check the official policy.*
 
 ## National government (2)
 

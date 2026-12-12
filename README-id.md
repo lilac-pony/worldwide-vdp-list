@@ -20,217 +20,217 @@
 <details>
 <summary><strong>Program Self-hosted (3.077)</strong></summary>
 
-- [Program Global & Lintas Negara](directory/self-hosted/id/global.md) — 641 aktif · 26 pasif
+- [Program Global & Lintas Negara](directory/self-hosted/id/global.md) · 641 aktif · 26 pasif
 
 **Sorotan:** [Amerika Serikat](directory/self-hosted/id/United-States.md) · [Belanda](directory/self-hosted/id/Netherlands.md) · [Inggris](directory/self-hosted/id/United-Kingdom.md) · [Indonesia](directory/self-hosted/id/Indonesia.md) · [India](directory/self-hosted/id/India.md)
 
 <details>
 <summary><strong>Jelajahi per Negara (173)</strong></summary>
 
-- [Albania](directory/self-hosted/id/Albania.md) — 2 pasif
-- [Aljazair](directory/self-hosted/id/Algeria.md) — 1 aktif · 5 pasif
-- [Andorra](directory/self-hosted/id/Andorra.md) — 1 aktif · 1 pasif
-- [Antigua dan Barbuda](directory/self-hosted/id/Antigua-and-Barbuda.md) — 1 pasif
-- [Argentina](directory/self-hosted/id/Argentina.md) — 6 aktif · 16 pasif
-- [Armenia](directory/self-hosted/id/Armenia.md) — 3 pasif
-- [Australia](directory/self-hosted/id/Australia.md) — 39 aktif · 23 pasif
-- [Austria](directory/self-hosted/id/Austria.md) — 5 aktif · 10 pasif
-- [Azerbaijan](directory/self-hosted/id/Azerbaijan.md) — 3 aktif · 3 pasif
-- [Bahamas](directory/self-hosted/id/Bahamas.md) — 1 aktif · 1 pasif
-- [Bahrain](directory/self-hosted/id/Bahrain.md) — 2 aktif · 1 pasif
-- [Bangladesh](directory/self-hosted/id/Bangladesh.md) — 13 aktif · 9 pasif
-- [Barbados](directory/self-hosted/id/Barbados.md) — 4 pasif
-- [Belgia](directory/self-hosted/id/Belgium.md) — 13 aktif · 3 pasif
-- [Belize](directory/self-hosted/id/Belize.md) — 1 aktif
-- [Benin](directory/self-hosted/id/Benin.md) — 3 pasif
-- [Bhutan](directory/self-hosted/id/Bhutan.md) — 1 aktif · 1 pasif
-- [Bolivia](directory/self-hosted/id/Bolivia.md) — 2 aktif · 1 pasif
-- [Bosnia dan Herzegovina](directory/self-hosted/id/Bosnia-and-Herzegovina.md) — 1 pasif
-- [Botswana](directory/self-hosted/id/Botswana.md) — 3 pasif
-- [Brasil](directory/self-hosted/id/Brazil.md) — 6 aktif · 39 pasif
-- [Brunei](directory/self-hosted/id/Brunei.md) — 1 aktif · 1 pasif
-- [Bulgaria](directory/self-hosted/id/Bulgaria.md) — 2 aktif · 1 pasif
-- [Burkina Faso](directory/self-hosted/id/Burkina-Faso.md) — 1 pasif
-- [Tanjung Verde](directory/self-hosted/id/Cabo-Verde.md) — 2 pasif
-- [Kamboja](directory/self-hosted/id/Cambodia.md) — 1 aktif · 1 pasif
-- [Kamerun](directory/self-hosted/id/Cameroon.md) — 3 pasif
-- [Kanada](directory/self-hosted/id/Canada.md) — 18 aktif · 8 pasif
-- [Chad](directory/self-hosted/id/Chad.md) — 1 pasif
-- [Chili](directory/self-hosted/id/Chile.md) — 3 aktif · 6 pasif
-- [Tiongkok](directory/self-hosted/id/China.md) — 5 aktif · 4 pasif
-- [Kolombia](directory/self-hosted/id/Colombia.md) — 2 aktif · 6 pasif
-- [Komoro](directory/self-hosted/id/Comoros.md) — 1 pasif
-- [Kepulauan Cook](directory/self-hosted/id/Cook-Islands.md) — 1 pasif
-- [Kosta Rika](directory/self-hosted/id/Costa-Rica.md) — 3 pasif
-- [Kroasia](directory/self-hosted/id/Croatia.md) — 2 aktif · 2 pasif
-- [Kuba](directory/self-hosted/id/Cuba.md) — 1 pasif
-- [Curaçao](directory/self-hosted/id/Curacao.md) — 1 pasif
-- [Siprus](directory/self-hosted/id/Cyprus.md) — 1 aktif · 2 pasif
-- [Ceko](directory/self-hosted/id/Czech-Republic.md) — 8 aktif · 11 pasif
-- [Pantai Gading](directory/self-hosted/id/Cote-d-Ivoire.md) — 2 aktif · 3 pasif
-- [Denmark](directory/self-hosted/id/Denmark.md) — 6 aktif · 8 pasif
-- [Djibouti](directory/self-hosted/id/Djibouti.md) — 1 pasif
-- [Republik Dominika](directory/self-hosted/id/Dominican-Republic.md) — 5 aktif
-- [RD Kongo](directory/self-hosted/id/DR-Congo.md) — 4 pasif
-- [Ekuador](directory/self-hosted/id/Ecuador.md) — 3 aktif · 4 pasif
-- [Mesir](directory/self-hosted/id/Egypt.md) — 7 aktif · 5 pasif
-- [El Salvador](directory/self-hosted/id/El-Salvador.md) — 1 pasif
-- [Estonia](directory/self-hosted/id/Estonia.md) — 2 aktif · 4 pasif
-- [Eswatini](directory/self-hosted/id/Eswatini.md) — 1 pasif
-- [Etiopia](directory/self-hosted/id/Ethiopia.md) — 3 pasif
-- [Fiji](directory/self-hosted/id/Fiji.md) — 1 pasif
-- [Finlandia](directory/self-hosted/id/Finland.md) — 3 aktif · 8 pasif
-- [Prancis](directory/self-hosted/id/France.md) — 9 aktif · 30 pasif
-- [Gambia](directory/self-hosted/id/Gambia.md) — 1 pasif
-- [Georgia](directory/self-hosted/id/Georgia.md) — 3 aktif · 3 pasif
-- [Jerman](directory/self-hosted/id/Germany.md) — 44 aktif · 28 pasif
-- [Ghana](directory/self-hosted/id/Ghana.md) — 5 pasif
-- [Yunani](directory/self-hosted/id/Greece.md) — 1 aktif · 4 pasif
-- [Grenada](directory/self-hosted/id/Grenada.md) — 1 pasif
-- [Guatemala](directory/self-hosted/id/Guatemala.md) — 1 pasif
-- [Guinea](directory/self-hosted/id/Guinea.md) — 1 aktif · 1 pasif
-- [Guyana](directory/self-hosted/id/Guyana.md) — 2 pasif
-- [Honduras](directory/self-hosted/id/Honduras.md) — 1 pasif
-- [Hong Kong](directory/self-hosted/id/Hong-Kong.md) — 5 pasif
-- [Hongaria](directory/self-hosted/id/Hungary.md) — 1 aktif · 1 pasif
-- [Islandia](directory/self-hosted/id/Iceland.md) — 3 aktif · 2 pasif
-- [India](directory/self-hosted/id/India.md) — 68 aktif · 22 pasif
-- [Indonesia](directory/self-hosted/id/Indonesia.md) — 88 aktif · 239 pasif
-- [Iran](directory/self-hosted/id/Iran.md) — 1 pasif
-- [Irak](directory/self-hosted/id/Iraq.md) — 3 aktif · 4 pasif
-- [Irlandia](directory/self-hosted/id/Ireland.md) — 1 aktif · 1 pasif
-- [Israel](directory/self-hosted/id/Israel.md) — 4 aktif · 3 pasif
-- [Italia](directory/self-hosted/id/Italy.md) — 10 aktif · 23 pasif
-- [Jamaica](directory/self-hosted/id/Jamaica.md) — 2 aktif · 3 pasif
-- [Jepang](directory/self-hosted/id/Japan.md) — 4 aktif · 50 pasif
-- [Yordania](directory/self-hosted/id/Jordan.md) — 1 aktif · 3 pasif
-- [Kazakhstan](directory/self-hosted/id/Kazakhstan.md) — 4 aktif · 4 pasif
-- [Kenya](directory/self-hosted/id/Kenya.md) — 5 aktif · 8 pasif
-- [Kuwait](directory/self-hosted/id/Kuwait.md) — 2 aktif · 2 pasif
-- [Kyrgyzstan](directory/self-hosted/id/Kyrgyzstan.md) — 1 pasif
-- [Laos](directory/self-hosted/id/Laos.md) — 1 pasif
-- [Latvia](directory/self-hosted/id/Latvia.md) — 9 aktif · 2 pasif
-- [Lebanon](directory/self-hosted/id/Lebanon.md) — 3 pasif
-- [Lesotho](directory/self-hosted/id/Lesotho.md) — 1 aktif · 1 pasif
-- [Liberia](directory/self-hosted/id/Liberia.md) — 1 aktif
-- [Libya](directory/self-hosted/id/Libya.md) — 1 aktif · 1 pasif
-- [Liechtenstein](directory/self-hosted/id/Liechtenstein.md) — 1 pasif
-- [Lituania](directory/self-hosted/id/Lithuania.md) — 1 aktif · 3 pasif
-- [Luksemburg](directory/self-hosted/id/Luxembourg.md) — 2 aktif · 1 pasif
-- [Macau](directory/self-hosted/id/Macau.md) — 2 pasif
-- [Madagascar](directory/self-hosted/id/Madagascar.md) — 1 aktif
-- [Malawi](directory/self-hosted/id/Malawi.md) — 2 pasif
-- [Malaysia](directory/self-hosted/id/Malaysia.md) — 8 aktif · 12 pasif
-- [Maladewa](directory/self-hosted/id/Maldives.md) — 1 aktif · 2 pasif
-- [Mali](directory/self-hosted/id/Mali.md) — 1 pasif
-- [Malta](directory/self-hosted/id/Malta.md) — 3 aktif
-- [Mauritius](directory/self-hosted/id/Mauritius.md) — 2 aktif
-- [Meksiko](directory/self-hosted/id/Mexico.md) — 2 aktif · 6 pasif
-- [Moldova](directory/self-hosted/id/Moldova.md) — 3 pasif
-- [Monaco](directory/self-hosted/id/Monaco.md) — 1 pasif
-- [Mongolia](directory/self-hosted/id/Mongolia.md) — 4 pasif
-- [Montenegro](directory/self-hosted/id/Montenegro.md) — 2 pasif
-- [Maroko](directory/self-hosted/id/Morocco.md) — 9 aktif · 12 pasif
-- [Mozambique](directory/self-hosted/id/Mozambique.md) — 5 pasif
-- [Myanmar](directory/self-hosted/id/Myanmar.md) — 1 aktif · 3 pasif
-- [Namibia](directory/self-hosted/id/Namibia.md) — 1 aktif · 2 pasif
-- [Nepal](directory/self-hosted/id/Nepal.md) — 9 aktif · 5 pasif
-- [Belanda](directory/self-hosted/id/Netherlands.md) — 163 aktif · 13 pasif
-- [Selandia Baru](directory/self-hosted/id/New-Zealand.md) — 13 aktif · 10 pasif
-- [Nikaragua](directory/self-hosted/id/Nicaragua.md) — 1 pasif
-- [Nigeria](directory/self-hosted/id/Nigeria.md) — 5 aktif · 8 pasif
-- [Makedonia Utara](directory/self-hosted/id/North-Macedonia.md) — 1 aktif · 1 pasif
-- [Norwegia](directory/self-hosted/id/Norway.md) — 10 aktif · 11 pasif
-- [Oman](directory/self-hosted/id/Oman.md) — 4 aktif · 2 pasif
-- [Pakistan](directory/self-hosted/id/Pakistan.md) — 8 aktif · 2 pasif
-- [Palestina](directory/self-hosted/id/Palestine.md) — 1 aktif · 1 pasif
-- [Panama](directory/self-hosted/id/Panama.md) — 1 aktif · 1 pasif
-- [Papua Nugini](directory/self-hosted/id/Papua-New-Guinea.md) — 2 pasif
-- [Paraguay](directory/self-hosted/id/Paraguay.md) — 3 pasif
-- [Peru](directory/self-hosted/id/Peru.md) — 5 aktif · 3 pasif
-- [Filipina](directory/self-hosted/id/Philippines.md) — 3 aktif · 11 pasif
-- [Polandia](directory/self-hosted/id/Poland.md) — 4 aktif · 2 pasif
-- [Portugal](directory/self-hosted/id/Portugal.md) — 5 aktif · 9 pasif
-- [Qatar](directory/self-hosted/id/Qatar.md) — 2 aktif · 1 pasif
-- [Kongo](directory/self-hosted/id/Congo.md) — 3 pasif
-- [Romania](directory/self-hosted/id/Romania.md) — 4 aktif · 4 pasif
-- [Rusia](directory/self-hosted/id/Russia.md) — 1 aktif
-- [Rwanda](directory/self-hosted/id/Rwanda.md) — 1 aktif · 2 pasif
-- [Samoa](directory/self-hosted/id/Samoa.md) — 1 pasif
-- [Arab Saudi](directory/self-hosted/id/Saudi-Arabia.md) — 10 aktif · 10 pasif
-- [Senegal](directory/self-hosted/id/Senegal.md) — 2 aktif · 5 pasif
-- [Serbia](directory/self-hosted/id/Serbia.md) — 2 aktif · 1 pasif
-- [Seychelles](directory/self-hosted/id/Seychelles.md) — 1 pasif
-- [Sierra Leone](directory/self-hosted/id/Sierra-Leone.md) — 2 pasif
-- [Singapura](directory/self-hosted/id/Singapore.md) — 7 aktif · 9 pasif
-- [Slowakia](directory/self-hosted/id/Slovakia.md) — 1 aktif · 2 pasif
-- [Slovenia](directory/self-hosted/id/Slovenia.md) — 1 aktif · 1 pasif
-- [Kepulauan Solomon](directory/self-hosted/id/Solomon-Islands.md) — 1 pasif
-- [Somalia](directory/self-hosted/id/Somalia.md) — 1 pasif
-- [Afrika Selatan](directory/self-hosted/id/South-Africa.md) — 15 aktif · 10 pasif
-- [Korea Selatan](directory/self-hosted/id/South-Korea.md) — 7 aktif · 4 pasif
-- [Sudan Selatan](directory/self-hosted/id/South-Sudan.md) — 2 pasif
-- [Spanyol](directory/self-hosted/id/Spain.md) — 6 aktif · 11 pasif
-- [Sri Lanka](directory/self-hosted/id/Sri-Lanka.md) — 9 aktif · 10 pasif
-- [Sudan](directory/self-hosted/id/Sudan.md) — 1 aktif · 4 pasif
-- [Suriname](directory/self-hosted/id/Suriname.md) — 1 pasif
-- [Swedia](directory/self-hosted/id/Sweden.md) — 10 aktif · 23 pasif
-- [Swiss](directory/self-hosted/id/Switzerland.md) — 17 aktif · 13 pasif
-- [Suriah](directory/self-hosted/id/Syria.md) — 1 aktif · 1 pasif
-- [Taiwan](directory/self-hosted/id/Taiwan.md) — 9 aktif · 7 pasif
-- [Tajikistan](directory/self-hosted/id/Tajikistan.md) — 1 pasif
-- [Tanzania](directory/self-hosted/id/Tanzania.md) — 1 aktif · 3 pasif
-- [Thailand](directory/self-hosted/id/Thailand.md) — 4 aktif · 17 pasif
-- [Timor-Leste](directory/self-hosted/id/Timor-Leste.md) — 1 pasif
-- [Togo](directory/self-hosted/id/Togo.md) — 2 pasif
-- [Tonga](directory/self-hosted/id/Tonga.md) — 1 pasif
-- [Trinidad dan Tobago](directory/self-hosted/id/Trinidad-and-Tobago.md) — 1 pasif
-- [Tunisia](directory/self-hosted/id/Tunisia.md) — 6 aktif · 8 pasif
-- [Turki](directory/self-hosted/id/Turkey.md) — 8 aktif · 5 pasif
-- [Uganda](directory/self-hosted/id/Uganda.md) — 6 pasif
-- [Ukraina](directory/self-hosted/id/Ukraine.md) — 4 aktif · 1 pasif
-- [Uni Emirat Arab](directory/self-hosted/id/United-Arab-Emirates.md) — 12 aktif · 5 pasif
-- [Inggris](directory/self-hosted/id/United-Kingdom.md) — 91 aktif · 36 pasif
-- [Amerika Serikat](directory/self-hosted/id/United-States.md) — 322 aktif · 72 pasif
-- [Uruguay](directory/self-hosted/id/Uruguay.md) — 4 aktif · 3 pasif
-- [Uzbekistan](directory/self-hosted/id/Uzbekistan.md) — 6 aktif · 6 pasif
-- [Vanuatu](directory/self-hosted/id/Vanuatu.md) — 1 pasif
-- [Venezuela](directory/self-hosted/id/Venezuela.md) — 2 pasif
-- [Vietnam](directory/self-hosted/id/Vietnam.md) — 5 aktif · 7 pasif
-- [Yaman](directory/self-hosted/id/Yemen.md) — 1 pasif
-- [Zambia](directory/self-hosted/id/Zambia.md) — 2 aktif
-- [Zimbabwe](directory/self-hosted/id/Zimbabwe.md) — 2 aktif · 1 pasif
+- [Albania](directory/self-hosted/id/Albania.md) · 2 pasif
+- [Aljazair](directory/self-hosted/id/Algeria.md) · 1 aktif · 5 pasif
+- [Andorra](directory/self-hosted/id/Andorra.md) · 1 aktif · 1 pasif
+- [Antigua dan Barbuda](directory/self-hosted/id/Antigua-and-Barbuda.md) · 1 pasif
+- [Argentina](directory/self-hosted/id/Argentina.md) · 6 aktif · 16 pasif
+- [Armenia](directory/self-hosted/id/Armenia.md) · 3 pasif
+- [Australia](directory/self-hosted/id/Australia.md) · 39 aktif · 23 pasif
+- [Austria](directory/self-hosted/id/Austria.md) · 5 aktif · 10 pasif
+- [Azerbaijan](directory/self-hosted/id/Azerbaijan.md) · 3 aktif · 3 pasif
+- [Bahamas](directory/self-hosted/id/Bahamas.md) · 1 aktif · 1 pasif
+- [Bahrain](directory/self-hosted/id/Bahrain.md) · 2 aktif · 1 pasif
+- [Bangladesh](directory/self-hosted/id/Bangladesh.md) · 13 aktif · 9 pasif
+- [Barbados](directory/self-hosted/id/Barbados.md) · 4 pasif
+- [Belgia](directory/self-hosted/id/Belgium.md) · 13 aktif · 3 pasif
+- [Belize](directory/self-hosted/id/Belize.md) · 1 aktif
+- [Benin](directory/self-hosted/id/Benin.md) · 3 pasif
+- [Bhutan](directory/self-hosted/id/Bhutan.md) · 1 aktif · 1 pasif
+- [Bolivia](directory/self-hosted/id/Bolivia.md) · 2 aktif · 1 pasif
+- [Bosnia dan Herzegovina](directory/self-hosted/id/Bosnia-and-Herzegovina.md) · 1 pasif
+- [Botswana](directory/self-hosted/id/Botswana.md) · 3 pasif
+- [Brasil](directory/self-hosted/id/Brazil.md) · 6 aktif · 39 pasif
+- [Brunei](directory/self-hosted/id/Brunei.md) · 1 aktif · 1 pasif
+- [Bulgaria](directory/self-hosted/id/Bulgaria.md) · 2 aktif · 1 pasif
+- [Burkina Faso](directory/self-hosted/id/Burkina-Faso.md) · 1 pasif
+- [Tanjung Verde](directory/self-hosted/id/Cabo-Verde.md) · 2 pasif
+- [Kamboja](directory/self-hosted/id/Cambodia.md) · 1 aktif · 1 pasif
+- [Kamerun](directory/self-hosted/id/Cameroon.md) · 3 pasif
+- [Kanada](directory/self-hosted/id/Canada.md) · 18 aktif · 8 pasif
+- [Chad](directory/self-hosted/id/Chad.md) · 1 pasif
+- [Chili](directory/self-hosted/id/Chile.md) · 3 aktif · 6 pasif
+- [Tiongkok](directory/self-hosted/id/China.md) · 5 aktif · 4 pasif
+- [Kolombia](directory/self-hosted/id/Colombia.md) · 2 aktif · 6 pasif
+- [Komoro](directory/self-hosted/id/Comoros.md) · 1 pasif
+- [Kepulauan Cook](directory/self-hosted/id/Cook-Islands.md) · 1 pasif
+- [Kosta Rika](directory/self-hosted/id/Costa-Rica.md) · 3 pasif
+- [Kroasia](directory/self-hosted/id/Croatia.md) · 2 aktif · 2 pasif
+- [Kuba](directory/self-hosted/id/Cuba.md) · 1 pasif
+- [Curaçao](directory/self-hosted/id/Curacao.md) · 1 pasif
+- [Siprus](directory/self-hosted/id/Cyprus.md) · 1 aktif · 2 pasif
+- [Ceko](directory/self-hosted/id/Czech-Republic.md) · 8 aktif · 11 pasif
+- [Pantai Gading](directory/self-hosted/id/Cote-d-Ivoire.md) · 2 aktif · 3 pasif
+- [Denmark](directory/self-hosted/id/Denmark.md) · 6 aktif · 8 pasif
+- [Djibouti](directory/self-hosted/id/Djibouti.md) · 1 pasif
+- [Republik Dominika](directory/self-hosted/id/Dominican-Republic.md) · 5 aktif
+- [RD Kongo](directory/self-hosted/id/DR-Congo.md) · 4 pasif
+- [Ekuador](directory/self-hosted/id/Ecuador.md) · 3 aktif · 4 pasif
+- [Mesir](directory/self-hosted/id/Egypt.md) · 7 aktif · 5 pasif
+- [El Salvador](directory/self-hosted/id/El-Salvador.md) · 1 pasif
+- [Estonia](directory/self-hosted/id/Estonia.md) · 2 aktif · 4 pasif
+- [Eswatini](directory/self-hosted/id/Eswatini.md) · 1 pasif
+- [Etiopia](directory/self-hosted/id/Ethiopia.md) · 3 pasif
+- [Fiji](directory/self-hosted/id/Fiji.md) · 1 pasif
+- [Finlandia](directory/self-hosted/id/Finland.md) · 3 aktif · 8 pasif
+- [Prancis](directory/self-hosted/id/France.md) · 9 aktif · 30 pasif
+- [Gambia](directory/self-hosted/id/Gambia.md) · 1 pasif
+- [Georgia](directory/self-hosted/id/Georgia.md) · 3 aktif · 3 pasif
+- [Jerman](directory/self-hosted/id/Germany.md) · 44 aktif · 28 pasif
+- [Ghana](directory/self-hosted/id/Ghana.md) · 5 pasif
+- [Yunani](directory/self-hosted/id/Greece.md) · 1 aktif · 4 pasif
+- [Grenada](directory/self-hosted/id/Grenada.md) · 1 pasif
+- [Guatemala](directory/self-hosted/id/Guatemala.md) · 1 pasif
+- [Guinea](directory/self-hosted/id/Guinea.md) · 1 aktif · 1 pasif
+- [Guyana](directory/self-hosted/id/Guyana.md) · 2 pasif
+- [Honduras](directory/self-hosted/id/Honduras.md) · 1 pasif
+- [Hong Kong](directory/self-hosted/id/Hong-Kong.md) · 5 pasif
+- [Hongaria](directory/self-hosted/id/Hungary.md) · 1 aktif · 1 pasif
+- [Islandia](directory/self-hosted/id/Iceland.md) · 3 aktif · 2 pasif
+- [India](directory/self-hosted/id/India.md) · 68 aktif · 22 pasif
+- [Indonesia](directory/self-hosted/id/Indonesia.md) · 88 aktif · 239 pasif
+- [Iran](directory/self-hosted/id/Iran.md) · 1 pasif
+- [Irak](directory/self-hosted/id/Iraq.md) · 3 aktif · 4 pasif
+- [Irlandia](directory/self-hosted/id/Ireland.md) · 1 aktif · 1 pasif
+- [Israel](directory/self-hosted/id/Israel.md) · 4 aktif · 3 pasif
+- [Italia](directory/self-hosted/id/Italy.md) · 10 aktif · 23 pasif
+- [Jamaica](directory/self-hosted/id/Jamaica.md) · 2 aktif · 3 pasif
+- [Jepang](directory/self-hosted/id/Japan.md) · 4 aktif · 50 pasif
+- [Yordania](directory/self-hosted/id/Jordan.md) · 1 aktif · 3 pasif
+- [Kazakhstan](directory/self-hosted/id/Kazakhstan.md) · 4 aktif · 4 pasif
+- [Kenya](directory/self-hosted/id/Kenya.md) · 5 aktif · 8 pasif
+- [Kuwait](directory/self-hosted/id/Kuwait.md) · 2 aktif · 2 pasif
+- [Kyrgyzstan](directory/self-hosted/id/Kyrgyzstan.md) · 1 pasif
+- [Laos](directory/self-hosted/id/Laos.md) · 1 pasif
+- [Latvia](directory/self-hosted/id/Latvia.md) · 9 aktif · 2 pasif
+- [Lebanon](directory/self-hosted/id/Lebanon.md) · 3 pasif
+- [Lesotho](directory/self-hosted/id/Lesotho.md) · 1 aktif · 1 pasif
+- [Liberia](directory/self-hosted/id/Liberia.md) · 1 aktif
+- [Libya](directory/self-hosted/id/Libya.md) · 1 aktif · 1 pasif
+- [Liechtenstein](directory/self-hosted/id/Liechtenstein.md) · 1 pasif
+- [Lituania](directory/self-hosted/id/Lithuania.md) · 1 aktif · 3 pasif
+- [Luksemburg](directory/self-hosted/id/Luxembourg.md) · 2 aktif · 1 pasif
+- [Macau](directory/self-hosted/id/Macau.md) · 2 pasif
+- [Madagascar](directory/self-hosted/id/Madagascar.md) · 1 aktif
+- [Malawi](directory/self-hosted/id/Malawi.md) · 2 pasif
+- [Malaysia](directory/self-hosted/id/Malaysia.md) · 8 aktif · 12 pasif
+- [Maladewa](directory/self-hosted/id/Maldives.md) · 1 aktif · 2 pasif
+- [Mali](directory/self-hosted/id/Mali.md) · 1 pasif
+- [Malta](directory/self-hosted/id/Malta.md) · 3 aktif
+- [Mauritius](directory/self-hosted/id/Mauritius.md) · 2 aktif
+- [Meksiko](directory/self-hosted/id/Mexico.md) · 2 aktif · 6 pasif
+- [Moldova](directory/self-hosted/id/Moldova.md) · 3 pasif
+- [Monaco](directory/self-hosted/id/Monaco.md) · 1 pasif
+- [Mongolia](directory/self-hosted/id/Mongolia.md) · 4 pasif
+- [Montenegro](directory/self-hosted/id/Montenegro.md) · 2 pasif
+- [Maroko](directory/self-hosted/id/Morocco.md) · 9 aktif · 12 pasif
+- [Mozambique](directory/self-hosted/id/Mozambique.md) · 5 pasif
+- [Myanmar](directory/self-hosted/id/Myanmar.md) · 1 aktif · 3 pasif
+- [Namibia](directory/self-hosted/id/Namibia.md) · 1 aktif · 2 pasif
+- [Nepal](directory/self-hosted/id/Nepal.md) · 9 aktif · 5 pasif
+- [Belanda](directory/self-hosted/id/Netherlands.md) · 163 aktif · 13 pasif
+- [Selandia Baru](directory/self-hosted/id/New-Zealand.md) · 13 aktif · 10 pasif
+- [Nikaragua](directory/self-hosted/id/Nicaragua.md) · 1 pasif
+- [Nigeria](directory/self-hosted/id/Nigeria.md) · 5 aktif · 8 pasif
+- [Makedonia Utara](directory/self-hosted/id/North-Macedonia.md) · 1 aktif · 1 pasif
+- [Norwegia](directory/self-hosted/id/Norway.md) · 10 aktif · 11 pasif
+- [Oman](directory/self-hosted/id/Oman.md) · 4 aktif · 2 pasif
+- [Pakistan](directory/self-hosted/id/Pakistan.md) · 8 aktif · 2 pasif
+- [Palestina](directory/self-hosted/id/Palestine.md) · 1 aktif · 1 pasif
+- [Panama](directory/self-hosted/id/Panama.md) · 1 aktif · 1 pasif
+- [Papua Nugini](directory/self-hosted/id/Papua-New-Guinea.md) · 2 pasif
+- [Paraguay](directory/self-hosted/id/Paraguay.md) · 3 pasif
+- [Peru](directory/self-hosted/id/Peru.md) · 5 aktif · 3 pasif
+- [Filipina](directory/self-hosted/id/Philippines.md) · 3 aktif · 11 pasif
+- [Polandia](directory/self-hosted/id/Poland.md) · 4 aktif · 2 pasif
+- [Portugal](directory/self-hosted/id/Portugal.md) · 5 aktif · 9 pasif
+- [Qatar](directory/self-hosted/id/Qatar.md) · 2 aktif · 1 pasif
+- [Kongo](directory/self-hosted/id/Congo.md) · 3 pasif
+- [Romania](directory/self-hosted/id/Romania.md) · 4 aktif · 4 pasif
+- [Rusia](directory/self-hosted/id/Russia.md) · 1 aktif
+- [Rwanda](directory/self-hosted/id/Rwanda.md) · 1 aktif · 2 pasif
+- [Samoa](directory/self-hosted/id/Samoa.md) · 1 pasif
+- [Arab Saudi](directory/self-hosted/id/Saudi-Arabia.md) · 10 aktif · 10 pasif
+- [Senegal](directory/self-hosted/id/Senegal.md) · 2 aktif · 5 pasif
+- [Serbia](directory/self-hosted/id/Serbia.md) · 2 aktif · 1 pasif
+- [Seychelles](directory/self-hosted/id/Seychelles.md) · 1 pasif
+- [Sierra Leone](directory/self-hosted/id/Sierra-Leone.md) · 2 pasif
+- [Singapura](directory/self-hosted/id/Singapore.md) · 7 aktif · 9 pasif
+- [Slowakia](directory/self-hosted/id/Slovakia.md) · 1 aktif · 2 pasif
+- [Slovenia](directory/self-hosted/id/Slovenia.md) · 1 aktif · 1 pasif
+- [Kepulauan Solomon](directory/self-hosted/id/Solomon-Islands.md) · 1 pasif
+- [Somalia](directory/self-hosted/id/Somalia.md) · 1 pasif
+- [Afrika Selatan](directory/self-hosted/id/South-Africa.md) · 15 aktif · 10 pasif
+- [Korea Selatan](directory/self-hosted/id/South-Korea.md) · 7 aktif · 4 pasif
+- [Sudan Selatan](directory/self-hosted/id/South-Sudan.md) · 2 pasif
+- [Spanyol](directory/self-hosted/id/Spain.md) · 6 aktif · 11 pasif
+- [Sri Lanka](directory/self-hosted/id/Sri-Lanka.md) · 9 aktif · 10 pasif
+- [Sudan](directory/self-hosted/id/Sudan.md) · 1 aktif · 4 pasif
+- [Suriname](directory/self-hosted/id/Suriname.md) · 1 pasif
+- [Swedia](directory/self-hosted/id/Sweden.md) · 10 aktif · 23 pasif
+- [Swiss](directory/self-hosted/id/Switzerland.md) · 17 aktif · 13 pasif
+- [Suriah](directory/self-hosted/id/Syria.md) · 1 aktif · 1 pasif
+- [Taiwan](directory/self-hosted/id/Taiwan.md) · 9 aktif · 7 pasif
+- [Tajikistan](directory/self-hosted/id/Tajikistan.md) · 1 pasif
+- [Tanzania](directory/self-hosted/id/Tanzania.md) · 1 aktif · 3 pasif
+- [Thailand](directory/self-hosted/id/Thailand.md) · 4 aktif · 17 pasif
+- [Timor-Leste](directory/self-hosted/id/Timor-Leste.md) · 1 pasif
+- [Togo](directory/self-hosted/id/Togo.md) · 2 pasif
+- [Tonga](directory/self-hosted/id/Tonga.md) · 1 pasif
+- [Trinidad dan Tobago](directory/self-hosted/id/Trinidad-and-Tobago.md) · 1 pasif
+- [Tunisia](directory/self-hosted/id/Tunisia.md) · 6 aktif · 8 pasif
+- [Turki](directory/self-hosted/id/Turkey.md) · 8 aktif · 5 pasif
+- [Uganda](directory/self-hosted/id/Uganda.md) · 6 pasif
+- [Ukraina](directory/self-hosted/id/Ukraine.md) · 4 aktif · 1 pasif
+- [Uni Emirat Arab](directory/self-hosted/id/United-Arab-Emirates.md) · 12 aktif · 5 pasif
+- [Inggris](directory/self-hosted/id/United-Kingdom.md) · 91 aktif · 36 pasif
+- [Amerika Serikat](directory/self-hosted/id/United-States.md) · 322 aktif · 72 pasif
+- [Uruguay](directory/self-hosted/id/Uruguay.md) · 4 aktif · 3 pasif
+- [Uzbekistan](directory/self-hosted/id/Uzbekistan.md) · 6 aktif · 6 pasif
+- [Vanuatu](directory/self-hosted/id/Vanuatu.md) · 1 pasif
+- [Venezuela](directory/self-hosted/id/Venezuela.md) · 2 pasif
+- [Vietnam](directory/self-hosted/id/Vietnam.md) · 5 aktif · 7 pasif
+- [Yaman](directory/self-hosted/id/Yemen.md) · 1 pasif
+- [Zambia](directory/self-hosted/id/Zambia.md) · 2 aktif
+- [Zimbabwe](directory/self-hosted/id/Zimbabwe.md) · 2 aktif · 1 pasif
 
 </details>
 
-📩 Kontak pelaporan pasif (1.169 dari total self-hosted) ditandai 📩 di halaman negara — hanya pelaporan, tanpa izin pengujian.
+📩 Kontak pelaporan pasif (1.169 dari total self-hosted) ditandai 📩 di halaman negara: hanya pelaporan, tanpa izin pengujian.
 
 </details>
 
 <details>
 <summary><strong>Program Platform-hosted (2.011)</strong></summary>
 
-> Daftar hasil scraping otomatis dari platform pihak ketiga — belum diverifikasi VDP Atlas, dan **tidak** dihitung sebagai program self-hosted terverifikasi. Angka di bawah adalah jumlah record, bukan organisasi unik.
+> Daftar hasil scraping otomatis dari platform pihak ketiga, belum diverifikasi VDP Atlas, dan **tidak** dihitung sebagai program self-hosted terverifikasi. Angka di bawah adalah jumlah record, bukan organisasi unik.
 
 **Status pengajuan**: open 1.669 · paused 189 · closed 144 · invite-only 9
 
-- [HackerOne (Hosted)](directory/platforms/hackerone-hosted.md) — 594
-- [Bugcrowd](directory/platforms/bugcrowd.md) — 505
-- [HackenProof](directory/platforms/hackenproof.md) — 335
-- [Immunefi](directory/platforms/immunefi.md) — 155
-- [Intigriti](directory/platforms/intigriti.md) — 143
-- [Standoff 365](directory/platforms/standoff365.md) — 87
-- [YesWeHack](directory/platforms/yeswehack.md) — 48
-- [Bug Bounty CH (SignalFisher)](directory/platforms/bugbountych.md) — 45
-- [GoBugFree](directory/platforms/gobugfree.md) — 28
-- [IssueHunt](directory/platforms/issuehunt.md) — 26
-- [Bugbase](directory/platforms/bugbase.md) — 20
-- [Bugbop](directory/platforms/bugbop.md) — 11
-- [WhiteHub](directory/platforms/whitehub.md) — 8
-- [Secuna](directory/platforms/secuna.md) — 4
-- [RedStorm](directory/platforms/redstorm.md) — 2
+- [HackerOne (Hosted)](directory/platforms/hackerone-hosted.md) · 594
+- [Bugcrowd](directory/platforms/bugcrowd.md) · 505
+- [HackenProof](directory/platforms/hackenproof.md) · 335
+- [Immunefi](directory/platforms/immunefi.md) · 155
+- [Intigriti](directory/platforms/intigriti.md) · 143
+- [Standoff 365](directory/platforms/standoff365.md) · 87
+- [YesWeHack](directory/platforms/yeswehack.md) · 48
+- [Bug Bounty CH (SignalFisher)](directory/platforms/bugbountych.md) · 45
+- [GoBugFree](directory/platforms/gobugfree.md) · 28
+- [IssueHunt](directory/platforms/issuehunt.md) · 26
+- [Bugbase](directory/platforms/bugbase.md) · 20
+- [Bugbop](directory/platforms/bugbop.md) · 11
+- [WhiteHub](directory/platforms/whitehub.md) · 8
+- [Secuna](directory/platforms/secuna.md) · 4
+- [RedStorm](directory/platforms/redstorm.md) · 2
 
-🛡️ di halaman platform berarti safe harbor *stated* (382) atau *partial* (89) menurut listing platform — tidak pernah dinaikkan di sini menjadi “explicit” terverifikasi.
+🛡️ di halaman platform berarti safe harbor *stated* (382) atau *partial* (89) menurut listing platform; tidak pernah dinaikkan di sini menjadi “explicit” terverifikasi.
 
 </details>
 
@@ -240,7 +240,7 @@
 > [!WARNING]
 > Referensi eksternal **bukan** program yang dihosting platform, **belum** diverifikasi VDP Atlas, dan **tidak** dihitung sebagai VDP aktif. Dapat menumpuk dengan record self-hosted.
 
-- [HackerOne (External Directory)](directory/platforms/hackerone-external.md) — 5.583 referensi · sinkron `2026-12-12`
+- [HackerOne (External Directory)](directory/platforms/hackerone-external.md) · 5.583 referensi · sinkron `2026-12-12`
 
 </details>
 
@@ -320,7 +320,7 @@ python3 scripts/export.py --source all                  # self-hosted + hosted +
 
 - [Panduan Peneliti & Etika Pengujian](GUIDE-id.md)
 - [Do-Not-Test (79)](directory/do-not-test-id.md)
-- [Kontribusi — tambah atau verifikasi program](CONTRIBUTING.md)
+- [Kontribusi: tambah atau verifikasi program](CONTRIBUTING.md)
 
 ## Peringatan Keamanan
 

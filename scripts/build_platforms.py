@@ -117,7 +117,7 @@ def build_platforms(root: pathlib.Path) -> int:
                     chunk_entries = chunks[key]
                     chunk_rows.append((key, len(chunk_entries)))
                     lines = _render_external_page(name, chunk_entries, synced_at)
-                    lines[0] = f"# {name} — {key.upper()} ({len(chunk_entries)})"
+                    lines[0] = f"# {name}: {key.upper()} ({len(chunk_entries)})"
                     lines.extend(_footer("../../"))
                     (out_dir / f"{stem}-{key}.md").write_text("\n".join(lines), encoding="utf-8")
                     active_stems.add(f"{stem}-{key}")

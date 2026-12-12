@@ -189,7 +189,7 @@ def _country_bullet(c: dict, stats: dict, lang: str) -> str:
         bits.append(f"{fmt_num(active, lang)} {'aktif' if lang=='id' else 'active'}")
     if passive:
         bits.append(f"{fmt_num(passive, lang)} {'pasif' if lang=='id' else 'passive'}")
-    suffix = f" — {' · '.join(bits)}" if bits else ""
+    suffix = f" · {' · '.join(bits)}" if bits else ""
     return f"- [{esc_text(c[name_key])}](directory/self-hosted/{lang}/{c['slug']}.md){suffix}"
 
 
@@ -251,7 +251,7 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
         # --- Self-hosted (outer details, nested country list) ---
         self_body: list[str] = [
             f"- [{T('Global & Multi-Country Programs', 'Program Global & Lintas Negara')}](directory/self-hosted/{lang}/global.md)"
-            f" — {n(stats['by_country_active'].get('GLOBAL', 0))} {T('active', 'aktif')} · {n(stats['by_country_passive'].get('GLOBAL', 0))} {T('passive', 'pasif')}",
+            f" · {n(stats['by_country_active'].get('GLOBAL', 0))} {T('active', 'aktif')} · {n(stats['by_country_passive'].get('GLOBAL', 0))} {T('passive', 'pasif')}",
             "",
             T("**Top hubs:** ", "**Sorotan:** ") + " · ".join(
                 f"[{esc_text(c['name_id'] if is_id else c['name_en'])}](directory/self-hosted/{lang}/{c['slug']}.md)"
@@ -264,8 +264,8 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
             T(f"Browse by Country ({len(country_lines)})", f"Jelajahi per Negara ({len(country_lines)})"),
             country_lines,
         ))
-        passive_note_en = f"Passive reporting channels ({n(stats['self_passive'])} of the self-hosted total) are marked with 📩 on country pages — reporting only, no testing authorization."
-        passive_note_id = f"Kontak pelaporan pasif ({n(stats['self_passive'])} dari total self-hosted) ditandai 📩 di halaman negara — hanya pelaporan, tanpa izin pengujian."
+        passive_note_en = f"Passive reporting channels ({n(stats['self_passive'])} of the self-hosted total) are marked with 📩 on country pages: reporting only, no testing authorization."
+        passive_note_id = f"Kontak pelaporan pasif ({n(stats['self_passive'])} dari total self-hosted) ditandai 📩 di halaman negara: hanya pelaporan, tanpa izin pengujian."
         self_body.append(f"📩 {T(passive_note_en, passive_note_id)}")
         lines.extend(_details(
             T(f"Self-hosted Programs ({n(stats['self_total'])})", f"Program Self-hosted ({n(stats['self_total'])})"),
@@ -275,8 +275,8 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
         # --- Platform-hosted ---
         plat_body: list[str] = [
             "> " + T(
-                "Automated scraper listings from third-party platforms — unverified by VDP Atlas, and **not** counted as hand-verified self-hosted programs. Counts below are records, not unique organisations.",
-                "Daftar hasil scraping otomatis dari platform pihak ketiga — belum diverifikasi VDP Atlas, dan **tidak** dihitung sebagai program self-hosted terverifikasi. Angka di bawah adalah jumlah record, bukan organisasi unik.",
+                "Automated scraper listings from third-party platforms, unverified by VDP Atlas, and **not** counted as hand-verified self-hosted programs. Counts below are records, not unique organisations.",
+                "Daftar hasil scraping otomatis dari platform pihak ketiga, belum diverifikasi VDP Atlas, dan **tidak** dihitung sebagai program self-hosted terverifikasi. Angka di bawah adalah jumlah record, bukan organisasi unik.",
             ),
             "",
         ]
@@ -287,12 +287,12 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
         if state_bits:
             plat_body.extend([f"**{T('Submission state', 'Status pengajuan')}**: {state_bits}", ""])
         for doc in sorted([d for d in platform_docs if d["kind"] == "hosted"], key=lambda d: -len(d["entries"])):
-            plat_body.append(f"- [{esc_text(doc['name'])}](directory/platforms/{doc['stem']}.md) — {n(len(doc['entries']))}")
+            plat_body.append(f"- [{esc_text(doc['name'])}](directory/platforms/{doc['stem']}.md) · {n(len(doc['entries']))}")
         if stats["hosted_safe_harbor_stated"] or stats["hosted_safe_harbor_partial"]:
             plat_body.append("")
             plat_body.append(T(
-                f"🛡️ on platform pages means safe harbor *stated* ({n(stats['hosted_safe_harbor_stated'])}) or *partial* ({n(stats['hosted_safe_harbor_partial'])}) by the platform listing — never upgraded here to verified “explicit”.",
-                f"🛡️ di halaman platform berarti safe harbor *stated* ({n(stats['hosted_safe_harbor_stated'])}) atau *partial* ({n(stats['hosted_safe_harbor_partial'])}) menurut listing platform — tidak pernah dinaikkan di sini menjadi “explicit” terverifikasi.",
+                f"🛡️ on platform pages means safe harbor *stated* ({n(stats['hosted_safe_harbor_stated'])}) or *partial* ({n(stats['hosted_safe_harbor_partial'])}) by the platform listing; never upgraded here to verified “explicit”.",
+                f"🛡️ di halaman platform berarti safe harbor *stated* ({n(stats['hosted_safe_harbor_stated'])}) atau *partial* ({n(stats['hosted_safe_harbor_partial'])}) menurut listing platform; tidak pernah dinaikkan di sini menjadi “explicit” terverifikasi.",
             ))
         lines.extend(_details(
             T(f"Platform-hosted Programs ({n(stats['hosted_total'])})", f"Program Platform-hosted ({n(stats['hosted_total'])})"),
@@ -309,7 +309,7 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
             "",
         ]
         for doc in [d for d in platform_docs if d["kind"] == "external"]:
-            ext_body.append(f"- [{esc_text(doc['name'])}](directory/platforms/{doc['stem']}.md) — {n(len(doc['entries']))} {T('references', 'referensi')}"
+            ext_body.append(f"- [{esc_text(doc['name'])}](directory/platforms/{doc['stem']}.md) · {n(len(doc['entries']))} {T('references', 'referensi')}"
                             + (f" · {T('synced', 'sinkron')} `{doc['synced_at']}`" if doc.get("synced_at") else ""))
         lines.extend(_details(
             T(f"External Directories ({n(stats['external_total'])})", f"Direktori Eksternal ({n(stats['external_total'])})"),
@@ -376,7 +376,7 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
             "",
             f"- [{T('Researcher Guide & Safety Rules', 'Panduan Peneliti & Etika Pengujian')}]({'GUIDE.md' if not is_id else 'GUIDE-id.md'})",
             f"- [Do-Not-Test ({n(len(dnt))})]({'directory/do-not-test.md' if not is_id else 'directory/do-not-test-id.md'})",
-            f"- [{T('Contributing — add or verify a program', 'Kontribusi — tambah atau verifikasi program')}](CONTRIBUTING.md)",
+            f"- [{T('Contributing: add or verify a program', 'Kontribusi: tambah atau verifikasi program')}](CONTRIBUTING.md)",
             "",
             "## " + T("Safety Notice", "Peringatan Keamanan"),
             "",

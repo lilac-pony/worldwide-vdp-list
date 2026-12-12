@@ -5,7 +5,7 @@
 **0 active VDPs/bounties** · **5 passive channels** · [National government (3)](#national-government-3) · [Subnational governments (2)](#subnational-governments-2)
 
 > 💰 Monetary bounty · 🛡️ Safe harbor (as stated) · 🏆 Hall of Fame · 📜 Certificate · 🏅 Public credit · ✉️ Appreciation letter · 🎁 Swag · 🔒 Restricted / invite-only · 📩 Passive only
-> *Absence of an icon does not prove a feature is unavailable — always check the official policy.*
+> *Absence of an icon does not prove a feature is unavailable; always check the official policy.*
 
 ## National government (3)
 
