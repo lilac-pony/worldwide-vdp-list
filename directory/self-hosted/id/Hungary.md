@@ -4,6 +4,9 @@
 
 **1 VDP & bounty aktif** · **1 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (1)](#perusahaan--platform-1)
 
+> 💰 Bounty berbayar · 🛡️ *Safe harbor* tertulis · 🏆 Hall of Fame · 📜 Sertifikat · 🏅 Kredit publik · ✉️ Surat apresiasi · 🎁 Suvenir · 🔒 Terbatas/khusus undangan · 📩 Pasif saja
+> *Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia — selalu periksa kebijakan resmi.*
+
 ## Pemerintah pusat (1)
 
 ### Kontak pelaporan pasif (1)
@@ -11,12 +14,31 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**NBSZ-NKI / Nemzeti Kiberbiztonsági Intézet (National Cyber Security Centre, Hungary)**](https://nki.gov.hu/) (`CSIRT@nki.gov.hu`, HU/EN) - CSIRT nasional Hungaria (NCSC-HU, di bawah Special Service for National Security). Insiden dan kerentanan dapat dilaporkan lewat email ke CSIRT@nki.gov.hu atau secara anonim ke hacker@nki.gov.hu, melalui telepon +36 1 336 4833, atau lewat antarmuka pelaporan incidens.nki.gov.hu.
+- [NBSZ-NKI / Nemzeti Kiberbiztonsági Intézet (National Cyber Security Centre, Hungary)](https://nki.gov.hu/) 📩
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Kontak: `CSIRT@nki.gov.hu`
+  - PGP: https://nki.gov.hu/wp-content/uploads/2019/08/Nemzeti-Kibervédelmi-Intézet_0x1D16DFE7_public-1.asc
+  - Bahasa: HU/EN
+  - Domain: `nki.gov.hu`
+  - Kanal: email, cert
+  - CSIRT nasional Hungaria (NCSC-HU, di bawah Special Service for National Security). Insiden dan kerentanan dapat dilaporkan lewat email ke CSIRT@nki.gov.hu atau secara anonim ke hacker@nki.gov.hu, melalui telepon +36 1 336 4833, atau lewat antarmuka pelaporan incidens.nki.gov.hu.
+
+  </details>
 
 ## Perusahaan & platform (1)
 
-- [**webonic.hu**](https://www.websupport.sk/support/kb/nahlasenie-zranitelnosti/) · `security@websupport.sk` · **Safe harbor:** Belum diketahui
-  Penyedia hosting Slovakia WebSupport menerbitkan panduan pelaporan kerentanan di basis pengetahuannya.
+- [webonic.hu](https://www.websupport.sk/support/kb/nahlasenie-zranitelnosti/)
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Kontak: `security@websupport.sk`
+  - Domain: `websupport.sk`
+  - Kanal: email
+  - Penyedia hosting Slovakia WebSupport menerbitkan panduan pelaporan kerentanan di basis pengetahuannya.
+
+  </details>
 
 ---
 *Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

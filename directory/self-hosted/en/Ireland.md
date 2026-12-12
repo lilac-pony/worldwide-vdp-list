@@ -4,13 +4,23 @@
 
 **1 active VDPs/bounties** · **1 passive channels** · [National government (1)](#national-government-1) · [Universities & institutions (1)](#universities--institutions-1)
 
+> 💰 Monetary bounty · 🛡️ Safe harbor (as stated) · 🏆 Hall of Fame · 📜 Certificate · 🏅 Public credit · ✉️ Appreciation letter · 🎁 Swag · 🔒 Restricted / invite-only · 📩 Passive only
+> *Absence of an icon does not prove a feature is unavailable — always check the official policy.*
+
 ## National government (1)
 
-- [**NCSC CVD**](https://www.ncsc.gov.ie/NCSC_CVD/) · `cvdreport@ncsc.gov.ie` · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
-  National Cyber Security Centre CVD contact; reports handled via email / security contact; coordinated disclosure framework; operational guidance for vulnerability reporting.
-  <details><summary>Safe harbor quote</summary>
+- [NCSC CVD](https://www.ncsc.gov.ie/NCSC_CVD/) 🛡️ 🏆
+  <details>
+  <summary>Additional information</summary>
 
-  - **Safe harbor quote:** "The National Cyber Security Centre will not initiate legal action against any individual or entity that conducts security research and discloses vulnerabilities to us in accordance with this policy."
+  - Contact: `cvdreport@ncsc.gov.ie`
+  - Safe harbor: Explicit
+  - Safe harbor quote: "The National Cyber Security Centre will not initiate legal action against any individual or entity that conducts security research and discloses vulnerabilities to us in accordance with this policy."
+  - Recognition: Hall of Fame
+  - Languages: EN
+  - Domains: `ncsc.gov.ie`
+  - Channels: email, form
+  - National Cyber Security Centre CVD contact; reports handled via email / security contact; coordinated disclosure framework; operational guidance for vulnerability reporting.
 
   </details>
 
@@ -21,7 +31,18 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**Irish Centre for High-End Computing (ICHEC)**](https://www.ichec.ie/itsecurity/responsible-disclosure) (`responsible-disclosure@ichec.ie`, EN) - Explicitly "not an invitation to actively scan our network"; no physical-security, third-party, social engineering, DoS, malware or spam testing. 1- and 5-working-day response targets; reports kept anonymous and personal details not passed on without permission. Reporter may be named in the weakness report if desired.
+- [Irish Centre for High-End Computing (ICHEC)](https://www.ichec.ie/itsecurity/responsible-disclosure) 📩 ✉️
+  <details>
+  <summary>Additional information</summary>
+
+  - Contact: `responsible-disclosure@ichec.ie`
+  - Recognition: Appreciation letter
+  - Languages: EN
+  - Domains: `ichec.ie`
+  - Channels: email
+  - Explicitly "not an invitation to actively scan our network"; no physical-security, third-party, social engineering, DoS, malware or spam testing. 1- and 5-working-day response targets; reports kept anonymous and personal details not passed on without permission. Reporter may be named in the weakness report if desired.
+
+  </details>
 
 ---
 *Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

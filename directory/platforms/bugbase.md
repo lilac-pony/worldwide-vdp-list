@@ -3,30 +3,249 @@
 [Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
 
 > [!NOTE]
-> **20 public programs** synced from Bugbase (last synced `2026-12-12`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing.
+> **20 public programs** synced from Bugbase (last synced `2026-12-12`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs.
 
-| Program | Country | Type | Reward | In-scope | State |
-|---|---|---|---|---:|---|
-| [Airmeet](https://bugbase.ai/programs/airmeet) | IN | unknown | VDP | 0 | open |
-| [Axion Ray VDP](https://bugbase.ai/programs/axionray) | IN | unknown | VDP | 2 | open |
-| [boAt Lifestyle](https://bugbase.ai/programs/boat-lifestyle) | IN | unknown | VDP | 1 | open |
-| [BugBase](https://bugbase.ai/programs/bugbase) | IN | unknown | up to 500 USD | 4 | open |
-| [Cloud Software Group](https://bugbase.ai/programs/cloud-software-group) | IN | unknown | up to 10,000 USD | 1 | open |
-| [dekco.ai](https://bugbase.ai/programs/dekcoai) | IN | unknown | VDP | 0 | open |
-| [FourCore VDP](https://bugbase.ai/programs/fourcore) | IN | unknown | VDP | 0 | open |
-| [Groww BugBounty](https://bugbase.ai/programs/groww) | IN | unknown | up to 3,000 USD | 0 | open |
-| [Happy Numbers](https://bugbase.ai/programs/happynumbers) | IN | unknown | VDP | 0 | open |
-| [Moreficent Bug Bounty](https://bugbase.ai/programs/moreficent_bug_bounty) | IN | unknown | VDP | 0 | open |
-| [Needl.Ai](https://bugbase.ai/programs/needl.ai) | IN | unknown | VDP | 0 | open |
-| [OLX India](https://bugbase.ai/programs/olx) | IN | unknown | VDP | 0 | open |
-| [Razorpay BugBounty](https://bugbase.ai/programs/razorpay-bugbounty) | IN | unknown | up to 3,000 USD | 1 | open |
-| [Shelfmerch VDP](https://bugbase.ai/programs/shelfmerch) | IN | unknown | VDP | 1 | open |
-| [SilverTouch-VDP](https://bugbase.ai/programs/silvertouch-vdp) | IN | unknown | VDP | 0 | open |
-| [Socialveins Bug Bounty](https://bugbase.ai/programs/socialveins-bug-bounty) | IN | unknown | VDP | 2 | open |
-| [Subspace Money](https://bugbase.ai/programs/subspace) | IN | unknown | VDP | 0 | open |
-| [Tata Motors](https://bugbase.ai/programs/tatamotors) | IN | unknown | VDP | 0 | open |
-| [Think Future Technology VDP](https://bugbase.ai/programs/thinkfuturetechnologies) | IN | unknown | VDP | 2 | open |
-| [Vibinex](https://bugbase.ai/programs/vibinex) | IN | unknown | VDP | 0 | open |
+> 💰 Monetary bounty · 🛡️ Safe harbor (as stated) · 🏆 Hall of Fame · 📜 Certificate · 🏅 Public credit · ✉️ Appreciation letter · 🎁 Swag · 🔒 Restricted / invite-only · 📩 Passive only
+> *Absence of an icon does not prove a feature is unavailable — always check the official policy.*
+
+- [Airmeet](https://bugbase.ai/programs/airmeet)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 0
+  - Out-of-scope assets: 5
+  - Country: IN (inferred by scraper, unverified)
+  - Website: https://www.airmeet.com
+
+  </details>
+- [Axion Ray VDP](https://bugbase.ai/programs/axionray)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 2
+  - Out-of-scope assets: 0
+  - Country: IN (inferred by scraper, unverified)
+
+  </details>
+- [boAt Lifestyle](https://bugbase.ai/programs/boat-lifestyle)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 1
+  - Out-of-scope assets: 15
+  - Country: IN (inferred by scraper, unverified)
+  - Website: https://boat-lifestyle.com
+  - Platform-managed program
+
+  </details>
+- [BugBase](https://bugbase.ai/programs/bugbase) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 500 USD)
+  - Submission state: open
+  - In-scope assets: 4
+  - Out-of-scope assets: 1
+  - Country: IN (inferred by scraper, unverified)
+  - Website: https://bugbase.in
+  - Platform-managed program
+
+  </details>
+- [Cloud Software Group](https://bugbase.ai/programs/cloud-software-group) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 10,000 USD)
+  - Submission state: open
+  - In-scope assets: 1
+  - Out-of-scope assets: 2
+  - Country: IN (inferred by scraper, unverified)
+
+  </details>
+- [dekco.ai](https://bugbase.ai/programs/dekcoai)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 0
+  - Out-of-scope assets: 1
+  - Country: IN (inferred by scraper, unverified)
+
+  </details>
+- [FourCore VDP](https://bugbase.ai/programs/fourcore)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 0
+  - Out-of-scope assets: 1
+  - Country: IN (inferred by scraper, unverified)
+  - Website: https://fourcore.io
+
+  </details>
+- [Groww BugBounty](https://bugbase.ai/programs/groww) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 3,000 USD)
+  - Submission state: open
+  - In-scope assets: 0
+  - Out-of-scope assets: 49
+  - Country: IN (inferred by scraper, unverified)
+  - Website: https://groww.in
+
+  </details>
+- [Happy Numbers](https://bugbase.ai/programs/happynumbers)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 0
+  - Out-of-scope assets: 1
+  - Country: IN (inferred by scraper, unverified)
+  - Website: https://happynumbers.com
+
+  </details>
+- [Moreficent Bug Bounty](https://bugbase.ai/programs/moreficent_bug_bounty)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 0
+  - Out-of-scope assets: 0
+  - Country: IN (inferred by scraper, unverified)
+
+  </details>
+- [Needl.Ai](https://bugbase.ai/programs/needl.ai)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 0
+  - Out-of-scope assets: 4
+  - Country: IN (inferred by scraper, unverified)
+  - Website: https://needl.ai
+  - Platform-managed program
+
+  </details>
+- [OLX India](https://bugbase.ai/programs/olx)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 0
+  - Out-of-scope assets: 3
+  - Country: IN (inferred by scraper, unverified)
+
+  </details>
+- [Razorpay BugBounty](https://bugbase.ai/programs/razorpay-bugbounty) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 3,000 USD)
+  - Submission state: open
+  - In-scope assets: 1
+  - Out-of-scope assets: 3
+  - Country: IN (inferred by scraper, unverified)
+  - Website: https://razorpay.com
+
+  </details>
+- [Shelfmerch VDP](https://bugbase.ai/programs/shelfmerch)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 1
+  - Out-of-scope assets: 0
+  - Country: IN (inferred by scraper, unverified)
+
+  </details>
+- [SilverTouch-VDP](https://bugbase.ai/programs/silvertouch-vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 0
+  - Out-of-scope assets: 2
+  - Country: IN (inferred by scraper, unverified)
+  - Website: https://hrms.silvertouch.com
+
+  </details>
+- [Socialveins Bug Bounty](https://bugbase.ai/programs/socialveins-bug-bounty)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 2
+  - Out-of-scope assets: 1
+  - Country: IN (inferred by scraper, unverified)
+  - Website: https://app.socialveins.com
+
+  </details>
+- [Subspace Money](https://bugbase.ai/programs/subspace)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 0
+  - Out-of-scope assets: 2
+  - Country: IN (inferred by scraper, unverified)
+  - Website: https://subspace.money
+
+  </details>
+- [Tata Motors](https://bugbase.ai/programs/tatamotors)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 0
+  - Out-of-scope assets: 1
+  - Country: IN (inferred by scraper, unverified)
+  - Website: https://tatamotors.com
+  - Platform-managed program
+
+  </details>
+- [Think Future Technology VDP](https://bugbase.ai/programs/thinkfuturetechnologies)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 2
+  - Out-of-scope assets: 1
+  - Country: IN (inferred by scraper, unverified)
+  - Website: https://www.tftus.com
+
+  </details>
+- [Vibinex](https://bugbase.ai/programs/vibinex)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 0
+  - Out-of-scope assets: 1
+  - Country: IN (inferred by scraper, unverified)
+  - Website: https://vibinex.com
+
+  </details>
 
 ---
 *Auto-generated from [`data/platforms/`](../../data/platforms/) via `vdp-atlas-scraper`. Do not edit manually.*

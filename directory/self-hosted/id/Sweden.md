@@ -4,6 +4,9 @@
 
 **10 VDP & bounty aktif** · **23 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (21)](#pemerintah-daerah-21) · [Perusahaan & platform (7)](#perusahaan--platform-7) · [Universitas & institusi (4)](#universitas--institusi-4)
 
+> 💰 Bounty berbayar · 🛡️ *Safe harbor* tertulis · 🏆 Hall of Fame · 📜 Sertifikat · 🏅 Kredit publik · ✉️ Surat apresiasi · 🎁 Suvenir · 🔒 Terbatas/khusus undangan · 📩 Pasif saja
+> *Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia — selalu periksa kebijakan resmi.*
+
 ## Pemerintah pusat (1)
 
 ### Kontak pelaporan pasif (1)
@@ -11,30 +14,59 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**CERT-SE (Swedish national CERT)**](https://www.cert.se/) (`cert@cert.se`, SV/EN)
+- [CERT-SE (Swedish national CERT)](https://www.cert.se/) 📩
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Kontak: `cert@cert.se`
+  - Kebijakan: https://www.cert.se/coordinatedvulnerabilitydisclosure
+  - security.txt: https://cert.se/.well-known/security.txt
+  - Bahasa: SV/EN
+  - Domain: `cert.se`
+  - Kanal: email, security_txt, cert
+
+  </details>
 
 ## Pemerintah daerah (21)
 
-- [**City of Stockholm**](https://start.stockholm/om-webbplatsen/rapportera-sakerhetsbrister/) · `security@stockholm.se` · **Safe harbor:** Eksplisit · SV
-  Halaman resmi "Rapportera säkerhetsbrister" (diperbarui 2025-11-13): komitmen tertulis tidak mengambil tindakan hukum untuk pelaporan itikad baik tanpa kerusakan; laporan anonim diterima; scope situs web kota; tanpa HoF.
-  <details><summary>Kutipan safe harbor</summary>
+- [City of Stockholm](https://start.stockholm/om-webbplatsen/rapportera-sakerhetsbrister/) 🛡️
+  <details>
+  <summary>Informasi tambahan</summary>
 
-  - **Kutipan safe harbor:** "Vi kommer inte att vidta några rättsliga åtgärder mot dig som rapporterar i god tro och utan att orsaka skada."
+  - Kontak: `security@stockholm.se`
+  - Safe harbor: Eksplisit
+  - Kutipan safe harbor: "Vi kommer inte att vidta några rättsliga åtgärder mot dig som rapporterar i god tro och utan att orsaka skada."
+  - Bahasa: SV
+  - Domain: `start.stockholm`
+  - Kanal: email
+  - Halaman resmi "Rapportera säkerhetsbrister" (diperbarui 2025-11-13): komitmen tertulis tidak mengambil tindakan hukum untuk pelaporan itikad baik tanpa kerusakan; laporan anonim diterima; scope situs web kota; tanpa HoF.
 
   </details>
 
-- [**Sotenäs kommun**](https://www.sotenas.se/sidor/ovriga/information-om-webbplatsen/sakerhetsrapportering) · `info@sotenas.se` · **Safe harbor:** Eksplisit · SV/EN
-  <details><summary>Kutipan safe harbor</summary>
+- [Sotenäs kommun](https://www.sotenas.se/sidor/ovriga/information-om-webbplatsen/sakerhetsrapportering) 🛡️
+  <details>
+  <summary>Informasi tambahan</summary>
 
-  - **Kutipan safe harbor:** "Vi vidtar inga rättsliga åtgärder mot dig som följer denna policy och agerar ansvarsfullt."
+  - Kontak: `info@sotenas.se`
+  - Safe harbor: Eksplisit
+  - Kutipan safe harbor: "Vi vidtar inga rättsliga åtgärder mot dig som följer denna policy och agerar ansvarsfullt."
+  - Bahasa: SV/EN
+  - Domain: `sotenas.se`
+  - Kanal: email
 
   </details>
 
-- [**Täby kommun**](https://www.taby.se/sakerhetsbrist) · `cyberincident@taby.se` · **Safe harbor:** Eksplisit · EN/SV
-  Halaman pelaporan bertanggung jawab milik kotamadya: "Vi välkomnar rapporter från dig som upptäcker en möjlig sårbarhet." Aturan meminta peneliti tidak mengeksploitasi lebih dari yang diperlukan untuk membuktikan, tidak membaca/mengubah/menghapus data, dan tidak mengganggu ketersediaan layanan. Janji: "Vi vidtar inga rättsliga åtgärder mot personer som i god tro följer dessa riktlinjer och rapporterar säkerhetsbrister ansvarsfullt." Kontak: cyberincident@taby.se; konfirmasi dalam beberapa hari kerja. Tidak ada hadiah atau pengakuan.
-  <details><summary>Kutipan safe harbor</summary>
+- [Täby kommun](https://www.taby.se/sakerhetsbrist) 🛡️
+  <details>
+  <summary>Informasi tambahan</summary>
 
-  - **Kutipan safe harbor:** "Vi vidtar inga rättsliga åtgärder mot personer som i god tro följer dessa riktlinjer och rapporterar säkerhetsbrister ansvarsfullt."
+  - Kontak: `cyberincident@taby.se`
+  - Safe harbor: Eksplisit
+  - Kutipan safe harbor: "Vi vidtar inga rättsliga åtgärder mot personer som i god tro följer dessa riktlinjer och rapporterar säkerhetsbrister ansvarsfullt."
+  - Bahasa: EN/SV
+  - Domain: `taby.se`
+  - Kanal: email
+  - Halaman pelaporan bertanggung jawab milik kotamadya: "Vi välkomnar rapporter från dig som upptäcker en möjlig sårbarhet." Aturan meminta peneliti tidak mengeksploitasi lebih dari yang diperlukan untuk membuktikan, tidak membaca/mengubah/menghapus data, dan tidak mengganggu ketersediaan layanan. Janji: "Vi vidtar inga rättsliga åtgärder mot personer som i god tro följer dessa riktlinjer och rapporterar säkerhetsbrister ansvarsfullt." Kontak: cyberincident@taby.se; konfirmasi dalam beberapa hari kerja. Tidak ada hadiah atau pengakuan.
 
   </details>
 
@@ -43,52 +75,295 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**Alingsås kommun**](https://www.alingsas.se/) (`it@alingsas.se`, SV) - security.txt sudah melewati tanggal Expires (2026-09-30) tetapi masih dipublikasikan di alingsas.se/security.txt.
-- [**Göteborgs Stad**](https://goteborg.se/.well-known/security.txt) (`it-sak-soc@intraservice.goteborg.se`, EN/SV) - Kontak it-sak-soc@intraservice.goteborg.se; berlaku hingga 2027-02-09. Hanya saluran kontak; tanpa kebijakan, izin pengujian, atau pernyataan safe harbor di file tersebut.
-- [**Helsingborgs stad**](https://helsingborg.se/) (`wpadmin@helsingborg.se`, SV)
-- [**Karlskrona kommun**](https://www.karlskrona.se/) (`csirt@karlskrona.se`, SV/EN)
-- [**Partille kommun**](https://www.partille.se/) (`kommunikation@partille.se`, SV)
-- [**Region Gävleborg**](https://regiongavleborg.se/) (`itsakerhet@regiongavleborg.se`, SV/EN)
-- [**Region Jämtland Härjedalen**](https://regionjh.se/) (`itsakerhet@regionjh.se`, SV/EN)
-- [**Region Kalmar län**](https://regionkalmar.se/) (`security@regionkalmar.se`, SV/EN)
-- [**Region Kronoberg**](https://regionkronoberg.se/) (`security@regionkronoberg.se`, SV/EN)
-- [**Region Stockholm**](https://regionstockholm.se/) (`externwebb@regionstockholm.se`, SV/EN)
-- [**Region Sörmland**](https://regionsormland.se/) (`security@regionsormland.se`, SV/EN)
-- [**Region Uppsala**](https://regionuppsala.se/) (`itsakerhet@regionuppsala.se`, SV/EN)
-- [**Region Västerbotten**](https://regionvasterbotten.se/) (`security@regionvasterbotten.se`, SV/EN) - Baris Contact di security.txt ditulis tanpa awalan mailto:. Berkas ini ditandatangani dengan PGP.
-- [**Region Östergötland**](https://regionostergotland.se/) (`security@regionostergotland.se`, SV/EN)
-- [**Skövde kommun**](https://www.skovde.se/) (`webb@skovde.se`, SV/EN)
-- [**Sunne kommun**](https://sunne.se/) (`cert@sunne.se`, SV/EN)
-- [**Södertälje kommun**](https://www.sodertalje.se/) (`kommunikation@sodertalje.se`, SV)
-- [**Trollhättans stad**](https://www.trollhattan.se/) (`sakerhet@trollhattan.se`, SV/EN)
+- [Alingsås kommun](https://www.alingsas.se/) 📩
+  <details>
+  <summary>Informasi tambahan</summary>
 
-## Perusahaan & platform (7)
+  - Kontak: `it@alingsas.se`
+  - security.txt: https://www.alingsas.se/security.txt
+  - Bahasa: SV
+  - Domain: `alingsas.se`
+  - Kanal: email, security_txt
+  - security.txt sudah melewati tanggal Expires (2026-09-30) tetapi masih dipublikasikan di alingsas.se/security.txt.
 
-- [**Accodeing**](https://accodeing.com/security/policy) · `info@accodeing.com` · **Safe harbor:** Belum diketahui
-  Accodeing to you adalah perusahaan layanan TI yang berbasis di Stockholm dengan kebijakan pengungkapan bertanggung jawab; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)
+  </details>
+- [Göteborgs Stad](https://goteborg.se/.well-known/security.txt) 📩
+  <details>
+  <summary>Informasi tambahan</summary>
 
-- [**Avanza**](https://www.avanza.se/sakerhet-villkor/sakerhet.html) · `securityreport@avanza.se` · **Safe harbor:** Belum diketahui
-  Avanza adalah bank daring dan pialang saham Swedia dengan halaman keamanan untuk melaporkan kerentanan.
+  - Kontak: `it-sak-soc@intraservice.goteborg.se`
+  - Bahasa: EN/SV
+  - Domain: `goteborg.se`
+  - Kanal: email, security_txt
+  - Kontak it-sak-soc@intraservice.goteborg.se; berlaku hingga 2027-02-09. Hanya saluran kontak; tanpa kebijakan, izin pengujian, atau pernyataan safe harbor di file tersebut.
 
-- [**BankID**](https://www.bankid.com/en/disclosure) · `responsible-disclosure@bankid.com` · **Safe harbor:** Belum diketahui
-  Penyedia identifikasi elektronik Swedia yang berkantor pusat di Stockholm.
+  </details>
+- [Helsingborgs stad](https://helsingborg.se/) 📩
+  <details>
+  <summary>Informasi tambahan</summary>
 
-- [**Min Stora Dag**](https://intl.betternow.org/security) · `security@betternow.org` · **Safe harbor:** Belum diketahui
-  BetterNow adalah platform penggalangan dana asal Swedia, dan halaman keamanan yang ditautkan mencakup layanan donasi internasionalnya.
+  - Kontak: `wpadmin@helsingborg.se`
+  - security.txt: https://helsingborg.se/.well-known/security.txt
+  - Bahasa: SV
+  - Domain: `helsingborg.se`
+  - Kanal: email, security_txt
 
-- [**SBAB**](https://www.sbab.se/1/sidfotsmeny_2/sakerhet/responsible_disclosure.html) · `sirt@sbab.se` · **Safe harbor:** Belum diketahui
-  SBAB, bank Swedia, menerbitkan kebijakan pengungkapan yang bertanggung jawab. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)
+  </details>
+- [Karlskrona kommun](https://www.karlskrona.se/) 📩
+  <details>
+  <summary>Informasi tambahan</summary>
 
-- [**Trustly**](https://www.trustly.com/security/disclosure) · **Safe harbor:** Parsial · **Pengakuan:** Hall of Fame · EN
-  Kebijakan pengungkapan bertanggung jawab dengan pengakuan hall of fame.
-  <details><summary>Kutipan safe harbor</summary>
+  - Kontak: `csirt@karlskrona.se`
+  - security.txt: https://www.karlskrona.se/.well-known/security.txt
+  - Bahasa: SV/EN
+  - Domain: `karlskrona.se`
+  - Kanal: email, security_txt
 
-  - **Kutipan safe harbor:** "Responsible disclosure policy for reporting security issues."
+  </details>
+- [Partille kommun](https://www.partille.se/) 📩
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Kontak: `kommunikation@partille.se`
+  - security.txt: https://www.partille.se/.well-known/security.txt
+  - Bahasa: SV
+  - Domain: `partille.se`
+  - Kanal: email, security_txt
+
+  </details>
+- [Region Gävleborg](https://regiongavleborg.se/) 📩 🏅
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Kontak: `itsakerhet@regiongavleborg.se`
+  - security.txt: https://regiongavleborg.se/.well-known/security.txt
+  - Hall of Fame: https://regiongavleborg.se/tack-for-samarbetet.html
+  - Pengakuan: Ucapan terima kasih
+  - Bahasa: SV/EN
+  - Domain: `regiongavleborg.se`
+  - Kanal: email, security_txt
+
+  </details>
+- [Region Jämtland Härjedalen](https://regionjh.se/) 📩
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Kontak: `itsakerhet@regionjh.se`
+  - security.txt: https://regionjh.se/.well-known/security.txt
+  - PGP: https://keys.openpgp.org/search?q=itsakerhet%40regionjh.se
+  - Bahasa: SV/EN
+  - Domain: `regionjh.se`
+  - Kanal: email, security_txt
+
+  </details>
+- [Region Kalmar län](https://regionkalmar.se/) 📩
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Kontak: `security@regionkalmar.se`
+  - security.txt: https://regionkalmar.se/.well-known/security.txt
+  - Bahasa: SV/EN
+  - Domain: `regionkalmar.se`
+  - Kanal: email, security_txt
+
+  </details>
+- [Region Kronoberg](https://regionkronoberg.se/) 📩
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Kontak: `security@regionkronoberg.se`
+  - security.txt: https://regionkronoberg.se/.well-known/security.txt
+  - Bahasa: SV/EN
+  - Domain: `regionkronoberg.se`, `kronoberg.se`
+  - Kanal: email, security_txt
+
+  </details>
+- [Region Stockholm](https://regionstockholm.se/) 📩
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Kontak: `externwebb@regionstockholm.se`
+  - security.txt: https://regionstockholm.se/.well-known/security.txt
+  - Bahasa: SV/EN
+  - Domain: `regionstockholm.se`
+  - Kanal: email, security_txt
+
+  </details>
+- [Region Sörmland](https://regionsormland.se/) 📩
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Kontak: `security@regionsormland.se`
+  - security.txt: https://regionsormland.se/.well-known/security.txt
+  - Bahasa: SV/EN
+  - Domain: `regionsormland.se`
+  - Kanal: email, security_txt
+
+  </details>
+- [Region Uppsala](https://regionuppsala.se/) 📩
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Kontak: `itsakerhet@regionuppsala.se`
+  - security.txt: https://regionuppsala.se/.well-known/security.txt
+  - PGP: https://keys.openpgp.org/search?q=itsakerhet%40regionuppsala.se
+  - Bahasa: SV/EN
+  - Domain: `regionuppsala.se`
+  - Kanal: email, security_txt
+
+  </details>
+- [Region Västerbotten](https://regionvasterbotten.se/) 📩
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Kontak: `security@regionvasterbotten.se`
+  - security.txt: https://regionvasterbotten.se/.well-known/security.txt
+  - PGP: https://regionvasterbotten.se/RV-public-key.txt
+  - Bahasa: SV/EN
+  - Domain: `regionvasterbotten.se`
+  - Kanal: email, security_txt
+  - Baris Contact di security.txt ditulis tanpa awalan mailto:. Berkas ini ditandatangani dengan PGP.
+
+  </details>
+- [Region Östergötland](https://regionostergotland.se/) 📩
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Kontak: `security@regionostergotland.se`
+  - security.txt: https://regionostergotland.se/.well-known/security.txt
+  - Bahasa: SV/EN
+  - Domain: `regionostergotland.se`
+  - Kanal: email, security_txt
+
+  </details>
+- [Skövde kommun](https://www.skovde.se/) 📩
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Kontak: `webb@skovde.se`
+  - security.txt: https://www.skovde.se/.well-known/security.txt
+  - Bahasa: SV/EN
+  - Domain: `skovde.se`
+  - Kanal: email, security_txt
+
+  </details>
+- [Sunne kommun](https://sunne.se/) 📩
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Kontak: `cert@sunne.se`
+  - security.txt: https://sunne.se/.well-known/security.txt
+  - Bahasa: SV/EN
+  - Domain: `sunne.se`
+  - Kanal: email, security_txt
+
+  </details>
+- [Södertälje kommun](https://www.sodertalje.se/) 📩
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Kontak: `kommunikation@sodertalje.se`
+  - security.txt: https://www.sodertalje.se/.well-known/security.txt
+  - Bahasa: SV
+  - Domain: `sodertalje.se`
+  - Kanal: email, security_txt
+
+  </details>
+- [Trollhättans stad](https://www.trollhattan.se/) 📩
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Kontak: `sakerhet@trollhattan.se`
+  - security.txt: https://www.trollhattan.se/.well-known/security.txt
+  - Bahasa: SV/EN
+  - Domain: `trollhattan.se`
+  - Kanal: email, security_txt
 
   </details>
 
-- [**Vattenfall**](https://group.vattenfall.com/site-assets/privacy-policy---general) · **Safe harbor:** Parsial · **Pengakuan:** Ucapan terima kasih · EN
-  Apresiasi/kredit publik diskresioner; tanpa SLA tertulis; kebijakan terkubur di halaman privasi (jarang diketahui); kirim via formulir Zerocopter.
+## Perusahaan & platform (7)
+
+- [Accodeing](https://accodeing.com/security/policy)
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Kontak: `info@accodeing.com`
+  - Domain: `accodeing.com`
+  - Kanal: email
+  - Accodeing to you adalah perusahaan layanan TI yang berbasis di Stockholm dengan kebijakan pengungkapan bertanggung jawab; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)
+
+  </details>
+
+- [Avanza](https://www.avanza.se/sakerhet-villkor/sakerhet.html)
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Kontak: `securityreport@avanza.se`
+  - Domain: `avanza.se`
+  - Kanal: email
+  - Avanza adalah bank daring dan pialang saham Swedia dengan halaman keamanan untuk melaporkan kerentanan.
+
+  </details>
+
+- [BankID](https://www.bankid.com/en/disclosure)
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Kontak: `responsible-disclosure@bankid.com`
+  - Domain: `bankid.com`
+  - Kanal: email
+  - Penyedia identifikasi elektronik Swedia yang berkantor pusat di Stockholm.
+
+  </details>
+
+- [Min Stora Dag](https://intl.betternow.org/security)
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Kontak: `security@betternow.org`
+  - Domain: `intl.betternow.org`
+  - Kanal: email
+  - BetterNow adalah platform penggalangan dana asal Swedia, dan halaman keamanan yang ditautkan mencakup layanan donasi internasionalnya.
+
+  </details>
+
+- [SBAB](https://www.sbab.se/1/sidfotsmeny_2/sakerhet/responsible_disclosure.html)
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Kontak: `sirt@sbab.se`
+  - Domain: `sbab.se`
+  - Kanal: email
+  - SBAB, bank Swedia, menerbitkan kebijakan pengungkapan yang bertanggung jawab. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)
+
+  </details>
+
+- [Trustly](https://www.trustly.com/security/disclosure) 🛡️ 🏆 (parsial)
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Safe harbor: Parsial
+  - Kutipan safe harbor: "Responsible disclosure policy for reporting security issues."
+  - Pengakuan: Hall of Fame
+  - Bahasa: EN
+  - Domain: `trustly.com`
+  - Kanal: portal
+  - Kebijakan pengungkapan bertanggung jawab dengan pengakuan hall of fame.
+
+  </details>
+
+- [Vattenfall](https://group.vattenfall.com/site-assets/privacy-policy---general) 🛡️ 🏅 (parsial)
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Safe harbor: Parsial
+  - Pengakuan: Ucapan terima kasih
+  - Bahasa: EN
+  - Domain: `group.vattenfall.com`
+  - Kanal: form, portal
+  - Apresiasi/kredit publik diskresioner; tanpa SLA tertulis; kebijakan terkubur di halaman privasi (jarang diketahui); kirim via formulir Zerocopter.
+
+  </details>
 
 ## Universitas & institusi (4)
 
@@ -97,10 +372,51 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**Karlstads universitet**](https://kau.se/) (`abuse@kau.se`, SV/EN) - security.txt sudah melewati tanggal Expires (2026-06-04) tetapi masih dipublikasikan.
-- [**KTH Royal Institute of Technology**](https://www.kth.se/.well-known/security.txt) (`abuse@kth.se`, EN/SV) - Tanpa pengakuan terjanji; kontak security.txt abuse@kth.se (kedaluwarsa 31 Des 2026)
-- [**Lund University**](https://www.lunduniversity.lu.se/.well-known/security.txt) (`abuse@lu.se`, EN/SV) - Tanpa pengakuan terjanji; kontak security.txt abuse@lu.se / security@lu.se (kedaluwarsa 31 Des 2027)
-- [**UU-CSIRT (Uppsala University)**](https://www.uu.se/en/staff/service-and-tools/security-and-safety/report-incidents) (`security@uu.se`, SV/EN) - Laporkan intrusi, upaya intrusi, penyalahgunaan jaringan, dan insiden siber lain di infrastruktur universitas ke security@uu.se; tersedia tautan profil RFC 2350 UU-CSIRT. security.txt di uu.se adalah bawaan CMS SiteVision yang menunjuk ke soc@sitevision.se, bukan universitas, sehingga tidak dipakai di sini.
+- [Karlstads universitet](https://kau.se/) 📩
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Kontak: `abuse@kau.se`
+  - security.txt: https://kau.se/.well-known/security.txt
+  - Bahasa: SV/EN
+  - Domain: `kau.se`
+  - Kanal: email, security_txt
+  - security.txt sudah melewati tanggal Expires (2026-06-04) tetapi masih dipublikasikan.
+
+  </details>
+- [KTH Royal Institute of Technology](https://www.kth.se/.well-known/security.txt) 📩
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Kontak: `abuse@kth.se`
+  - Bahasa: EN/SV
+  - Domain: `kth.se`
+  - Kanal: email, security_txt
+  - Tanpa pengakuan terjanji; kontak security.txt abuse@kth.se (kedaluwarsa 31 Des 2026)
+
+  </details>
+- [Lund University](https://www.lunduniversity.lu.se/.well-known/security.txt) 📩
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Kontak: `abuse@lu.se`
+  - Bahasa: EN/SV
+  - Domain: `lunduniversity.lu.se`
+  - Kanal: email, security_txt
+  - Tanpa pengakuan terjanji; kontak security.txt abuse@lu.se / security@lu.se (kedaluwarsa 31 Des 2027)
+
+  </details>
+- [UU-CSIRT (Uppsala University)](https://www.uu.se/en/staff/service-and-tools/security-and-safety/report-incidents) 📩
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Kontak: `security@uu.se`
+  - Bahasa: SV/EN
+  - Domain: `uu.se`
+  - Kanal: email, cert
+  - Laporkan intrusi, upaya intrusi, penyalahgunaan jaringan, dan insiden siber lain di infrastruktur universitas ke security@uu.se; tersedia tautan profil RFC 2350 UU-CSIRT. security.txt di uu.se adalah bawaan CMS SiteVision yang menunjuk ke soc@sitevision.se, bukan universitas, sehingga tidak dipakai di sini.
+
+  </details>
 
 ---
 *Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

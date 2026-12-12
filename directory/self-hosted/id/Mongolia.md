@@ -4,6 +4,9 @@
 
 **0 VDP & bounty aktif** · **4 kontak pasif** · [Pemerintah pusat (3)](#pemerintah-pusat-3) · [Perusahaan & platform (1)](#perusahaan--platform-1)
 
+> 💰 Bounty berbayar · 🛡️ *Safe harbor* tertulis · 🏆 Hall of Fame · 📜 Sertifikat · 🏅 Kredit publik · ✉️ Surat apresiasi · 🎁 Suvenir · 🔒 Terbatas/khusus undangan · 📩 Pasif saja
+> *Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia — selalu periksa kebijakan resmi.*
+
 ## Pemerintah pusat (3)
 
 ### Kontak pelaporan pasif (3)
@@ -11,9 +14,38 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**MNCERT/CC (Mongolia)**](https://www.mncert.org) (`info@mncert.org`) - CERT komunitas non-pemerintah (anggota operasional APCERT/FIRST), pemantauan phishing dan statistik ancaman; kanal koordinasi, bukan VDP;. Mongolia punya tiga CERT: National CSIRT (ncsirt.gov.mn), MNCERT/CC NGO ini, dan Public CSIRT/CC (pubcert.mn, contact@pubcert.mn, berdiri 2023 di bawah Kementerian Pengembangan Digital) yang tercantum terpisah di halaman Mongolia.
-- [**National CSIRT of Mongolia (Mongolia)**](https://ncsirt.gov.mn/) (`contact@ncsirt.gov.mn`, MN/EN) - Mencakup situs pemerintah termasuk Kota Ulaanbaatar.
-- [**Public CSIRT of Mongolia (Pubcert) incident & vulnerability reporting**](https://pubcert.mn/en/rfc2350) (`contact@pubcert.mn`, MN/EN) - RFC 2350 §4.1 mencantumkan laporan kerentanan sebagai salah satu insiden yang ditangani. Kontak: contact@pubcert.mn, hotline 113, formulir daring https://www.113.mn/report/. Tidak ada ketentuan VDP publik, safe harbor, Hall of Fame, atau hadiah. Konstituen mencakup infrastruktur kritis, organisasi swasta, dan warga. Kelayakan peneliti asing tidak dinyatakan.
+- [MNCERT/CC (Mongolia)](https://www.mncert.org) 📩
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Kontak: `info@mncert.org`
+  - Domain: `mncert.org`
+  - Kanal: cert, email
+  - CERT komunitas non-pemerintah (anggota operasional APCERT/FIRST), pemantauan phishing dan statistik ancaman; kanal koordinasi, bukan VDP;. Mongolia punya tiga CERT: National CSIRT (ncsirt.gov.mn), MNCERT/CC NGO ini, dan Public CSIRT/CC (pubcert.mn, contact@pubcert.mn, berdiri 2023 di bawah Kementerian Pengembangan Digital) yang tercantum terpisah di halaman Mongolia.
+
+  </details>
+- [National CSIRT of Mongolia (Mongolia)](https://ncsirt.gov.mn/) 📩
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Kontak: `contact@ncsirt.gov.mn`
+  - Bahasa: MN/EN
+  - Domain: `ncsirt.gov.mn`
+  - Kanal: email
+  - Mencakup situs pemerintah termasuk Kota Ulaanbaatar.
+
+  </details>
+- [Public CSIRT of Mongolia (Pubcert) incident & vulnerability reporting](https://pubcert.mn/en/rfc2350) 📩
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Kontak: `contact@pubcert.mn`
+  - Bahasa: MN/EN
+  - Domain: `pubcert.mn`
+  - Kanal: email
+  - RFC 2350 §4.1 mencantumkan laporan kerentanan sebagai salah satu insiden yang ditangani. Kontak: contact@pubcert.mn, hotline 113, formulir daring https://www.113.mn/report/. Tidak ada ketentuan VDP publik, safe harbor, Hall of Fame, atau hadiah. Konstituen mencakup infrastruktur kritis, organisasi swasta, dan warga. Kelayakan peneliti asing tidak dinyatakan.
+
+  </details>
 
 ## Perusahaan & platform (1)
 
@@ -22,7 +54,18 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**DreamOn**](https://dreamon.mn/) (`security@dreamon.mn`, EN) - Halaman kepatuhan mengundang pengungkapan bertanggung jawab ke security@dreamon.mn; konfirmasi dalam satu hari kerja dan triase dalam lima hari. Tidak ada janji safe harbor.
+- [DreamOn](https://dreamon.mn/) 📩
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Kontak: `security@dreamon.mn`
+  - Kebijakan: https://dream.mn/compliance
+  - Bahasa: EN
+  - Domain: `dream.mn`, `dreamon.mn`
+  - Kanal: email
+  - Halaman kepatuhan mengundang pengungkapan bertanggung jawab ke security@dreamon.mn; konfirmasi dalam satu hari kerja dan triase dalam lima hari. Tidak ada janji safe harbor.
+
+  </details>
 
 ---
 *Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

@@ -4,6 +4,9 @@
 
 **0 VDP & bounty aktif** · **3 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (1)](#perusahaan--platform-1) · [Universitas & institusi (1)](#universitas--institusi-1)
 
+> 💰 Bounty berbayar · 🛡️ *Safe harbor* tertulis · 🏆 Hall of Fame · 📜 Sertifikat · 🏅 Kredit publik · ✉️ Surat apresiasi · 🎁 Suvenir · 🔒 Terbatas/khusus undangan · 📩 Pasif saja
+> *Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia — selalu periksa kebijakan resmi.*
+
 ## Pemerintah pusat (1)
 
 ### Kontak pelaporan pasif (1)
@@ -11,7 +14,17 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**ETHIO-CERT / INSA**](https://www.ethiocert.gov.et/) (`ethiocert@insa.gov.et`, EN) - Responsivitas ke peneliti asing diragukan; temuan pasif saja.
+- [ETHIO-CERT / INSA](https://www.ethiocert.gov.et/) 📩
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Kontak: `ethiocert@insa.gov.et`
+  - Bahasa: EN
+  - Domain: `ethiocert.gov.et`
+  - Kanal: email
+  - Responsivitas ke peneliti asing diragukan; temuan pasif saja.
+
+  </details>
 
 ## Perusahaan & platform (1)
 
@@ -20,7 +33,18 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**Commercial Bank of Ethiopia Vulnerability Disclosure**](https://combanketh.et/) (`cybersecurity@cbe.com.et`, EN) - Prosedur pengungkapan kerentanan yang diterbitkan sendiri oleh bank milik negara terbesar di Ethiopia, pertama terbit 25 Maret 2023. Cakupannya meliputi *.cbe.com.et, *.cbeib.com.et, *.combanketh.et, *.cbebirr.com.et, aplikasi seluler, dan desktop. Laporan dikirim ke cybersecurity@cbe.com.et (informationsecurity@cbe.com.et juga tercantum); peneliti diminta menunggu setidaknya 120 hari kerja sebelum mengungkapkan ke publik. Tidak ada hadiah maupun pengakuan. PDF kebijakan tidak dapat dijangkau saat verifikasi akhir pada 2026-12-10, jadi status safe harbor dicatat sebagai unknown.
+- [Commercial Bank of Ethiopia Vulnerability Disclosure](https://combanketh.et/) 📩
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Kontak: `cybersecurity@cbe.com.et`
+  - Kebijakan: https://combanketh.et/Security_Vulnerability_Disclosure_Standard_Procedure.pdf
+  - Bahasa: EN
+  - Domain: `combanketh.et`, `cbe.com.et`, `cbeib.com.et`, `cbebirr.com.et`
+  - Kanal: email
+  - Prosedur pengungkapan kerentanan yang diterbitkan sendiri oleh bank milik negara terbesar di Ethiopia, pertama terbit 25 Maret 2023. Cakupannya meliputi *.cbe.com.et, *.cbeib.com.et, *.combanketh.et, *.cbebirr.com.et, aplikasi seluler, dan desktop. Laporan dikirim ke cybersecurity@cbe.com.et (informationsecurity@cbe.com.et juga tercantum); peneliti diminta menunggu setidaknya 120 hari kerja sebelum mengungkapkan ke publik. Tidak ada hadiah maupun pengakuan. PDF kebijakan tidak dapat dijangkau saat verifikasi akhir pada 2026-12-10, jadi status safe harbor dicatat sebagai unknown.
+
+  </details>
 
 ## Universitas & institusi (1)
 
@@ -29,7 +53,18 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**Addis Ababa University**](https://aau.edu.et) (`ict@aau.edu.et`, EN) - Surat apresiasi terbukti (24 Agu 2026); temuan pasif saja, minta surat secara sopan.
+- [Addis Ababa University](https://aau.edu.et) 📩 ✉️
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Kontak: `ict@aau.edu.et`
+  - Pengakuan: Surat apresiasi
+  - Bahasa: EN
+  - Domain: `aau.edu.et`
+  - Kanal: email
+  - Surat apresiasi terbukti (24 Agu 2026); temuan pasif saja, minta surat secara sopan.
+
+  </details>
 
 ---
 *Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

@@ -4,13 +4,22 @@
 
 **1 VDP & bounty aktif** · **1 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2)
 
+> 💰 Bounty berbayar · 🛡️ *Safe harbor* tertulis · 🏆 Hall of Fame · 📜 Sertifikat · 🏅 Kredit publik · ✉️ Surat apresiasi · 🎁 Suvenir · 🔒 Terbatas/khusus undangan · 📩 Pasif saja
+> *Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia — selalu periksa kebijakan resmi.*
+
 ## Pemerintah pusat (2)
 
-- [**GovTech Agency / BtCIRT Vulnerability Disclosure Policy**](https://web.systems.gov.bt/vdp/?embed=1&domain=errh.gov.bt) · `cirt@btcirt.bt` · **Safe harbor:** Eksplisit · EN
-  ⚠️ Kelayakan bersyarat; "deep research" (pemindaian/exploitasi) hanya boleh dilakukan peneliti terdaftar dengan persetujuan BtCIRT (cirt@btcirt.bt); tanpa izin tertulis, riset terbatas pada penjelajahan/inspeksi normal dan pelaporan temuan insidental. Policy memberi safe harbor eksplisit bila prosedur dipatuhi (penjelasan, anonimitas atas permintaan); konfirmasi ≤5 hari kerja; tanpa pengakuan dijanjikan; minta pengakuan tertulis. Halaman Kementerian Kesehatan adalah instansiasi per-domain dari VDP yang sama. **Batasan:** riset mendalam wajib registrasi dan persetujuan BtCIRT.
-  <details><summary>Kutipan safe harbor</summary>
+- [GovTech Agency / BtCIRT Vulnerability Disclosure Policy](https://web.systems.gov.bt/vdp/?embed=1&domain=errh.gov.bt) 🛡️ 🔒 riset mendalam wajib registrasi dan persetujuan BtCIRT
+  <details>
+  <summary>Informasi tambahan</summary>
 
-  - **Kutipan safe harbor:** "Researchers who act in good faith and adhere strictly to the provisions of this policy will not be subject to legal action."
+  - Kontak: `cirt@btcirt.bt`
+  - Safe harbor: Eksplisit
+  - Kutipan safe harbor: "Researchers who act in good faith and adhere strictly to the provisions of this policy will not be subject to legal action."
+  - Bahasa: EN
+  - Domain: `web.systems.gov.bt`
+  - Kanal: email
+  - ⚠️ Kelayakan bersyarat; "deep research" (pemindaian/exploitasi) hanya boleh dilakukan peneliti terdaftar dengan persetujuan BtCIRT (cirt@btcirt.bt); tanpa izin tertulis, riset terbatas pada penjelajahan/inspeksi normal dan pelaporan temuan insidental. Policy memberi safe harbor eksplisit bila prosedur dipatuhi (penjelasan, anonimitas atas permintaan); konfirmasi ≤5 hari kerja; tanpa pengakuan dijanjikan; minta pengakuan tertulis. Halaman Kementerian Kesehatan adalah instansiasi per-domain dari VDP yang sama.
 
   </details>
 
@@ -19,7 +28,16 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**zhichar.systems.gov.bt**](https://zhichar.systems.gov.bt/.well-known/security.txt) (`security@gov.bt`) - security.txt pemerintah; satu-satunya security.txt pemerintah Bhutan di luar VDP GovTech.
+- [zhichar.systems.gov.bt](https://zhichar.systems.gov.bt/.well-known/security.txt) 📩
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Kontak: `security@gov.bt`
+  - Domain: `zhichar.systems.gov.bt`
+  - Kanal: email, security_txt
+  - security.txt pemerintah; satu-satunya security.txt pemerintah Bhutan di luar VDP GovTech.
+
+  </details>
 
 ---
 *Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

@@ -4,6 +4,9 @@
 
 **0 active VDPs/bounties** · **3 passive channels** · [National government (2)](#national-government-2) · [Universities & institutions (1)](#universities--institutions-1)
 
+> 💰 Monetary bounty · 🛡️ Safe harbor (as stated) · 🏆 Hall of Fame · 📜 Certificate · 🏅 Public credit · ✉️ Appreciation letter · 🎁 Swag · 🔒 Restricted / invite-only · 📩 Passive only
+> *Absence of an icon does not prove a feature is unavailable — always check the official policy.*
+
 ## National government (2)
 
 ### Passive reporting channels (2)
@@ -11,8 +14,28 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**CSIRT-CR**](https://www.micitt.go.cr/micitt-informa/nacional) (`csirt@micitt.go.cr`, ES) - RFC 2350 constituency is public sector / strategic systems.
-- [**CSIRT-ICE (Instituto Costarricense de Electricidad)**](https://www.grupoice.com/wps/portal/ICE/Transparencia/ciberseguridad) (`csirt@ice.go.cr`, ES/EN) - CSIRT of Costa Rica's state-owned electricity and telecommunications company, with a 24/7 incident contact (csirt@ice.go.cr; slico@ice.go.cr outside office hours), an inline PGP key and an RFC 2350 profile. No safe harbor or reward is stated.
+- [CSIRT-CR](https://www.micitt.go.cr/micitt-informa/nacional) 📩
+  <details>
+  <summary>Additional information</summary>
+
+  - Contact: `csirt@micitt.go.cr`
+  - Languages: ES
+  - Domains: `micitt.go.cr`
+  - Channels: email
+  - RFC 2350 constituency is public sector / strategic systems.
+
+  </details>
+- [CSIRT-ICE (Instituto Costarricense de Electricidad)](https://www.grupoice.com/wps/portal/ICE/Transparencia/ciberseguridad) 📩
+  <details>
+  <summary>Additional information</summary>
+
+  - Contact: `csirt@ice.go.cr`
+  - Languages: ES/EN
+  - Domains: `grupoice.com`, `ice.go.cr`
+  - Channels: email
+  - CSIRT of Costa Rica's state-owned electricity and telecommunications company, with a 24/7 incident contact (csirt@ice.go.cr; slico@ice.go.cr outside office hours), an inline PGP key and an RFC 2350 profile. No safe harbor or reward is stated.
+
+  </details>
 
 ## Universities & institutions (1)
 
@@ -21,7 +44,15 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**UCR**](https://ci.ucr.ac.cr/comunicados-ciberseguridad) (ES) - Permission first.
+- [UCR](https://ci.ucr.ac.cr/comunicados-ciberseguridad) 📩
+  <details>
+  <summary>Additional information</summary>
+
+  - Languages: ES
+  - Domains: `ci.ucr.ac.cr`
+  - Permission first.
+
+  </details>
 
 ---
 *Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

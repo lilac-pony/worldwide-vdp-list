@@ -4,6 +4,9 @@
 
 **5 active VDPs/bounties** · **8 passive channels** · [National government (4)](#national-government-4) · [Companies & platforms (8)](#companies--platforms-8) · [Universities & institutions (1)](#universities--institutions-1)
 
+> 💰 Monetary bounty · 🛡️ Safe harbor (as stated) · 🏆 Hall of Fame · 📜 Certificate · 🏅 Public credit · ✉️ Appreciation letter · 🎁 Swag · 🔒 Restricted / invite-only · 📩 Passive only
+> *Absence of an icon does not prove a feature is unavailable — always check the official policy.*
+
 ## National government (4)
 
 ### Passive reporting channels (4)
@@ -11,46 +14,169 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**NCC-CSIRT (Nigerian Communications Commission Computer Security Incident Response Team)**](https://csirt.ncc.gov.ng/) (`incident@csirt.ncc.gov.ng`, EN) - Telecommunications-sector CSIRT of the Nigerian Communications Commission. Public intake: incident report form, vulnerability report form, +234-9-624-4000 (incident line) and published PGP keys. The pages read contain no safe-harbor statement.
-- [**ngCERT Vulnerability Report**](https://cert.gov.ng/vulnerability-report/individual) (`info@cert.gov.ng`, EN) - Nigeria's national CERT. Separate individual and corporate forms. No published VDP policy, scope or safe harbor on the form pages; treat as a report intake. Contact info@cert.gov.ng, +234 905 555 4499. Additional official link: (and /corporate)
-- [**NITDA-CERRT (Computer Emergency Readiness and Response Team)**](https://cerrt.nitda.gov.ng/) (`cerrt@nitda.gov.ng`, EN) - NITDA's government-sector CERT for federal public institutions. It runs a 24/7 incident hotline (+234 817 877 4580), a public incident report form covering phishing, malware, ransomware, unauthorized access, data breach and defacement, and publishes a PGP key. No public safe-harbor statement on the pages read.
-- [**OSPRE Nigeria (Office for Strategic Preparedness and Resilience) Responsible Disclosure**](https://osprenigeria.gov.ng/) (`security@osprenigeria.gov.ng`, EN) - Federal Government of Nigeria initiative under National Centre for Early Warning and Response Coordination. The Acceptable Use Policy (effective 1 July 2026, last updated 3 July 2026) includes a Responsible Security Disclosure section. Explicit safe harbor: 'Researchers acting in good faith within these bounds will not be pursued by OSPRE for the disclosure itself.' Prohibited: probing, scanning or testing vulnerabilities without authorisation. Reporting: security@osprenigeria.gov.ng. Emergency hotline: 0800-OSPRE-1 (toll-free, 24/7). No probe/scans allowed - passive in practice only. **Restriction:** Probing, scanning or testing vulnerabilities without authorisation is prohibited; report discovered vulnerabilities to security@osprenigeria.gov.ng..
+- [NCC-CSIRT (Nigerian Communications Commission Computer Security Incident Response Team)](https://csirt.ncc.gov.ng/) 📩
+  <details>
+  <summary>Additional information</summary>
+
+  - Contact: `incident@csirt.ncc.gov.ng`
+  - Policy: https://csirt.ncc.gov.ng/index.php/resources/rfc
+  - Submission: https://csirt.ncc.gov.ng/vulnerability-report-form
+  - PGP: https://csirt.ncc.gov.ng/index.php/resources/rfc
+  - Languages: EN
+  - Domains: `csirt.ncc.gov.ng`, `ncc.gov.ng`
+  - Channels: email, form, portal, cert
+  - Telecommunications-sector CSIRT of the Nigerian Communications Commission. Public intake: incident report form, vulnerability report form, +234-9-624-4000 (incident line) and published PGP keys. The pages read contain no safe-harbor statement.
+
+  </details>
+- [ngCERT Vulnerability Report](https://cert.gov.ng/vulnerability-report/individual) 📩
+  <details>
+  <summary>Additional information</summary>
+
+  - Contact: `info@cert.gov.ng`
+  - Languages: EN
+  - Domains: `cert.gov.ng`
+  - Channels: email, portal
+  - Nigeria's national CERT. Separate individual and corporate forms. No published VDP policy, scope or safe harbor on the form pages; treat as a report intake. Contact info@cert.gov.ng, +234 905 555 4499. Additional official link: (and /corporate)
+
+  </details>
+- [NITDA-CERRT (Computer Emergency Readiness and Response Team)](https://cerrt.nitda.gov.ng/) 📩
+  <details>
+  <summary>Additional information</summary>
+
+  - Contact: `cerrt@nitda.gov.ng`
+  - Submission: https://cerrt.nitda.gov.ng/contact/
+  - PGP: https://cerrt.nitda.gov.ng/wp-content/uploads/2026/03/NITDA-CERRT-PGP-PUBLIC-KEY-1.pdf
+  - Languages: EN
+  - Domains: `cerrt.nitda.gov.ng`, `nitda.gov.ng`
+  - Channels: email, form, portal, cert
+  - NITDA's government-sector CERT for federal public institutions. It runs a 24/7 incident hotline (+234 817 877 4580), a public incident report form covering phishing, malware, ransomware, unauthorized access, data breach and defacement, and publishes a PGP key. No public safe-harbor statement on the pages read.
+
+  </details>
+- [OSPRE Nigeria (Office for Strategic Preparedness and Resilience) Responsible Disclosure](https://osprenigeria.gov.ng/) 📩 🛡️ 🔒 Probing, scanning or testing vulnerabilities without authorisation is prohibited; report discovered vulnerabilities to security@osprenigeria.gov.ng.
+  <details>
+  <summary>Additional information</summary>
+
+  - Contact: `security@osprenigeria.gov.ng`
+  - Policy: https://osprenigeria.gov.ng/acceptable-use
+  - Safe harbor: Explicit
+  - Safe harbor quote: "Researchers acting in good faith within these bounds will not be pursued by OSPRE for the disclosure itself."
+  - Languages: EN
+  - Domains: `osprenigeria.gov.ng`
+  - Channels: email
+  - Federal Government of Nigeria initiative under National Centre for Early Warning and Response Coordination. The Acceptable Use Policy (effective 1 July 2026, last updated 3 July 2026) includes a Responsible Security Disclosure section. Explicit safe harbor: 'Researchers acting in good faith within these bounds will not be pursued by OSPRE for the disclosure itself.' Prohibited: probing, scanning or testing vulnerabilities without authorisation. Reporting: security@osprenigeria.gov.ng. Emergency hotline: 0800-OSPRE-1 (toll-free, 24/7). No probe/scans allowed - passive in practice only.
+
+  </details>
 
 ## Companies & platforms (8)
 
-- [**AAUA**](https://aaua.edu.ng/newupload/security/) · **Safe harbor:** None · EN
-  Very new program (Oct-Nov 2026); check the official page live for the exact email.
+- [AAUA](https://aaua.edu.ng/newupload/security/)
+  <details>
+  <summary>Additional information</summary>
 
-- [**Devwalls Security**](https://www.devwalls.com.ng/disclosure) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
-  Digital services platform security contact; vulnerability reporting channel; operational security coordination.
-  <details><summary>Safe harbor quote</summary>
-
-  - **Safe harbor quote:** "We will not initiate or support legal action against you for accidental, good-faith violations of this policy, provided you adhere to the ground rules below."
-
-  </details>
-
-- [**Jumia Group Security Vulnerability Disclosure**](https://group.jumia.com/security) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
-  Pan-African e-commerce group. Scope: *.jumia.* domains and Jumia iOS/Android apps. No social engineering, phishing, DDoS, spam or physical attacks. Report should include impact, reproduction steps/PoC and reporter handle. PGP key published. No geographic restriction stated.
-
-- [**Kuda Microfinance Bank**](https://www.kuda.com/) · `disclosure@kuda.com` · **Safe harbor:** Explicit · **Recognition:** Discretionary · **Reward:** Discretionary reward (No guaranteed bug bounty program. Any reward or recognition is at Kuda's sole discretion, based on severity, report quality and impact.) · EN
-  Public vulnerability disclosure policy published in the Policies page: report to disclosure@kuda.com, scope *.kuda.com, strict non-disclosure (public disclosure never permitted, even after resolution), discretionary rewards.
-  <details><summary>Safe harbor quote</summary>
-
-  - **Safe harbor quote:** "We will not take legal action against you concerning the report, provided you have strictly adhered to the Rules of Engagement and this responsible disclosure policy"
+  - Languages: EN
+  - Domains: `aaua.edu.ng`
+  - Channels: email
+  - Very new program (Oct-Nov 2026); check the official page live for the exact email.
 
   </details>
 
-- [**Moniepoint Vulnerability Disclosure Policy**](https://moniepoint.com/report-a-vulnerability) · **Safe harbor:** None · **Reward:** Discretionary reward · EN
-  Fintech. Policy lists prohibited actions (no exploitation, no destructive scanning, no DoS, no social engineering), confidentiality requirement, response/timeline promise. Submission goes directly to their HackerOne program. No geographic restriction stated.
+- [Devwalls Security](https://www.devwalls.com.ng/disclosure) 🛡️ 🏆
+  <details>
+  <summary>Additional information</summary>
+
+  - Safe harbor: Explicit
+  - Safe harbor quote: "We will not initiate or support legal action against you for accidental, good-faith violations of this policy, provided you adhere to the ground rules below."
+  - Recognition: Hall of Fame
+  - Languages: EN
+  - Domains: `devwalls.com.ng`
+  - Channels: portal
+  - Digital services platform security contact; vulnerability reporting channel; operational security coordination.
+
+  </details>
+
+- [Jumia Group Security Vulnerability Disclosure](https://group.jumia.com/security) 🏆
+  <details>
+  <summary>Additional information</summary>
+
+  - Recognition: Hall of Fame
+  - Languages: EN
+  - Domains: `group.jumia.com`
+  - Channels: email
+  - Pan-African e-commerce group. Scope: *.jumia.* domains and Jumia iOS/Android apps. No social engineering, phishing, DDoS, spam or physical attacks. Report should include impact, reproduction steps/PoC and reporter handle. PGP key published. No geographic restriction stated.
+
+  </details>
+
+- [Kuda Microfinance Bank](https://www.kuda.com/) 🛡️
+  <details>
+  <summary>Additional information</summary>
+
+  - Contact: `disclosure@kuda.com`
+  - Policy: https://www.kuda.com/policies/
+  - Safe harbor: Explicit
+  - Safe harbor quote: "We will not take legal action against you concerning the report, provided you have strictly adhered to the Rules of Engagement and this responsible disclosure policy"
+  - Recognition: Discretionary recognition
+  - Reward: Discretionary reward (No guaranteed bug bounty program. Any reward or recognition is at Kuda's sole discretion, based on severity, report quality and impact.)
+  - Languages: EN
+  - Domains: `kuda.com`
+  - Channels: email
+  - Public vulnerability disclosure policy published in the Policies page: report to disclosure@kuda.com, scope *.kuda.com, strict non-disclosure (public disclosure never permitted, even after resolution), discretionary rewards.
+
+  </details>
+
+- [Moniepoint Vulnerability Disclosure Policy](https://moniepoint.com/report-a-vulnerability)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: Discretionary reward
+  - Languages: EN
+  - Domains: `moniepoint.com`
+  - Channels: portal
+  - Fintech. Policy lists prohibited actions (no exploitation, no destructive scanning, no DoS, no social engineering), confidentiality requirement, response/timeline promise. Submission goes directly to their HackerOne program. No geographic restriction stated.
+
+  </details>
 
 ### Passive reporting channels (3)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**CEVA EFL Nigeria Responsible Disclosure**](https://efl.ng/en-ng/responsible-disclosure) (EN) - Logistics subsidiary of CEVA Logistics/CMA CGM. In scope: efl.africa and subdomains, efl.ng, myEFL customer portal. CEVA Logistics and CMA CGM Group systems are covered by the group programme at vdp.cma-cgm.com (group-level, not counted here). Use own accounts/data only; no DoS, high-volume automated tests, social engineering or physical attacks; give reasonable time before public sharing. Reports are acknowledged and tracked. No participant limit stated.
-- [**Jiji Vulnerability Disclosure**](https://jiji.ng) (`security@jijiafrica.com`, EN) - Jiji marketplace in Nigeria. Its security.txt names security@jijiafrica.com and a vulnerability disclosure policy at jiji.ng/vdp.txt; the policy is behind a Cloudflare challenge, so its text and safe harbor could not be read.
-- [**WhiteHat NG**](https://whitehat.ng/) (`cert@projectwhitehat.ng`, EN) - Community CERT/ISAC for Nigeria's cyberspace with a public coordinated vulnerability disclosure program. Accepts reports affecting Nigerian government, critical infrastructure and partner organizations; valid reports may be acknowledged in advisories with permission. Partners with ngCERT and the Nigeria Police National Cyber Crime Center.
+- [CEVA EFL Nigeria Responsible Disclosure](https://efl.ng/en-ng/responsible-disclosure) 📩
+  <details>
+  <summary>Additional information</summary>
+
+  - Languages: EN
+  - Domains: `efl.ng`
+  - Channels: email
+  - Logistics subsidiary of CEVA Logistics/CMA CGM. In scope: efl.africa and subdomains, efl.ng, myEFL customer portal. CEVA Logistics and CMA CGM Group systems are covered by the group programme at vdp.cma-cgm.com (group-level, not counted here). Use own accounts/data only; no DoS, high-volume automated tests, social engineering or physical attacks; give reasonable time before public sharing. Reports are acknowledged and tracked. No participant limit stated.
+
+  </details>
+- [Jiji Vulnerability Disclosure](https://jiji.ng) 📩
+  <details>
+  <summary>Additional information</summary>
+
+  - Contact: `security@jijiafrica.com`
+  - Policy: https://jiji.ng/vdp.txt
+  - security.txt: https://jiji.ng/.well-known/security.txt
+  - Languages: EN
+  - Domains: `jiji.ng`
+  - Channels: security_txt, email
+  - Jiji marketplace in Nigeria. Its security.txt names security@jijiafrica.com and a vulnerability disclosure policy at jiji.ng/vdp.txt; the policy is behind a Cloudflare challenge, so its text and safe harbor could not be read.
+
+  </details>
+- [WhiteHat NG](https://whitehat.ng/) 📩 🏅
+  <details>
+  <summary>Additional information</summary>
+
+  - Contact: `cert@projectwhitehat.ng`
+  - Policy: https://whitehat.ng/vdp/report/
+  - Submission: https://whitehat.ng/contact/?type=vulnerability
+  - Recognition: Thank-you credit
+  - Languages: EN
+  - Domains: `whitehat.ng`
+  - Channels: form, email, portal
+  - Community CERT/ISAC for Nigeria's cyberspace with a public coordinated vulnerability disclosure program. Accepts reports affecting Nigerian government, critical infrastructure and partner organizations; valid reports may be acknowledged in advisories with permission. Partners with ngCERT and the Nigeria Police National Cyber Crime Center.
+
+  </details>
 
 ## Universities & institutions (1)
 
@@ -59,7 +185,16 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**Covenant University**](https://covenantuniversity.edu.ng/.well-known/security.txt) (EN) - Permission first.
+- [Covenant University](https://covenantuniversity.edu.ng/.well-known/security.txt) 📩
+  <details>
+  <summary>Additional information</summary>
+
+  - Languages: EN
+  - Domains: `covenantuniversity.edu.ng`
+  - Channels: security_txt
+  - Permission first.
+
+  </details>
 
 ---
 *Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

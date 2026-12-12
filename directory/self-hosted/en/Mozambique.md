@@ -4,6 +4,9 @@
 
 **0 active VDPs/bounties** · **5 passive channels** · [National government (3)](#national-government-3) · [Subnational governments (2)](#subnational-governments-2)
 
+> 💰 Monetary bounty · 🛡️ Safe harbor (as stated) · 🏆 Hall of Fame · 📜 Certificate · 🏅 Public credit · ✉️ Appreciation letter · 🎁 Swag · 🔒 Restricted / invite-only · 📩 Passive only
+> *Absence of an icon does not prove a feature is unavailable — always check the official policy.*
+
 ## National government (3)
 
 ### Passive reporting channels (3)
@@ -11,9 +14,41 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**CERT-MZ**](https://cert.mz/) (`incident@cert.mz`, PT/EN) - CERT-MZ is an independent national CSIRT in Maputo, Mozambique, with an RFC 2350 profile and a Portuguese-language incident page that explicitly accepts reports of vulnerabilities in Mozambican systems. Reports go to incident@cert.mz and are handled confidentially in business hours. No testing authorization is given; the team acts in an advisory and coordination role only.
-- [**CSIRT.GOV**](https://csirt.gov.mz) (PT) - Government CSIRT reporting channel; national cybersecurity incident response contact; secure operational contact.
-- [**nCSIRT.Mz / INTIC**](http://ncsirt.mz/wp-content/uploads/2025/08/RFC-2350.pdf) (`reportar@csirt.mz`, PT) - National CSIRT (INTIC) RFC 2350 profile: incident coordination for state entities/critical infrastructure, incident notifications to reportar@csirt.mz; "Vulnerável" is only an incident type; no vulnerability-disclosure coordination service or safe harbor.
+- [CERT-MZ](https://cert.mz/) 📩
+  <details>
+  <summary>Additional information</summary>
+
+  - Contact: `incident@cert.mz`
+  - Policy: https://cert.mz/rfc2350
+  - Submission: https://cert.mz/incidente
+  - security.txt: https://cert.mz/.well-known/security.txt
+  - Languages: PT/EN
+  - Domains: `cert.mz`
+  - Channels: email, portal, security_txt
+  - CERT-MZ is an independent national CSIRT in Maputo, Mozambique, with an RFC 2350 profile and a Portuguese-language incident page that explicitly accepts reports of vulnerabilities in Mozambican systems. Reports go to incident@cert.mz and are handled confidentially in business hours. No testing authorization is given; the team acts in an advisory and coordination role only.
+
+  </details>
+- [CSIRT.GOV](https://csirt.gov.mz) 📩 🛡️ (partial)
+  <details>
+  <summary>Additional information</summary>
+
+  - Safe harbor: Partial
+  - Languages: PT
+  - Domains: `csirt.gov.mz`
+  - Government CSIRT reporting channel; national cybersecurity incident response contact; secure operational contact.
+
+  </details>
+- [nCSIRT.Mz / INTIC](http://ncsirt.mz/wp-content/uploads/2025/08/RFC-2350.pdf) 📩
+  <details>
+  <summary>Additional information</summary>
+
+  - Contact: `reportar@csirt.mz`
+  - Languages: PT
+  - Domains: `ncsirt.mz`
+  - Channels: email
+  - National CSIRT (INTIC) RFC 2350 profile: incident coordination for state entities/critical infrastructure, incident notifications to reportar@csirt.mz; "Vulnerável" is only an incident type; no vulnerability-disclosure coordination service or safe harbor.
+
+  </details>
 
 ## Subnational governments (2)
 
@@ -22,8 +57,26 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**Inhaca Municipality**](https://cminsaca.gov.mz/.well-known/security.txt) (PT) - Municipal security.txt with Gmail contact (verify live)
-- [**Pemba Municipality**](https://cmcpemba.gov.mz/.well-known/security.txt) (PT) - Municipal security.txt with Gmail contact (aggregator-sourced, verify live)
+- [Inhaca Municipality](https://cminsaca.gov.mz/.well-known/security.txt) 📩
+  <details>
+  <summary>Additional information</summary>
+
+  - Languages: PT
+  - Domains: `cminsaca.gov.mz`
+  - Channels: security_txt
+  - Municipal security.txt with Gmail contact (verify live)
+
+  </details>
+- [Pemba Municipality](https://cmcpemba.gov.mz/.well-known/security.txt) 📩
+  <details>
+  <summary>Additional information</summary>
+
+  - Languages: PT
+  - Domains: `cmcpemba.gov.mz`
+  - Channels: security_txt
+  - Municipal security.txt with Gmail contact (aggregator-sourced, verify live)
+
+  </details>
 
 ---
 *Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

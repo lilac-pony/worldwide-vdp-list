@@ -4,6 +4,9 @@
 
 **4 active VDPs/bounties** · **4 passive channels** · [National government (3)](#national-government-3) · [Companies & platforms (5)](#companies--platforms-5)
 
+> 💰 Monetary bounty · 🛡️ Safe harbor (as stated) · 🏆 Hall of Fame · 📜 Certificate · 🏅 Public credit · ✉️ Appreciation letter · 🎁 Swag · 🔒 Restricted / invite-only · 📩 Passive only
+> *Absence of an icon does not prove a feature is unavailable — always check the official policy.*
+
 ## National government (3)
 
 ### Passive reporting channels (3)
@@ -11,40 +14,115 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**KZ-CERT**](https://www.cert.gov.kz/) (`team@cert.gov.kz`) - Telegram @kzcert, hotline 1400; government-site vulnerabilities go via TumarOne (see PAID)
-- [**KZ-FinCERT (Agency for Regulation and Development of the Financial Market)**](https://www.gov.kz/org/ardfm/activities/15506?lang=en) (`cyberalarm@finreg.kz`, EN/RU) - The Information and Cybersecurity Department of the Agency for Regulation and Development of the Financial Market runs KZ-FinCERT for Kazakhstan's financial sector. The official page publishes the contact e-mail cyberalarm@finreg.kz and phone +7 (727) 237-10-28. No public VDP, reward or safe-harbor statement was found.
-- [**Medical Center of the Presidential Affairs Administration (bmcudp.kz)**](https://bmcudp.kz/) (`security@kazinsys.kz`, RU/KK/EN) - State hospital; its security.txt is maintained with developer Kazinsys and has no policy page.
+- [KZ-CERT](https://www.cert.gov.kz/) 📩
+  <details>
+  <summary>Additional information</summary>
+
+  - Contact: `team@cert.gov.kz`
+  - Domains: `cert.gov.kz`
+  - Channels: email
+  - Telegram @kzcert, hotline 1400; government-site vulnerabilities go via TumarOne (see PAID)
+
+  </details>
+- [KZ-FinCERT (Agency for Regulation and Development of the Financial Market)](https://www.gov.kz/org/ardfm/activities/15506?lang=en) 📩
+  <details>
+  <summary>Additional information</summary>
+
+  - Contact: `cyberalarm@finreg.kz`
+  - Languages: EN/RU
+  - Domains: `finreg.kz`, `gov.kz`
+  - Channels: email, cert
+  - The Information and Cybersecurity Department of the Agency for Regulation and Development of the Financial Market runs KZ-FinCERT for Kazakhstan's financial sector. The official page publishes the contact e-mail cyberalarm@finreg.kz and phone +7 (727) 237-10-28. No public VDP, reward or safe-harbor statement was found.
+
+  </details>
+- [Medical Center of the Presidential Affairs Administration (bmcudp.kz)](https://bmcudp.kz/) 📩
+  <details>
+  <summary>Additional information</summary>
+
+  - Contact: `security@kazinsys.kz`
+  - security.txt: https://bmcudp.kz/.well-known/security.txt
+  - Languages: RU/KK/EN
+  - Domains: `bmcudp.kz`
+  - Channels: security_txt, email
+  - State hospital; its security.txt is maintained with developer Kazinsys and has no policy page.
+
+  </details>
 
 ## Companies & platforms (5)
 
-- [**Beeline Kazakhstan (KaR-Tel LLP)**](https://beeline.kz/) · `security@beeline.kz` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN/RU
-  KaR-Tel LLP operates the Beeline brand in Kazakhstan. Its security.txt points to a responsible disclosure policy that accepts reports at security@beeline.kz, states it will not take legal action when the rules are followed, offers no monetary reward, and thanks past reporters.
-  <details><summary>Safe harbor quote</summary>
+- [Beeline Kazakhstan (KaR-Tel LLP)](https://beeline.kz/) 🛡️ 🏅
+  <details>
+  <summary>Additional information</summary>
 
-  - **Safe harbor quote:** "Beeline will not take legal action against users for disclosing vulnerabilities where the following rules have been complied with in the disclosure."
+  - Contact: `security@beeline.kz`
+  - Policy: https://beeline.kz/binaries/content/assets/example/responsible-disclosure-policy.pdf
+  - security.txt: https://beeline.kz/.well-known/security.txt
+  - Safe harbor: Explicit
+  - Safe harbor quote: "Beeline will not take legal action against users for disclosing vulnerabilities where the following rules have been complied with in the disclosure."
+  - Recognition: Thank-you credit
+  - Languages: EN/RU
+  - Domains: `beeline.kz`
+  - Channels: email, security_txt
+  - KaR-Tel LLP operates the Beeline brand in Kazakhstan. Its security.txt points to a responsible disclosure policy that accepts reports at security@beeline.kz, states it will not take legal action when the rules are followed, offers no monetary reward, and thanks past reporters.
 
   </details>
 
-- [**Freedom Bank Kazakhstan Vulnerability Reporting Policy**](https://bankffin.kz/en/vulnerability-reporting-policy) · **Safe harbor:** Explicit · EN/NO
-  Financial institution vulnerability reporting channel; security contact and coordinated disclosure guidelines; operational vulnerability handling.
-  <details><summary>Safe harbor quote</summary>
+- [Freedom Bank Kazakhstan Vulnerability Reporting Policy](https://bankffin.kz/en/vulnerability-reporting-policy) 🛡️
+  <details>
+  <summary>Additional information</summary>
 
-  - **Safe harbor quote:** "If you comply with the terms of this policy by informing us about a potential security issue, we consider it resolved and will not file a complaint with law enforcement agencies or initiate a civil claim in case of fair testing."
+  - Safe harbor: Explicit
+  - Safe harbor quote: "If you comply with the terms of this policy by informing us about a potential security issue, we consider it resolved and will not file a complaint with law enforcement agencies or initiate a civil claim in case of fair testing."
+  - Languages: EN/NO
+  - Domains: `bankffin.kz`
+  - Channels: email
+  - Financial institution vulnerability reporting channel; security contact and coordinated disclosure guidelines; operational vulnerability handling.
 
   </details>
 
-- [**Gamechanger (ТОО «Gamechanger»)**](https://gamechanger.kz/) · `Developers@Gamechanger.kz` · **Safe harbor:** None · **Recognition:** Thank-you credit · RU
-  Detailed policy with scope, prohibited actions and AI/prompt-injection rules. It explicitly says it does not grant permission for acts prohibited by Kazakh law and does not override legislation.
+- [Gamechanger (ТОО «Gamechanger»)](https://gamechanger.kz/) 🏅
+  <details>
+  <summary>Additional information</summary>
 
-- [**Tumar.One Bug Bounty Platform (bugbounty.kz / bugbounty.kg)**](https://tumar.one/) · **Safe harbor:** Partial · **Recognition:** Hall of Fame · **Reward:** Paid bounty (per program; platform quotes an average payout of USD 1,840 over the last 30 days) · EN/RU
-  Secondary, paid platform (not an unpaid VDP). Operated by KazHackStan LLP, Astana; the same platform runs bugbounty.kz and bugbounty.kg (Kyrgyzstan). Public programs are advertised for Kaspi, eGov, MBank, Kcell and others; "wall of fame" for top 10 each season. Programs are contractual, which authorizes testing, but no public safe-harbor statement was found in the public offer excerpt I read. Researchers worldwide are addressed.
+  - Contact: `Developers@Gamechanger.kz`
+  - Policy: https://gamechangercraft.kz/legal/vulnerability-disclosure
+  - Recognition: Thank-you credit
+  - Languages: RU
+  - Domains: `gamechanger.kz`, `gamechangercraft.kz`, `gamechangerweb.kz`
+  - Channels: email
+  - Detailed policy with scope, prohibited actions and AI/prompt-injection rules. It explicitly says it does not grant permission for acts prohibited by Kazakh law and does not override legislation.
+
+  </details>
+
+- [Tumar.One Bug Bounty Platform (bugbounty.kz / bugbounty.kg)](https://tumar.one/) 💰 🛡️ 🏆 (partial)
+  <details>
+  <summary>Additional information</summary>
+
+  - Safe harbor: Partial
+  - Recognition: Hall of Fame
+  - Reward: Paid bounty (per program; platform quotes an average payout of USD 1,840 over the last 30 days)
+  - Languages: EN/RU
+  - Domains: `tumar.one`
+  - Channels: portal
+  - Secondary, paid platform (not an unpaid VDP). Operated by KazHackStan LLP, Astana; the same platform runs bugbounty.kz and bugbounty.kg (Kyrgyzstan). Public programs are advertised for Kaspi, eGov, MBank, Kcell and others; "wall of fame" for top 10 each season. Programs are contractual, which authorizes testing, but no public safe-harbor statement was found in the public offer excerpt I read. Researchers worldwide are addressed.
+
+  </details>
 
 ### Passive reporting channels (1)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**Kazakhstan invest.gov.kz cluster**](https://invest.gov.kz/.well-known/security.txt) (`security@kazinsys.kz`) - security.txt cluster on government investment sites.
+- [Kazakhstan invest.gov.kz cluster](https://invest.gov.kz/.well-known/security.txt) 📩
+  <details>
+  <summary>Additional information</summary>
+
+  - Contact: `security@kazinsys.kz`
+  - Domains: `invest.gov.kz`
+  - Channels: email, security_txt
+  - security.txt cluster on government investment sites.
+
+  </details>
 
 ---
 *Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

@@ -3,18 +3,107 @@
 [Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
 
 > [!NOTE]
-> **8 public programs** synced from WhiteHub (last synced `2026-12-12`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing.
+> **8 public programs** synced from WhiteHub (last synced `2026-12-12`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs.
 
-| Program | Country | Type | Reward | In-scope | State |
-|---|---|---|---|---:|---|
-| [Android-ZBLibrary](https://whitehub.net/programs/zblibrary) | VN | unknown | VDP | 1 | open |
-| [CyStack](https://whitehub.net/programs/cystack) | VN | unknown | up to 100 USD | 4 | open |
-| [Farm](https://whitehub.net/programs/farm) | VN | unknown | VDP | 1 | open |
-| [Hackme](https://whitehub.net/programs/hackme) | VN | unknown | VDP | 0 | open |
-| [Locker Password Manager](https://whitehub.net/programs/locker) | VN | unknown | up to 100 USD | 1 | open |
-| [NukeViet](https://whitehub.net/programs/nukeviet) | VN | unknown | VDP | 1 | open |
-| [One Mount Group](https://whitehub.net/programs/one-mount) | VN | unknown | up to 20,000,000 VND | 0 | open |
-| [Vulnerability Disclosure](https://whitehub.net/programs/vdp) | VN | unknown | VDP | 0 | open |
+> 💰 Monetary bounty · 🛡️ Safe harbor (as stated) · 🏆 Hall of Fame · 📜 Certificate · 🏅 Public credit · ✉️ Appreciation letter · 🎁 Swag · 🔒 Restricted / invite-only · 📩 Passive only
+> *Absence of an icon does not prove a feature is unavailable — always check the official policy.*
+
+- [Android-ZBLibrary](https://whitehub.net/programs/zblibrary)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 1
+  - Out-of-scope assets: 0
+  - Country: VN (inferred by scraper, unverified)
+  - Platform-managed program
+
+  </details>
+- [CyStack](https://whitehub.net/programs/cystack) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 100 USD)
+  - Submission state: open
+  - In-scope assets: 4
+  - Out-of-scope assets: 0
+  - Country: VN (inferred by scraper, unverified)
+  - Platform-managed program
+
+  </details>
+- [Farm](https://whitehub.net/programs/farm)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 1
+  - Out-of-scope assets: 0
+  - Country: VN (inferred by scraper, unverified)
+  - Platform-managed program
+
+  </details>
+- [Hackme](https://whitehub.net/programs/hackme)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 0
+  - Out-of-scope assets: 0
+  - Country: VN (inferred by scraper, unverified)
+  - Platform-managed program
+
+  </details>
+- [Locker Password Manager](https://whitehub.net/programs/locker) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 100 USD)
+  - Submission state: open
+  - In-scope assets: 1
+  - Out-of-scope assets: 0
+  - Country: VN (inferred by scraper, unverified)
+  - Platform-managed program
+
+  </details>
+- [NukeViet](https://whitehub.net/programs/nukeviet)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 1
+  - Out-of-scope assets: 0
+  - Country: VN (inferred by scraper, unverified)
+  - Platform-managed program
+
+  </details>
+- [One Mount Group](https://whitehub.net/programs/one-mount) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 20,000,000 VND)
+  - Submission state: open
+  - In-scope assets: 0
+  - Out-of-scope assets: 0
+  - Country: VN (inferred by scraper, unverified)
+  - Platform-managed program
+
+  </details>
+- [Vulnerability Disclosure](https://whitehub.net/programs/vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 0
+  - Out-of-scope assets: 0
+  - Country: VN (inferred by scraper, unverified)
+  - Platform-managed program
+
+  </details>
 
 ---
 *Auto-generated from [`data/platforms/`](../../data/platforms/) via `vdp-atlas-scraper`. Do not edit manually.*

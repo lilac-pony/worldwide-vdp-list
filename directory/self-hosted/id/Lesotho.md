@@ -4,6 +4,9 @@
 
 **1 VDP & bounty aktif** · **1 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (1)](#perusahaan--platform-1)
 
+> 💰 Bounty berbayar · 🛡️ *Safe harbor* tertulis · 🏆 Hall of Fame · 📜 Sertifikat · 🏅 Kredit publik · ✉️ Surat apresiasi · 🎁 Suvenir · 🔒 Terbatas/khusus undangan · 📩 Pasif saja
+> *Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia — selalu periksa kebijakan resmi.*
+
 ## Pemerintah pusat (1)
 
 ### Kontak pelaporan pasif (1)
@@ -11,12 +14,30 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**Ls ComCSIRT**](https://comcsirt.ls/) (EN) - CSIRT nasional interim diluncurkan Jul 2026, anggota FIRST, advisory same/next-day.
+- [Ls ComCSIRT](https://comcsirt.ls/) 📩
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Bahasa: EN
+  - Domain: `comcsirt.ls`
+  - CSIRT nasional interim diluncurkan Jul 2026, anggota FIRST, advisory same/next-day.
+
+  </details>
 
 ## Perusahaan & platform (1)
 
-- [**Vodacom Lesotho M-PESA Bug Bounty**](https://www.vodacom.co.ls/terms-conditions/mpesa-bug-bounty-policy/) · `bugbounty@m-pesa.africa` · **Safe harbor:** Tidak ada · **Imbalan:** Berbayar (nominal tidak dipublikasikan (program privat HackerOne)) · EN
-  Covers M-PESA products/services. Out-of-scope subdomains: Uat, Oat, Mat, Dev, Jenkins, Sandpit, Nonprodss, Test. Public disclosure is not permitted. Reports go by email first; strong HackerOne reputation may earn a private-program invite. International payout is via HackerOne (subject to its sanctions/eligibility checks), not directly by Vodacom Lesotho. **Batasan:** karyawan/kontraktor aktif maupun mantan (dalam 3 tahun) Safaricom, Vodacom, dan Vodafone tidak memenuhi syarat.
+- [Vodacom Lesotho M-PESA Bug Bounty](https://www.vodacom.co.ls/terms-conditions/mpesa-bug-bounty-policy/) 💰 🔒 karyawan/kontraktor aktif maupun mantan (dalam 3 tahun) Safaricom, Vodacom, dan Vodafone tidak memenuhi syarat
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Kontak: `bugbounty@m-pesa.africa`
+  - Imbalan: Bounty berbayar (nominal tidak dipublikasikan (program privat HackerOne))
+  - Bahasa: EN
+  - Domain: `vodacom.co.ls`
+  - Kanal: email, portal
+  - Covers M-PESA products/services. Out-of-scope subdomains: Uat, Oat, Mat, Dev, Jenkins, Sandpit, Nonprodss, Test. Public disclosure is not permitted. Reports go by email first; strong HackerOne reputation may earn a private-program invite. International payout is via HackerOne (subject to its sanctions/eligibility checks), not directly by Vodacom Lesotho.
+
+  </details>
 
 ---
 *Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

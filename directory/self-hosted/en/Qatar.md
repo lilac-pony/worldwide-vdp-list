@@ -4,6 +4,9 @@
 
 **2 active VDPs/bounties** · **1 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (2)](#companies--platforms-2)
 
+> 💰 Monetary bounty · 🛡️ Safe harbor (as stated) · 🏆 Hall of Fame · 📜 Certificate · 🏅 Public credit · ✉️ Appreciation letter · 🎁 Swag · 🔒 Restricted / invite-only · 📩 Passive only
+> *Absence of an icon does not prove a feature is unavailable — always check the official policy.*
+
 ## National government (1)
 
 ### Passive reporting channels (1)
@@ -11,20 +14,45 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**Qatar**](https://ncsa.gov.qa/) (`cert@ncsa.gov.qa`, AR/EN) - Passive findings only.
+- [Qatar](https://ncsa.gov.qa/) 📩
+  <details>
+  <summary>Additional information</summary>
 
-## Companies & platforms (2)
-
-- [**Noqoody Payment Services**](https://www.noqoody.com/noqoody-responsible-disclosure) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
-  Acknowledgments credit with consent; exact email subject required; use sandbox/test cards.
-  <details><summary>Safe harbor quote</summary>
-
-  - **Safe harbor quote:** "Noqoody will treat security research conducted in good faith and in full compliance with this policy as authorised conduct. Where you meet all of the conditions below, we will not initiate or support a complaint, claim or legal proceeding against you in respect of that research"
+  - Contact: `cert@ncsa.gov.qa`
+  - Languages: AR/EN
+  - Domains: `ncsa.gov.qa`
+  - Channels: email
+  - Passive findings only.
 
   </details>
 
-- [**QatarEnergy**](https://www.qatarenergy.qa/en/whoweare/Documents/Responsible%20Disclosure%20-%20English.pdf) · `CyberIncidentReport@qatarenergy.qa` · **Safe harbor:** None · EN/AR
-  QatarEnergy publishes a Responsible Disclosure Policy for vulnerabilities in its systems and infrastructure. Reports go by email to CyberIncidentReport@qatarenergy.qa; anonymous reports are accepted, but without a name QatarEnergy cannot share follow-up updates. The policy offers no reward or public recognition, asks for confidentiality, and forbids automated scanning and DoS testing. **Restriction:** The policy asks researchers not to disclose a reported vulnerability to others without consulting QatarEnergy analysts, and prohibits automated scanning, denial-of-service testing and social engineering..
+## Companies & platforms (2)
+
+- [Noqoody Payment Services](https://www.noqoody.com/noqoody-responsible-disclosure) 🛡️ 🏅
+  <details>
+  <summary>Additional information</summary>
+
+  - Safe harbor: Explicit
+  - Safe harbor quote: "Noqoody will treat security research conducted in good faith and in full compliance with this policy as authorised conduct. Where you meet all of the conditions below, we will not initiate or support a complaint, claim or legal proceeding against you in respect of that research"
+  - Recognition: Thank-you credit
+  - Languages: EN
+  - Domains: `noqoody.com`
+  - Channels: email
+  - Acknowledgments credit with consent; exact email subject required; use sandbox/test cards.
+
+  </details>
+
+- [QatarEnergy](https://www.qatarenergy.qa/en/whoweare/Documents/Responsible%20Disclosure%20-%20English.pdf) 🔒 The policy asks researchers not to disclose a reported vulnerability to others without consulting QatarEnergy analysts, and prohibits automated scanning, denial-of-service testing and social engineering.
+  <details>
+  <summary>Additional information</summary>
+
+  - Contact: `CyberIncidentReport@qatarenergy.qa`
+  - Languages: EN/AR
+  - Domains: `qatarenergy.qa`
+  - Channels: email
+  - QatarEnergy publishes a Responsible Disclosure Policy for vulnerabilities in its systems and infrastructure. Reports go by email to CyberIncidentReport@qatarenergy.qa; anonymous reports are accepted, but without a name QatarEnergy cannot share follow-up updates. The policy offers no reward or public recognition, asks for confidentiality, and forbids automated scanning and DoS testing.
+
+  </details>
 
 ---
 *Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

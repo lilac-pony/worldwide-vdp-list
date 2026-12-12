@@ -4,6 +4,9 @@
 
 **2 active VDPs/bounties** · **5 passive channels** · [National government (2)](#national-government-2) · [Companies & platforms (4)](#companies--platforms-4) · [Universities & institutions (1)](#universities--institutions-1)
 
+> 💰 Monetary bounty · 🛡️ Safe harbor (as stated) · 🏆 Hall of Fame · 📜 Certificate · 🏅 Public credit · ✉️ Appreciation letter · 🎁 Swag · 🔒 Restricted / invite-only · 📩 Passive only
+> *Absence of an icon does not prove a feature is unavailable — always check the official policy.*
+
 ## National government (2)
 
 ### Passive reporting channels (2)
@@ -11,24 +14,79 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**Senegal Customs (Douanes) security.txt**](https://douanes.sn/.well-known/security.txt) (FR/EN) - Official customs administration domain (Douanes Sénégalaises). security.txt only; no policy, scope, SLA or recognition page. Passive reporting channel. No participant limit.
-- [**SNCSIRT**](https://stcc-ssi.sn/sncert/) (FR) - National CSIRT (DCSSI); contact email not listed on page; official page requires direct browser verification.
+- [Senegal Customs (Douanes) security.txt](https://douanes.sn/.well-known/security.txt) 📩
+  <details>
+  <summary>Additional information</summary>
+
+  - Languages: FR/EN
+  - Domains: `douanes.sn`
+  - Channels: security_txt
+  - Official customs administration domain (Douanes Sénégalaises). security.txt only; no policy, scope, SLA or recognition page. Passive reporting channel. No participant limit.
+
+  </details>
+- [SNCSIRT](https://stcc-ssi.sn/sncert/) 📩
+  <details>
+  <summary>Additional information</summary>
+
+  - Languages: FR
+  - Domains: `stcc-ssi.sn`
+  - National CSIRT (DCSSI); contact email not listed on page; official page requires direct browser verification.
+
+  </details>
 
 ## Companies & platforms (4)
 
-- [**221 / Orvene Labs**](https://221.orvlabs.com/en/securite) · **Safe harbor:** None · **Recognition:** Thank-you credit · EN
-  Credit in release notes on request; payment gateway; researcher test mode required (sk_221_pay_test_); start passive/test-mode only.
+- [221 / Orvene Labs](https://221.orvlabs.com/en/securite) 🏅
+  <details>
+  <summary>Additional information</summary>
 
-- [**Digiropay**](https://www.digiropay.com/securite) · **Safe harbor:** Partial · FR
-  Creator-payments platform; good-faith reports not pursued; very low competition.
+  - Recognition: Thank-you credit
+  - Languages: EN
+  - Domains: `221.orvlabs.com`
+  - Channels: portal
+  - Credit in release notes on request; payment gateway; researcher test mode required (sk_221_pay_test_); start passive/test-mode only.
+
+  </details>
+
+- [Digiropay](https://www.digiropay.com/securite) 🛡️ (partial)
+  <details>
+  <summary>Additional information</summary>
+
+  - Safe harbor: Partial
+  - Languages: FR
+  - Domains: `digiropay.com`
+  - Channels: portal
+  - Creator-payments platform; good-faith reports not pursued; very low competition.
+
+  </details>
 
 ### Passive reporting channels (2)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**COGES Group**](https://coges.group/) (`cert@coges.group`, FR/EN) - Conglomerate headquartered in Dakar, Senegal (with offices in Morocco and Tanzania). Its official security vulnerability notification page asks reporters to email cert@coges.group with the affected entity and asset details. No safe harbor statement, reward or recognition is published.
-- [**CyberSEN**](https://cybersen.net/sn/en/legal-notice/) (EN) - Reporters kept informed; security.txt + fast ack.
+- [COGES Group](https://coges.group/) 📩
+  <details>
+  <summary>Additional information</summary>
+
+  - Contact: `cert@coges.group`
+  - Policy: https://coges.group/fr/legal-notices/notification-de-vulnerabilite-de-securite/
+  - Languages: FR/EN
+  - Domains: `coges.group`
+  - Channels: email
+  - Conglomerate headquartered in Dakar, Senegal (with offices in Morocco and Tanzania). Its official security vulnerability notification page asks reporters to email cert@coges.group with the affected entity and asset details. No safe harbor statement, reward or recognition is published.
+
+  </details>
+- [CyberSEN](https://cybersen.net/sn/en/legal-notice/) 📩
+  <details>
+  <summary>Additional information</summary>
+
+  - Languages: EN
+  - Domains: `cybersen.net`
+  - Channels: security_txt
+  - Reporters kept informed; security.txt + fast ack.
+
+  </details>
 
 ## Universities & institutions (1)
 
@@ -37,7 +95,16 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**CSIRT Universitaire du Sénégal**](https://csirt-universitaire.sn/) (FR) - Sector CSIRT for 8 public universities; passive-findings channel for .sn academic systems.
+- [CSIRT Universitaire du Sénégal](https://csirt-universitaire.sn/) 📩
+  <details>
+  <summary>Additional information</summary>
+
+  - Languages: FR
+  - Domains: `csirt-universitaire.sn`
+  - Channels: portal
+  - Sector CSIRT for 8 public universities; passive-findings channel for .sn academic systems.
+
+  </details>
 
 ---
 *Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

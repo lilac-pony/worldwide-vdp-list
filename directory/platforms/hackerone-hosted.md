@@ -3,604 +3,6883 @@
 [Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
 
 > [!NOTE]
-> **594 public programs** synced from HackerOne (Hosted) (last synced `2026-12-12`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing.
+> **594 public programs** synced from HackerOne (Hosted) (last synced `2026-12-12`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs.
 
-| Program | Country | Type | Reward | In-scope | State |
-|---|---|---|---|---:|---|
-| [1win](https://hackerone.com/1win_com) | GLOBAL | unknown | up to 3,000 USD | 14 | open |
-| [23andMe Bug Bounty](https://hackerone.com/23andme_bbp) | GLOBAL | unknown | up to 5,500 USD | 18 | open |
-| [3CX](https://hackerone.com/3cx) | GLOBAL | unknown | up to 3,500 USD | 14 | open |
-| [6sense VDP](https://hackerone.com/6sense-vdp) | GLOBAL | unknown | VDP | 3 | open |
-| [8x8](https://hackerone.com/8x8-bounty) | GLOBAL | unknown | up to 1,000 USD | 117 | open |
-| [ABB Information Systems Ltd](https://hackerone.com/abb) | GLOBAL | unknown | VDP | 1063 | open |
-| [Abercrombie & Fitch Bug Bounty](https://hackerone.com/abercrombie_fitch_bbp) | GLOBAL | unknown | up to 4,000 USD | 8 | open |
-| [Abercrombie & Fitch Management Co.](https://hackerone.com/abercrombie_fitch) | GLOBAL | unknown | VDP | 8 | open |
-| [ABN AMRO Bank VDP](https://hackerone.com/abn_amro_vdp) | GLOBAL | unknown | VDP | 20 | open |
-| [Acronis](https://hackerone.com/acronis) | GLOBAL | unknown | up to 10,000 USD | 21 | open |
-| [Adevinta](https://hackerone.com/adevinta_vdp) | GLOBAL | unknown | VDP | 19 | open |
-| [Aegean Airlines Vulnerability Disclosure](https://hackerone.com/aegean_airlines_vdp) | GLOBAL | unknown | VDP | 292 | open |
-| [Aeromexico VDP](https://hackerone.com/aeromexico_vdp) | GLOBAL | unknown | VDP | 13 | open |
-| [Affirm](https://hackerone.com/affirm) | GLOBAL | unknown | up to 5,000 USD | 3 | open |
-| [Agoda Public](https://hackerone.com/agoda-public) | GLOBAL | unknown | up to 6,000 USD | 3 | open |
-| [Agoric](https://hackerone.com/agoric) | GLOBAL | unknown | up to 10,000 USD | 4 | paused |
-| [AIG](https://hackerone.com/aig) | GLOBAL | unknown | VDP | 18 | open |
-| [Airbnb](https://hackerone.com/airbnb) | GLOBAL | unknown | up to 25,000 USD | 26 | open |
-| [Airtable](https://hackerone.com/airtable) | GLOBAL | unknown | up to 3,500 USD | 7 | open |
-| [Aiven Ltd](https://hackerone.com/aiven_ltd) | GLOBAL | unknown | up to 10,000 USD | 18 | paused |
-| [Algolia](https://hackerone.com/algolia) | GLOBAL | unknown | up to 100 USD | 4 | paused |
-| [Alibaba BBP](https://hackerone.com/alibaba) | GLOBAL | unknown | up to 50 USD | 13 | paused |
-| [Alibaba VDP](https://hackerone.com/alibaba_vdp) | GLOBAL | unknown | VDP | 28 | open |
-| [Allegion](https://hackerone.com/allegion) | GLOBAL | unknown | VDP | 240 | open |
-| [Alohi](https://hackerone.com/alohi) | GLOBAL | unknown | VDP | 11 | open |
-| [ALSCO](https://hackerone.com/alsco) | GLOBAL | unknown | up to 2,500 USD | 2 | open |
-| [Alshaya](https://hackerone.com/alshaya) | GLOBAL | unknown | VDP | 184 | open |
-| [Alvosec](https://hackerone.com/alvosec) | GLOBAL | unknown | up to 50 USD | 5 | paused |
-| [Amazon Vulnerability Research Program](https://hackerone.com/amazonvrp) | GLOBAL | unknown | up to 30,000 USD | 120 | open |
-| [Amitree Inc](https://hackerone.com/amitree_inc) | GLOBAL | unknown | VDP | 2 | paused |
-| [Anduril Industries](https://hackerone.com/anduril_industries) | GLOBAL | unknown | up to 25,000 USD | 4 | open |
-| [Anker](https://hackerone.com/anker) | GLOBAL | unknown | up to 1,000 USD | 19 | open |
-| [Anthropic](https://hackerone.com/anthropic) | GLOBAL | unknown | up to 10,000 USD | 15 | open |
-| [Anthropic Model Safety](https://hackerone.com/anthropic-model-safety) | GLOBAL | unknown | VDP | 6 | open |
-| [Anywhere Real Estate](https://hackerone.com/anywhererealestate) | GLOBAL | unknown | VDP | 16 | open |
-| [AODocs](https://hackerone.com/aodocs) | GLOBAL | unknown | VDP | 2 | paused |
-| [Aon](https://hackerone.com/aon) | GLOBAL | unknown | VDP | 257 | open |
-| [Apache Kafka (European Commission - DIGIT)](https://hackerone.com/apache_kafka_h1c) | GLOBAL | unknown | up to 50 USD | 1 | paused |
-| [APNIC](https://hackerone.com/apnic) | GLOBAL | unknown | VDP | 18 | open |
-| [Arc](https://hackerone.com/arc-bbp) | GLOBAL | unknown | up to 200,000 USD | 6 | open |
-| [arkadiyt-projects](https://hackerone.com/arkadiyt-projects) | GLOBAL | unknown | VDP | 8 | open |
-| [Arkose Labs](https://hackerone.com/arkose_labs) | GLOBAL | unknown | up to 7,000 USD | 8 | open |
-| [Aspen](https://hackerone.com/aspen) | GLOBAL | unknown | VDP | 1 | paused |
-| [Assa Abloy Americas](https://hackerone.com/assa_abloy_americas) | GLOBAL | unknown | VDP | 36 | open |
-| [AT&T](https://hackerone.com/att) | GLOBAL | unknown | up to 5,000 USD | 1 | open |
-| [Audible](https://hackerone.com/audible) | GLOBAL | unknown | up to 25,000 USD | 4 | open |
-| [Autodesk](https://hackerone.com/autodesk) | GLOBAL | unknown | VDP | 1 | open |
-| [Automattic](https://hackerone.com/automattic) | GLOBAL | unknown | Bounty (unspecified) | 30 | open |
-| [Avalara](https://hackerone.com/avalara) | GLOBAL | unknown | VDP | 14 | open |
-| [Aven (Response)](https://hackerone.com/aven_response) | GLOBAL | unknown | VDP | 4 | open |
-| [AWS VDP](https://hackerone.com/aws_vdp) | GLOBAL | unknown | VDP | 555 | open |
-| [Badoo](https://hackerone.com/badoo) | GLOBAL | unknown | up to 140 USD | 0 | paused |
-| [Baird](https://hackerone.com/baird_vdp) | GLOBAL | unknown | VDP | 2 | open |
-| [Banco BMG VDP](https://hackerone.com/banco_bmg) | BR | unknown | VDP | 26 | paused |
-| [Banco Plata](https://hackerone.com/banco_plata) | MX | unknown | up to 5,000 USD | 7 | open |
-| [BankUnited](https://hackerone.com/bankunited) | GLOBAL | unknown | VDP | 20 | open |
-| [Basecamp](https://hackerone.com/basecamp) | GLOBAL | unknown | up to 10,000 USD | 17 | open |
-| [Beiersdorf](https://hackerone.com/beiersdorf) | GLOBAL | unknown | VDP | 0 | open |
-| [Best Buy](https://hackerone.com/bestbuy) | GLOBAL | unknown | VDP | 1 | open |
-| [BILL VDP](https://hackerone.com/bill_vdp) | GLOBAL | unknown | VDP | 10 | open |
-| [Bime](https://hackerone.com/bime) | GLOBAL | unknown | up to 50 USD | 0 | paused |
-| [bitaccess](https://hackerone.com/bitaccess) | CA | unknown | up to 100 USD | 0 | paused |
-| [BitMEX](https://hackerone.com/bitmex) | GLOBAL | unknown | up to 30,000 USD | 4 | open |
-| [Bitwarden](https://hackerone.com/bitwarden) | GLOBAL | unknown | VDP | 29 | open |
-| [BlackRock](https://hackerone.com/blackrock) | GLOBAL | unknown | VDP | 4 | open |
-| [Blend Labs](https://hackerone.com/blend-labs) | GLOBAL | unknown | up to 1,000 USD | 1 | open |
-| [Booking.com](https://hackerone.com/bookingcom) | GLOBAL | unknown | up to 3,000 USD | 49 | open |
-| [Boozt Fashion AB](https://hackerone.com/boozt) | GLOBAL | unknown | up to 5,500 USD | 7 | open |
-| [Bose (VDP)](https://hackerone.com/bose_vdp) | GLOBAL | unknown | VDP | 12 | open |
-| [Box BB](https://hackerone.com/box_private) | GLOBAL | unknown | up to 5,000 USD | 12 | open |
-| [Brave Software](https://hackerone.com/brave) | GLOBAL | unknown | up to 10,000 USD | 5 | paused |
-| [Braze, Inc.](https://hackerone.com/braze_inc) | GLOBAL | unknown | up to 5,000 USD | 4 | open |
-| [Brightspeed](https://hackerone.com/brightspeed) | GLOBAL | unknown | VDP | 5 | open |
-| [British Airways VDP](https://hackerone.com/british_airways_vdp) | GLOBAL | unknown | VDP | 7 | open |
-| [BTFS](https://hackerone.com/btfs) | GLOBAL | unknown | up to 5,000 USD | 0 | paused |
-| [Bumba](https://hackerone.com/bumba_bbp) | GLOBAL | unknown | up to 2,000 USD | 1 | open |
-| [Bumble](https://hackerone.com/bumble) | GLOBAL | unknown | up to 6,000 USD | 50 | open |
-| [Bybit Fintech Ltd](https://hackerone.com/bybit_fintech) | GLOBAL | unknown | up to 10,000 USD | 14 | open |
-| [Bykea](https://hackerone.com/bykea) | GLOBAL | unknown | up to 5,000 USD | 16 | open |
-| [Callsign](https://hackerone.com/callsign) | GLOBAL | unknown | VDP | 5 | open |
-| [Canada Goose Inc.](https://hackerone.com/canada_goose_inc) | GLOBAL | unknown | VDP | 3 | open |
-| [Capital One](https://hackerone.com/capital-one) | GLOBAL | unknown | VDP | 27 | open |
-| [Capital One Bug Bounty](https://hackerone.com/capital-one-bounty) | GLOBAL | unknown | up to 5,000 USD | 10 | open |
-| [Caterpillar](https://hackerone.com/caterpillar) | GLOBAL | unknown | VDP | 0 | open |
-| [CBRE](https://hackerone.com/cbre) | GLOBAL | unknown | VDP | 8688 | open |
-| [Cedars-Sinai](https://hackerone.com/cedars-sinai) | GLOBAL | education | VDP | 39 | open |
-| [Central Security Project](https://hackerone.com/central-security-project) | GLOBAL | unknown | VDP | 3 | open |
-| [CERT/CC](https://hackerone.com/cert) | GLOBAL | unknown | VDP | 0 | open |
-| [CFP Time](https://hackerone.com/cfptime) | GLOBAL | unknown | VDP | 1 | paused |
-| [Chainlink](https://hackerone.com/chainlink) | GLOBAL | unknown | up to 100,000 USD | 8 | open |
-| [Chaturbate](https://hackerone.com/chaturbate) | GLOBAL | unknown | up to 3,001 USD | 9 | open |
-| [Chia Network](https://hackerone.com/chia_network) | GLOBAL | unknown | up to 50,000 USD | 9 | open |
-| [Chorus](https://hackerone.com/chorus_jg4l2) | GLOBAL | unknown | VDP | 0 | paused |
-| [Circle](https://hackerone.com/circle-bbp) | GLOBAL | unknown | up to 5,000 USD | 27 | open |
-| [Cirrus Insight](https://hackerone.com/cirrusinsight) | GLOBAL | unknown | VDP | 2 | paused |
-| [Citi Group](https://hackerone.com/citi_group) | GLOBAL | unknown | VDP | 1 | open |
-| [City of Los Angeles](https://hackerone.com/city_of_los_angeles_vdp) | GLOBAL | unknown | VDP | 2 | open |
-| [Clarivate](https://hackerone.com/clarivate) | GLOBAL | unknown | VDP | 5026 | open |
-| [CLEAR](https://hackerone.com/clear) | GLOBAL | unknown | up to 15,000 USD | 17 | open |
-| [Clear Street Disclosure Program](https://hackerone.com/clear_street_vdp) | GLOBAL | unknown | VDP | 1 | open |
-| [Cloud Software Group](https://hackerone.com/csg-public) | GLOBAL | unknown | up to 5,000 USD | 17 | open |
-| [Cloudflare Public Bug Bounty](https://hackerone.com/cloudflare) | GLOBAL | unknown | up to 10,000 USD | 51 | open |
-| [Coalition, Inc.](https://hackerone.com/coalition) | GLOBAL | unknown | VDP | 4 | open |
-| [CodeIgniter](https://hackerone.com/codeigniter) | GLOBAL | unknown | VDP | 2 | paused |
-| [Cognition](https://hackerone.com/cognition) | GLOBAL | unknown | VDP | 8 | open |
-| [Cognizant](https://hackerone.com/cognizant) | GLOBAL | unknown | VDP | 26 | open |
-| [Coinbase](https://hackerone.com/coinbase) | GLOBAL | unknown | up to 15,000 USD | 16 | open |
-| [CoinDCX Vulnerability Disclosure](https://hackerone.com/coindcx_vdp) | GLOBAL | unknown | VDP | 9 | open |
-| [CoinMate.io](https://hackerone.com/coinmate) | GLOBAL | unknown | up to 500 USD | 0 | open |
-| [CoinSpot](https://hackerone.com/coinspot) | AU | unknown | up to 50,000 USD | 4 | open |
-| [CompanyHub](https://hackerone.com/companyhub) | GLOBAL | unknown | VDP | 3 | paused |
-| [Compass](https://hackerone.com/compass-bbp) | GLOBAL | unknown | up to 6,000 USD | 3 | open |
-| [Concrete CMS](https://hackerone.com/concretecms) | GLOBAL | unknown | VDP | 1 | open |
-| [Copper](https://hackerone.com/copper) | GLOBAL | unknown | VDP | 2 | paused |
-| [Corebridge Financial](https://hackerone.com/corebridge_financial) | GLOBAL | unknown | VDP | 21 | open |
-| [Cornershop](https://hackerone.com/cornershop) | GLOBAL | unknown | up to 2,500 USD | 7 | paused |
-| [Corporate Tools](https://hackerone.com/corporatetools) | GLOBAL | unknown | up to 5,000 USD | 100 | open |
-| [Cosmos](https://hackerone.com/cosmos) | GLOBAL | unknown | up to 50,000 USD | 11 | paused |
-| [Costco](https://hackerone.com/costco) | GLOBAL | unknown | VDP | 14 | open |
-| [Coupang](https://hackerone.com/coupang) | GLOBAL | unknown | up to 6,000 USD | 65 | open |
-| [Coupang Taiwan](https://hackerone.com/coupang_tw) | GLOBAL | unknown | up to 6,000 USD | 47 | open |
-| [Courier](https://hackerone.com/trycourier) | GLOBAL | unknown | VDP | 5 | paused |
-| [Coursera](https://hackerone.com/coursera) | GLOBAL | unknown | VDP | 1 | open |
-| [Credit Karma](https://hackerone.com/creditkarma) | GLOBAL | unknown | up to 5,000 USD | 14 | open |
-| [Crowdstrike](https://hackerone.com/crowdstrike) | GLOBAL | unknown | up to 8,000 USD | 20 | open |
-| [Crypto.com](https://hackerone.com/crypto) | GLOBAL | unknown | up to 1,000,000 USD | 24 | open |
-| [CS Money](https://hackerone.com/cs_money) | GLOBAL | unknown | up to 5,000 USD | 5 | open |
-| [curl](https://hackerone.com/curl) | SE | unknown | VDP | 1 | open |
-| [d-you App & German EUDI Wallet Ecosystem](https://hackerone.com/common_codes) | DE | government | up to 15,000 USD | 12 | open |
-| [DailyPay VDP](https://hackerone.com/dailypay_vdp) | GLOBAL | unknown | VDP | 10 | open |
-| [Daimler Truck](https://hackerone.com/daimler_truck) | GLOBAL | unknown | VDP | 272 | open |
-| [Databricks](https://hackerone.com/databricks) | GLOBAL | unknown | up to 10,000 USD | 9 | open |
-| [Deconf](https://hackerone.com/deconf_com) | GLOBAL | unknown | VDP | 1 | paused |
-| [DefectDojo](https://hackerone.com/defectdojo) | GLOBAL | unknown | VDP | 1 | open |
-| [delight.im](https://hackerone.com/delight_im) | GLOBAL | unknown | VDP | 8 | paused |
-| [Deribit](https://hackerone.com/deribit) | GLOBAL | unknown | up to 50,000 USD | 8 | open |
-| [Deriv.com](https://hackerone.com/deriv) | GLOBAL | unknown | up to 7,500 USD | 18 | open |
-| [DIB-VDP](https://hackerone.com/dib-vdp) | GLOBAL | unknown | VDP | 1106 | open |
-| [DigitalSellz](https://hackerone.com/digitalsellz) | GLOBAL | unknown | VDP | 0 | paused |
-| [Disclosure Assistance](https://hackerone.com/disclosure-assistance) | GLOBAL | unknown | VDP | 0 | open |
-| [Discourse](https://hackerone.com/discourse) | GLOBAL | unknown | up to 2,048 USD | 2 | open |
-| [Discover VDP](https://hackerone.com/discover-vdp) | GLOBAL | unknown | VDP | 2 | open |
-| [Divvy Homes](https://hackerone.com/divvy-homes) | GLOBAL | unknown | VDP | 3 | open |
-| [Django](https://hackerone.com/django) | GLOBAL | unknown | up to 250 USD | 0 | paused |
-| [DocuSign](https://hackerone.com/docusign) | GLOBAL | unknown | VDP | 1 | open |
-| [DoorDash](https://hackerone.com/doordash) | GLOBAL | unknown | up to 12,000 USD | 3 | open |
-| [Doppler](https://hackerone.com/doppler) | GLOBAL | unknown | up to 10,000 USD | 6 | open |
-| [Dropcontact](https://hackerone.com/dropcontact) | GLOBAL | unknown | VDP | 1 | paused |
-| [Drugs.com](https://hackerone.com/drugs_com) | GLOBAL | unknown | VDP | 3 | paused |
-| [DuckDuckGo](https://hackerone.com/duckduckgo) | GLOBAL | unknown | VDP | 4 | open |
-| [Dust](https://hackerone.com/dust) | TT | unknown | VDP | 2 | open |
-| [Dynatrace](https://hackerone.com/dynatrace) | GLOBAL | unknown | up to 10,000 USD | 10 | paused |
-| [Dyson](https://hackerone.com/dyson) | GLOBAL | unknown | up to 10,000 USD | 66 | open |
-| [Early Warning](https://hackerone.com/early_warning) | GLOBAL | unknown | up to 12,000 USD | 17 | open |
-| [Earny](https://hackerone.com/earny) | GLOBAL | unknown | VDP | 5 | paused |
-| [Ed](https://hackerone.com/ed) | GLOBAL | unknown | VDP | 6 | paused |
-| [eero](https://hackerone.com/eero) | GLOBAL | unknown | up to 30,000 USD | 5 | open |
-| [Elastic](https://hackerone.com/elastic) | GLOBAL | unknown | up to 9,000 USD | 34 | open |
-| [eMoney Advisor](https://hackerone.com/emoney-advisor) | GLOBAL | unknown | VDP | 3 | open |
-| [Endless Group](https://hackerone.com/endless_group) | GLOBAL | unknown | VDP | 7 | paused |
-| [Enjin](https://hackerone.com/enjin) | GLOBAL | unknown | up to 1,500 USD | 6 | open |
-| [Epic Games](https://hackerone.com/epicgames) | GLOBAL | unknown | up to 25,000 USD | 86 | open |
-| [Epic Games VDP](https://hackerone.com/epicgames-vdp) | GLOBAL | unknown | VDP | 91 | open |
-| [Equifax-vdp](https://hackerone.com/equifax) | GLOBAL | unknown | VDP | 288 | open |
-| [ESLint](https://hackerone.com/eslint) | GLOBAL | unknown | VDP | 3 | paused |
-| [Essity](https://hackerone.com/essity) | GLOBAL | unknown | VDP | 482 | open |
-| [Esteé  Lauder](https://hackerone.com/estee-lauder) | GLOBAL | unknown | VDP | 471 | paused |
-| [Eternal](https://hackerone.com/eternal) | GLOBAL | unknown | up to 4,000 USD | 34 | open |
-| [Evernote](https://hackerone.com/evernote) | GLOBAL | unknown | up to 5,000 USD | 9 | open |
-| [EXNESS](https://hackerone.com/exness) | GLOBAL | unknown | up to 15,000 USD | 14 | open |
-| [Exodus](https://hackerone.com/exodus) | GLOBAL | unknown | up to 10,000 USD | 28 | open |
-| [Expedia Group Bug Bounty](https://hackerone.com/expediagroup_bbp) | GLOBAL | unknown | up to 20,000 USD | 77 | paused |
-| [Expedia Group VDP](https://hackerone.com/expediagroup) | GLOBAL | unknown | VDP | 33 | open |
-| [Experian](https://hackerone.com/experian) | GLOBAL | unknown | VDP | 0 | open |
-| [ExpressionEngine](https://hackerone.com/expressionengine) | GLOBAL | unknown | VDP | 0 | open |
-| [FanDuel](https://hackerone.com/fanduel) | GLOBAL | unknown | up to 3,500 USD | 20 | open |
-| [FanDuel Response](https://hackerone.com/fanduel-vdp) | GLOBAL | unknown | VDP | 1 | open |
-| [FantasyTote](https://hackerone.com/fantasytote) | GLOBAL | unknown | VDP | 0 | paused |
-| [Faraday, Inc.](https://hackerone.com/faraday_inc) | GLOBAL | unknown | up to 1,550 USD | 12 | open |
-| [Fastify](https://hackerone.com/fastify) | GLOBAL | unknown | VDP | 1 | paused |
-| [Fastly VDP](https://hackerone.com/fastly-vdp) | GLOBAL | unknown | VDP | 6 | open |
-| [Ferrero](https://hackerone.com/ferrero) | GLOBAL | unknown | VDP | 416 | open |
-| [Fertitta Entertainment](https://hackerone.com/fertitta_entertainment) | GLOBAL | unknown | VDP | 21 | open |
-| [FetLife](https://hackerone.com/fetlife) | GLOBAL | unknown | up to 100 USD | 3 | open |
-| [Fidelity](https://hackerone.com/fidelity) | GLOBAL | unknown | VDP | 19 | open |
-| [Fifth Third Bank VDP](https://hackerone.com/fifth_third_bank_vdp) | GLOBAL | unknown | VDP | 73 | open |
-| [Fig](https://hackerone.com/fig) | GLOBAL | unknown | VDP | 1 | paused |
-| [Figma](https://hackerone.com/figma) | GLOBAL | unknown | up to 50,000 USD | 8 | open |
-| [Files.com](https://hackerone.com/files) | GLOBAL | unknown | up to 15,000 USD | 10 | open |
-| [FileZilla](https://hackerone.com/filezilla) | GLOBAL | unknown | up to 5,000 USD | 5 | paused |
-| [FileZilla (European Commission - DIGIT)](https://hackerone.com/filezilla_h1c) | GLOBAL | unknown | up to 50 USD | 3 | paused |
-| [Finnair Vulnerability Disclosure](https://hackerone.com/finnair_vdp) | GLOBAL | unknown | VDP | 41 | open |
-| [FINRA Response](https://hackerone.com/finra) | GLOBAL | unknown | VDP | 2 | open |
-| [Fiserv](https://hackerone.com/fiserv) | GLOBAL | unknown | VDP | 10922 | open |
-| [Flexport VDP](https://hackerone.com/flexport_vdp) | GLOBAL | unknown | VDP | 2 | open |
-| [Flickr](https://hackerone.com/flickr) | GLOBAL | unknown | up to 8,500 USD | 5 | open |
-| [Flipkart](https://hackerone.com/flipkart) | GLOBAL | unknown | up to 4,000 USD | 10 | open |
-| [FloQast](https://hackerone.com/floqast) | GLOBAL | unknown | up to 50 USD | 4 | open |
-| [Flutter UK&I](https://hackerone.com/flutteruki) | GLOBAL | unknown | up to 5,000 USD | 44 | open |
-| [Ford](https://hackerone.com/ford) | GLOBAL | unknown | VDP | 27 | open |
-| [ForeScout Technologies](https://hackerone.com/forescout_technologies) | GLOBAL | unknown | up to 4,000 USD | 63 | open |
-| [FormAssembly](https://hackerone.com/formassembly) | GLOBAL | unknown | VDP | 7 | open |
-| [Fresenius](https://hackerone.com/fresenius) | GLOBAL | unknown | VDP | 0 | open |
-| [Freshworks](https://hackerone.com/freshworks) | GLOBAL | unknown | up to 1,500 USD | 16 | open |
-| [Front](https://hackerone.com/fronthq) | GLOBAL | unknown | up to 10,000 USD | 6 | open |
-| [GCash Vulnerability Disclosure](https://hackerone.com/gcash_vdp) | GLOBAL | unknown | VDP | 8 | open |
-| [Gener8](https://hackerone.com/gener8) | GLOBAL | unknown | VDP | 1 | paused |
-| [General Motors](https://hackerone.com/gm) | GLOBAL | unknown | VDP | 0 | open |
-| [GetYourGuide VDP](https://hackerone.com/getyourguide_vdp) | GLOBAL | unknown | VDP | 11 | open |
-| [GitHub](https://hackerone.com/github) | GLOBAL | unknown | up to 10,000 USD | 27 | open |
-| [GitLab](https://hackerone.com/gitlab) | GLOBAL | unknown | up to 35,000 USD | 19 | open |
-| [GlassWire](https://hackerone.com/glasswire) | GLOBAL | unknown | up to 50 USD | 0 | paused |
-| [Global Payments](https://hackerone.com/global-payments) | GLOBAL | unknown | VDP | 43 | paused |
-| [Glovo](https://hackerone.com/glovo) | GLOBAL | unknown | VDP | 0 | paused |
-| [Gmelius](https://hackerone.com/gmelius) | GLOBAL | unknown | VDP | 3 | open |
-| [GoCardless Bug Bounty Program](https://hackerone.com/gocardless_bbp) | GLOBAL | unknown | up to 900 USD | 20 | open |
-| [GoCD](https://hackerone.com/gocd) | GLOBAL | unknown | VDP | 1 | paused |
-| [GoDaddy VDP](https://hackerone.com/godaddy-vdp) | GLOBAL | unknown | VDP | 0 | open |
-| [Gogo VDP](https://hackerone.com/gogo_vdp) | GLOBAL | unknown | VDP | 1 | open |
-| [Goldman Sachs](https://hackerone.com/goldmansachs) | GLOBAL | unknown | up to 15,000 USD | 39 | open |
-| [GoodRx](https://hackerone.com/goodrx) | GLOBAL | unknown | up to 7,500 USD | 3 | open |
-| [Grab](https://hackerone.com/grab) | GLOBAL | unknown | up to 15,000 USD | 32 | open |
-| [Greenfly](https://hackerone.com/greenfly) | GLOBAL | unknown | VDP | 2 | paused |
-| [Greenhouse.io](https://hackerone.com/greenhouse) | GLOBAL | unknown | up to 3,000 USD | 12 | open |
-| [Grindr](https://hackerone.com/grindr) | GLOBAL | unknown | up to 4,000 USD | 9 | open |
-| [GSA Bounty](https://hackerone.com/gsa_bbp) | GLOBAL | government | up to 3,000 USD | 46 | paused |
-| [Gymshark](https://hackerone.com/gymshark) | GLOBAL | unknown | VDP | 7 | open |
-| [h1-ctf](https://hackerone.com/h1-ctf) | GLOBAL | unknown | VDP | 1 | paused |
-| [Hack The Box](https://hackerone.com/hack_the_box) | GLOBAL | unknown | VDP | 11 | open |
-| [HackerOne](https://hackerone.com/security) | GLOBAL | unknown | up to 15,000 USD | 26 | open |
-| [Hanno's projects](https://hackerone.com/hannob) | DE | unknown | VDP | 0 | paused |
-| [HCL Software Inc.](https://hackerone.com/hcl_software) | GLOBAL | unknown | VDP | 48 | open |
-| [Helium](https://hackerone.com/helium) | GLOBAL | unknown | up to 1,000 USD | 1 | paused |
-| [Hemi VDP](https://hackerone.com/hemi_labs_vdp) | GLOBAL | unknown | VDP | 6 | paused |
-| [Henkel](https://hackerone.com/henkel_vdp) | GLOBAL | unknown | VDP | 275 | open |
-| [Hertz VDP](https://hackerone.com/hertz) | GLOBAL | unknown | VDP | 5 | open |
-| [Hex](https://hackerone.com/hex) | GLOBAL | unknown | VDP | 3 | paused |
-| [Hexagon-VDP](https://hackerone.com/hexagon_vdp) | GLOBAL | unknown | VDP | 1 | open |
-| [Hilton](https://hackerone.com/hilton) | GLOBAL | unknown | up to 10,000 USD | 24 | open |
-| [Hiro](https://hackerone.com/hiro) | GLOBAL | unknown | up to 25 USD | 0 | paused |
-| [Home Bargains](https://hackerone.com/homebargains) | GLOBAL | unknown | up to 25 USD | 2 | paused |
-| [Homebrew](https://hackerone.com/homebrew) | GLOBAL | unknown | VDP | 0 | paused |
-| [hostinger](https://hackerone.com/hostinger) | GLOBAL | unknown | up to 25,000 USD | 11 | open |
-| [Hotmart (VDP)](https://hackerone.com/hotmartvdp) | GLOBAL | unknown | VDP | 1 | open |
-| [HPE VDP](https://hackerone.com/hpe_vdp) | GLOBAL | unknown | VDP | 207 | open |
-| [HubSpot](https://hackerone.com/hubspot) | GLOBAL | unknown | up to 10,000 USD | 15 | open |
-| [Hud App](https://hackerone.com/hudapp) | GLOBAL | unknown | VDP | 8 | paused |
-| [Hy-Vee](https://hackerone.com/hy-vee) | GLOBAL | unknown | VDP | 3 | open |
-| [Hyatt Hotels](https://hackerone.com/hyatt) | GLOBAL | unknown | up to 10,000 USD | 58 | open |
-| [Hyland Software](https://hackerone.com/hyland_software) | GLOBAL | unknown | VDP | 14 | open |
-| [HYPR](https://hackerone.com/hypr-corp) | GLOBAL | unknown | up to 5,000 USD | 6 | open |
-| [Ian Dunn](https://hackerone.com/iandunn-projects) | GLOBAL | unknown | Bounty (unspecified) | 2 | paused |
-| [IBM](https://hackerone.com/ibm) | GLOBAL | unknown | VDP | 3 | open |
-| [Imgur](https://hackerone.com/imgur) | GLOBAL | unknown | up to 50 USD | 0 | paused |
-| [ImpressCMS](https://hackerone.com/impresscms) | GLOBAL | unknown | VDP | 1 | paused |
-| [Inditex](https://hackerone.com/inditex) | GLOBAL | unknown | up to 8,000 USD | 4 | open |
-| [inDrive](https://hackerone.com/indrive) | GLOBAL | unknown | up to 15,000 USD | 174 | open |
-| [Infogram](https://hackerone.com/infogram) | GLOBAL | unknown | VDP | 1 | paused |
-| [Informatica](https://hackerone.com/informatica) | GLOBAL | unknown | VDP | 5 | open |
-| [Insightly](https://hackerone.com/insightly) | GLOBAL | unknown | up to 3,000 USD | 9 | paused |
-| [Inspectorio](https://hackerone.com/inspectorio) | GLOBAL | unknown | up to 3,000 USD | 11 | open |
-| [Instacart](https://hackerone.com/instacart) | GLOBAL | unknown | up to 20,000 USD | 10 | open |
-| [Insulet Corporation](https://hackerone.com/insulet_corporation) | GLOBAL | unknown | VDP | 19 | open |
-| [Inter & Co. VDP](https://hackerone.com/interco_vdp) | GLOBAL | unknown | VDP | 27 | open |
-| [Internet Bug Bounty](https://hackerone.com/ibb) | GLOBAL | unknown | up to 2,257 USD | 20 | paused |
-| [Intuit](https://hackerone.com/intuit_rdp) | GLOBAL | unknown | VDP | 5 | open |
-| [InvestNext](https://hackerone.com/investnext) | GLOBAL | unknown | VDP | 4 | paused |
-| [Invision Power Services, Inc.](https://hackerone.com/ips) | GLOBAL | unknown | VDP | 0 | open |
-| [ION Group](https://hackerone.com/ion) | GLOBAL | unknown | VDP | 1444 | open |
-| [IRCCloud](https://hackerone.com/irccloud) | GLOBAL | unknown | up to 50 USD | 12 | paused |
-| [Itaú Unibanco](https://hackerone.com/itau_unibanco) | BR | unknown | VDP | 137 | paused |
-| [JamieWeb](https://hackerone.com/jamieweb) | GLOBAL | unknown | VDP | 6 | paused |
-| [JetBlue](https://hackerone.com/jetblue) | GLOBAL | unknown | VDP | 16 | open |
-| [JNJ Mobile](https://hackerone.com/jnj_mobile) | GLOBAL | unknown | VDP | 1 | paused |
-| [John Deere](https://hackerone.com/john-deere) | GLOBAL | unknown | VDP | 2097 | open |
-| [Judge.me](https://hackerone.com/judgeme) | GLOBAL | unknown | up to 3,000 USD | 6 | open |
-| [Kartpay](https://hackerone.com/kartpay) | GLOBAL | unknown | VDP | 1 | paused |
-| [Kaseya](https://hackerone.com/kaseya) | GLOBAL | unknown | VDP | 36 | open |
-| [KAYAK](https://hackerone.com/kayak) | GLOBAL | unknown | up to 5,000 USD | 12 | open |
-| [KeyBank](https://hackerone.com/keybank) | GLOBAL | unknown | VDP | 19 | open |
-| [Khan Academy](https://hackerone.com/khanacademy) | GLOBAL | unknown | VDP | 0 | open |
-| [KHealth](https://hackerone.com/khealth) | GLOBAL | unknown | up to 3,000 USD | 17 | open |
-| [Kiwi.com](https://hackerone.com/kiwicom) | GLOBAL | unknown | up to 5,000 USD | 9 | open |
-| [KIWI.KI GmbH](https://hackerone.com/kiwi-ki) | GLOBAL | unknown | up to 100 USD | 3 | paused |
-| [KKR-VDP](https://hackerone.com/kkr_vdp) | GLOBAL | unknown | VDP | 60 | open |
-| [Klarna](https://hackerone.com/klarna) | GLOBAL | unknown | up to 7,000 USD | 8 | open |
-| [KOHO](https://hackerone.com/koho) | CA | unknown | up to 5,000 USD | 11 | open |
-| [Kraken Tech (VDP)](https://hackerone.com/kraken-tech) | GLOBAL | unknown | VDP | 0 | open |
-| [Krisp](https://hackerone.com/krisp) | GLOBAL | unknown | up to 1,500 USD | 12 | open |
-| [Kubernetes](https://hackerone.com/kubernetes) | GLOBAL | unknown | up to 10,000 USD | 82 | open |
-| [Lark Technologies](https://hackerone.com/lark_technologies) | GLOBAL | unknown | up to 5,000 USD | 17 | open |
-| [LATAM Airlines](https://hackerone.com/latamairlines) | GLOBAL | unknown | VDP | 75 | open |
-| [LaunchDarkly](https://hackerone.com/launchdarkly) | GLOBAL | unknown | up to 7,500 USD | 6 | paused |
-| [Legal Robot](https://hackerone.com/legalrobot) | GLOBAL | unknown | up to 20 USD | 4 | paused |
-| [lemlist](https://hackerone.com/lemlist) | GLOBAL | unknown | VDP | 5 | open |
-| [Liberapay](https://hackerone.com/liberapay) | GLOBAL | unknown | up to 1,500 USD | 3 | paused |
-| [LibSass](https://hackerone.com/libsass) | GLOBAL | unknown | VDP | 0 | paused |
-| [Lichess](https://hackerone.com/lichess) | GLOBAL | unknown | VDP | 48 | paused |
-| [LinkedIn](https://hackerone.com/linkedin) | GLOBAL | unknown | up to 15,000 USD | 5 | open |
-| [Linux Foundation Decentralized Trust](https://hackerone.com/hyperledger) | GLOBAL | unknown | up to 2,000 USD | 26 | paused |
-| [Live Nation](https://hackerone.com/live_nation) | GLOBAL | unknown | up to 10,000 USD | 25 | open |
-| [Liverpool Victoria](https://hackerone.com/liverpool_victoria) | GLOBAL | unknown | VDP | 1 | open |
-| [Localize](https://hackerone.com/localizejs) | GLOBAL | unknown | up to 1,000 USD | 4 | paused |
-| [Logitech](https://hackerone.com/logitech) | GLOBAL | unknown | up to 2,000 USD | 86 | open |
-| [LogSnitch](https://hackerone.com/logsnitch) | GLOBAL | unknown | VDP | 8 | paused |
-| [Lovable VDP](https://hackerone.com/lovable-vdp) | GLOBAL | unknown | VDP | 5 | open |
-| [Lowe's Companies VDP](https://hackerone.com/lowes) | GLOBAL | unknown | VDP | 8 | open |
-| [LPL Financial VDP](https://hackerone.com/lpl_financial-vdp) | GLOBAL | unknown | VDP | 3 | open |
-| [Luminor](https://hackerone.com/luminor) | LV | unknown | VDP | 5 | open |
-| [LY Corporation](https://hackerone.com/line) | GLOBAL | unknown | up to 100 USD | 20 | paused |
-| [Lyst](https://hackerone.com/lyst) | GLOBAL | unknown | up to 5,000 USD | 7 | open |
-| [M&T Bank Vulnerability Disclosure](https://hackerone.com/mtb) | GLOBAL | unknown | VDP | 11 | open |
-| [Magic Eden](https://hackerone.com/magic-eden) | GLOBAL | unknown | up to 10,000 USD | 2 | open |
-| [Mailtime Technology Inc.](https://hackerone.com/mailtime_technology_inc) | GLOBAL | unknown | VDP | 2 | paused |
-| [MainWP](https://hackerone.com/mainwp) | GLOBAL | unknown | up to 5 USD | 2 | paused |
-| [Malwarebytes](https://hackerone.com/malwarebytes) | GLOBAL | unknown | up to 6,000 USD | 25 | paused |
-| [Mapbox](https://hackerone.com/mapbox) | GLOBAL | unknown | up to 2,000 USD | 15 | paused |
-| [MapsMarker.com e.U.](https://hackerone.com/mapsmarker_com_e_u) | GLOBAL | unknown | VDP | 1 | paused |
-| [MariaDB](https://hackerone.com/mariadb) | GLOBAL | unknown | VDP | 5 | paused |
-| [Marriott Bug Bounty Program](https://hackerone.com/marriott) | GLOBAL | unknown | up to 11,000 USD | 59 | open |
-| [Mars](https://hackerone.com/mars) | GLOBAL | unknown | VDP | 113 | open |
-| [Matomo](https://hackerone.com/matomo) | GLOBAL | unknown | up to 13,000 USD | 11 | open |
-| [Mavenlink](https://hackerone.com/mavenlink) | GLOBAL | unknown | Bounty (unspecified) | 0 | paused |
-| [McGraw Hill](https://hackerone.com/mcgrawhill) | GLOBAL | unknown | VDP | 8 | open |
-| [MCUboot](https://hackerone.com/mcuboot) | GLOBAL | unknown | VDP | 1 | paused |
-| [Meesho](https://hackerone.com/meesho_bbp) | GLOBAL | unknown | up to 2,500 USD | 16 | open |
-| [Mendix](https://hackerone.com/mendix) | GLOBAL | unknown | VDP | 23 | open |
-| [MercadoLibre](https://hackerone.com/mercadolibre) | GLOBAL | unknown | up to 10,000 USD | 78 | open |
-| [Merck & Co., Inc., Rahway, NJ, USA](https://hackerone.com/msd) | GLOBAL | unknown | VDP | 3 | open |
-| [Mergify](https://hackerone.com/mergify) | GLOBAL | unknown | up to 10,000 USD | 2 | open |
-| [MetaMask](https://hackerone.com/metamask) | GLOBAL | unknown | up to 50,000 USD | 13 | paused |
-| [Midpoint (European Commission - DIGIT)](https://hackerone.com/midpoint_h1c) | GLOBAL | unknown | up to 50 USD | 1 | paused |
-| [Mintel](https://hackerone.com/mintel) | GLOBAL | unknown | VDP | 23 | open |
-| [Mobile Vikings](https://hackerone.com/mobilevikings) | BE | unknown | VDP | 0 | paused |
-| [MobiSystems Ltd.](https://hackerone.com/mobisystems_ltd) | GLOBAL | unknown | VDP | 4 | paused |
-| [MOD Supply Chain VDP](https://hackerone.com/mod_supply_chain_vdp) | GLOBAL | unknown | VDP | 185 | open |
-| [Modern Treasury](https://hackerone.com/modern_treasury) | GLOBAL | unknown | up to 10,000 USD | 2 | open |
-| [Monarch Money](https://hackerone.com/monarch_money) | GLOBAL | unknown | VDP | 4 | open |
-| [Mondelēz International](https://hackerone.com/mondelez) | GLOBAL | unknown | VDP | 368 | paused |
-| [Monero](https://hackerone.com/monero) | GLOBAL | unknown | VDP | 0 | open |
-| [Moneybird](https://hackerone.com/moneybird) | GLOBAL | unknown | up to 50 USD | 4 | open |
-| [MongoDB](https://hackerone.com/mongodb) | GLOBAL | unknown | up to 8,500 USD | 29 | open |
-| [MoonPay](https://hackerone.com/moonpay) | GLOBAL | unknown | up to 20,000 USD | 21 | open |
-| [Moov](https://hackerone.com/moov) | GLOBAL | unknown | VDP | 7 | open |
-| [Mozilla](https://hackerone.com/mozilla) | GLOBAL | unknown | up to 15,000 USD | 24 | paused |
-| [MSCI](https://hackerone.com/msci) | GLOBAL | unknown | VDP | 1 | open |
-| [MTN Group](https://hackerone.com/mtn_group) | GLOBAL | unknown | VDP | 498 | open |
-| [Mueller Water Products (VDP)](https://hackerone.com/mueller_water_products_vdp) | GLOBAL | unknown | VDP | 0 | open |
-| [MUFG VDP](https://hackerone.com/mufg-vdp) | GLOBAL | unknown | VDP | 2 | open |
-| [Myndr](https://hackerone.com/myndr) | NL | unknown | VDP | 3 | open |
-| [N45HT](https://hackerone.com/n45ht) | ID | unknown | VDP | 1 | paused |
-| [Navient Solutions LLC](https://hackerone.com/navient_solutions) | GLOBAL | unknown | VDP | 1 | open |
-| [NBA Public Bug Bounty](https://hackerone.com/nba-public) | GLOBAL | unknown | up to 6,000 USD | 453 | open |
-| [Nebius AI Vulnerability Disclosure](https://hackerone.com/nebius_ai_vdp) | GLOBAL | unknown | VDP | 21 | open |
-| [Neon](https://hackerone.com/neon_bbp) | GLOBAL | unknown | up to 5,000 USD | 4 | open |
-| [Netflix](https://hackerone.com/netflix) | GLOBAL | unknown | up to 25,000 USD | 30 | open |
-| [NetScaler Public Program](https://hackerone.com/netscaler_public_program) | GLOBAL | unknown | up to 5,000 USD | 3 | open |
-| [Newegg](https://hackerone.com/newegg) | GLOBAL | unknown | up to 2,500 USD | 7 | open |
-| [Nextcloud](https://hackerone.com/nextcloud) | GLOBAL | unknown | up to 100 USD | 94 | open |
-| [Nimiq](https://hackerone.com/nimiq) | GLOBAL | unknown | up to 50,000 USD | 1 | paused |
-| [Nintendo](https://hackerone.com/nintendo) | GLOBAL | unknown | up to 50,000 USD | 7 | open |
-| [NISC-VDP](https://hackerone.com/nisc) | GLOBAL | unknown | VDP | 11 | open |
-| [Node.js](https://hackerone.com/nodejs) | GLOBAL | unknown | up to 500 USD | 1 | open |
-| [Nokogiri](https://hackerone.com/nokogiri) | GLOBAL | unknown | VDP | 0 | paused |
-| [Nominet](https://hackerone.com/nominet) | GB | unknown | VDP | 3 | open |
-| [Northern.tech](https://hackerone.com/northerntechhq) | GLOBAL | unknown | up to 3,000 USD | 5 | paused |
-| [Notion Labs, Inc.](https://hackerone.com/notion) | GLOBAL | unknown | up to 5,000 USD | 13 | open |
-| [Nuri](https://hackerone.com/nuri) | GLOBAL | unknown | VDP | 8 | paused |
-| [Nutanix](https://hackerone.com/nutanix) | GLOBAL | unknown | VDP | 17 | open |
-| [OakNorth Bank](https://hackerone.com/oaknorth_bank) | GB | unknown | VDP | 11 | open |
-| [OANDA](https://hackerone.com/oanda) | GLOBAL | unknown | VDP | 7 | open |
-| [Oasis Protocol Foundation](https://hackerone.com/oasisprotocol) | GLOBAL | unknown | up to 10,000 USD | 13 | paused |
-| [Octopus Energy Group](https://hackerone.com/octopus-energy) | GLOBAL | unknown | VDP | 1 | open |
-| [Ohio Secretary of State](https://hackerone.com/ohiosecretaryofstate) | GLOBAL | government | VDP | 10 | open |
-| [OKG](https://hackerone.com/okg) | GLOBAL | unknown | up to 30,000 USD | 10 | open |
-| [Omarchy](https://hackerone.com/omarchy) | GLOBAL | unknown | up to 1,500 USD | 1 | open |
-| [Omise](https://hackerone.com/omise) | GLOBAL | unknown | up to 800 USD | 7 | open |
-| [Omnicell](https://hackerone.com/omnicell) | GLOBAL | unknown | VDP | 3 | open |
-| [On](https://hackerone.com/on) | GLOBAL | unknown | VDP | 5 | open |
-| [OpenMage](https://hackerone.com/openmage) | GLOBAL | unknown | VDP | 3 | open |
-| [Oportun](https://hackerone.com/oportun_vdp) | GLOBAL | unknown | VDP | 44 | open |
-| [OPPO](https://hackerone.com/oppo_bbp) | GLOBAL | unknown | up to 12,000 USD | 133 | open |
-| [Overloop](https://hackerone.com/overloop) | GLOBAL | unknown | VDP | 1 | paused |
-| [ownCloud](https://hackerone.com/owncloud) | GLOBAL | unknown | up to 50 USD | 15 | paused |
-| [OWOX, Inc.](https://hackerone.com/owox) | GLOBAL | unknown | VDP | 0 | open |
-| [PagerDuty](https://hackerone.com/pagerduty) | GLOBAL | unknown | VDP | 18 | open |
-| [Palantir Public](https://hackerone.com/palantir_public) | GLOBAL | unknown | up to 10,000 USD | 2 | open |
-| [Palo Alto Software](https://hackerone.com/palo_alto_software) | GLOBAL | unknown | VDP | 4 | open |
-| [Panther Labs](https://hackerone.com/panther_labs) | GLOBAL | unknown | up to 1,337 USD | 3 | paused |
-| [Paragon Initiative Enterprises](https://hackerone.com/paragonie) | GLOBAL | unknown | Bounty (unspecified) | 12 | paused |
-| [Parrot Sec](https://hackerone.com/parrot_sec) | GLOBAL | unknown | VDP | 2 | paused |
-| [passhash](https://hackerone.com/passhash) | GLOBAL | unknown | VDP | 1 | paused |
-| [Payoneer](https://hackerone.com/payoneer) | GLOBAL | unknown | up to 5,000 USD | 5 | open |
-| [PayPal](https://hackerone.com/paypal) | GLOBAL | unknown | up to 30,000 USD | 42 | open |
-| [Paystack Vulnerability Disclosure](https://hackerone.com/paystack-vdp) | GLOBAL | unknown | VDP | 14 | open |
-| [Peloton](https://hackerone.com/peloton) | GLOBAL | unknown | VDP | 5 | open |
-| [Penn Entertainment](https://hackerone.com/penn_entertainment) | GLOBAL | unknown | VDP | 11 | open |
-| [People Interactive](https://hackerone.com/people_interactive) | GLOBAL | unknown | VDP | 2 | paused |
-| [PepsiCo VDP](https://hackerone.com/pepsico_vdp) | GLOBAL | unknown | VDP | 227 | open |
-| [Pfizer](https://hackerone.com/pfizer) | GLOBAL | unknown | VDP | 0 | open |
-| [Phabricator](https://hackerone.com/phabricator) | GLOBAL | unknown | up to 300 USD | 0 | open |
-| [PhonePe](https://hackerone.com/phonepe_vdp) | GLOBAL | unknown | VDP | 13 | open |
-| [phpBB](https://hackerone.com/phpbb) | GLOBAL | unknown | VDP | 1 | open |
-| [Picsart](https://hackerone.com/picsart) | GLOBAL | unknown | VDP | 18 | open |
-| [Ping Identity](https://hackerone.com/pingidentity) | GLOBAL | unknown | up to 2,400 USD | 10 | open |
-| [pixiv](https://hackerone.com/pixiv) | GLOBAL | unknown | up to 4,000 USD | 18 | open |
-| [Plaid](https://hackerone.com/plaid) | GLOBAL | unknown | up to 15,000 USD | 12 | open |
-| [Planet Labs](https://hackerone.com/planet-labs) | GLOBAL | unknown | VDP | 4 | open |
-| [PlayStation](https://hackerone.com/playstation) | GLOBAL | unknown | up to 49,999 USD | 24 | open |
-| [Playtika](https://hackerone.com/playtika) | GLOBAL | unknown | up to 5,000 USD | 65 | open |
-| [Polygon Technology](https://hackerone.com/polygon-technology) | GLOBAL | unknown | up to 20,000 USD | 8 | open |
-| [PornBox](https://hackerone.com/pornbox) | GLOBAL | unknown | up to 3,000 USD | 4 | open |
-| [PortSwigger Web Security](https://hackerone.com/portswigger) | GLOBAL | unknown | up to 15,000 USD | 10 | open |
-| [Priceline](https://hackerone.com/priceline) | GLOBAL | unknown | up to 5,000 USD | 13 | open |
-| [PRISM](https://hackerone.com/prism_vdp) | GLOBAL | unknown | VDP | 27 | open |
-| [Privy (Bounty)](https://hackerone.com/privy-bbp) | GLOBAL | unknown | up to 10,000 USD | 12 | open |
-| [ProductBoard, Inc.](https://hackerone.com/productboard) | GLOBAL | unknown | VDP | 2 | open |
-| [Prudential Financial](https://hackerone.com/prudential-financial) | GLOBAL | unknown | VDP | 2 | open |
-| [PUBG](https://hackerone.com/pubg) | GLOBAL | unknown | VDP | 2 | open |
-| [Publitas](https://hackerone.com/publitas) | GLOBAL | unknown | VDP | 0 | paused |
-| [Pushwoosh](https://hackerone.com/pushwoosh) | GLOBAL | unknown | VDP | 0 | paused |
-| [PuTTY (European Commission - DIGIT)](https://hackerone.com/putty_h1c) | GLOBAL | unknown | up to 50 USD | 1 | paused |
-| [Python Cryptographic Authority](https://hackerone.com/pyca) | GLOBAL | unknown | VDP | 7 | paused |
-| [QinetiQ Response](https://hackerone.com/qinetiq) | GLOBAL | unknown | VDP | 30 | open |
-| [Quora](https://hackerone.com/quora) | GLOBAL | unknown | up to 11,000 USD | 4 | open |
-| [R3](https://hackerone.com/r3) | GLOBAL | unknown | VDP | 1 | open |
-| [Raivo](https://hackerone.com/raivo) | GLOBAL | unknown | VDP | 7 | paused |
-| [RATELIMITED](https://hackerone.com/ratelimited) | GLOBAL | unknown | VDP | 0 | paused |
-| [Razorpay](https://hackerone.com/razorpay) | GLOBAL | unknown | up to 3,000 USD | 6 | open |
-| [RBKmoney](https://hackerone.com/rbkmoney) | GLOBAL | unknown | VDP | 0 | paused |
-| [Rebellion Defense](https://hackerone.com/rebellion-defense) | GLOBAL | unknown | VDP | 6 | paused |
-| [Recreation.gov](https://hackerone.com/recreation_gov_vdp) | GLOBAL | government | VDP | 7 | open |
-| [Reddit](https://hackerone.com/reddit) | GLOBAL | unknown | up to 15,000 USD | 27 | open |
-| [Redis VDP](https://hackerone.com/redis-vdp) | GLOBAL | unknown | VDP | 8 | open |
-| [Redox](https://hackerone.com/redox_bbp) | GLOBAL | unknown | up to 7,500 USD | 9 | open |
-| [Regions Financial](https://hackerone.com/regions_financial) | GLOBAL | unknown | VDP | 20 | open |
-| [REI BBP](https://hackerone.com/rei_bbp) | GLOBAL | unknown | up to 7,000 USD | 6 | open |
-| [REI VDP](https://hackerone.com/rei_vdp) | GLOBAL | unknown | VDP | 6 | open |
-| [Remitano](https://hackerone.com/remitano) | GLOBAL | unknown | up to 50 USD | 5 | paused |
-| [Remitly](https://hackerone.com/remitly) | GLOBAL | unknown | up to 9,000 USD | 73 | open |
-| [Render](https://hackerone.com/render) | GLOBAL | unknown | VDP | 3 | open |
-| [Replyify](https://hackerone.com/replyify) | GLOBAL | unknown | VDP | 5 | paused |
-| [ResMed](https://hackerone.com/resmed) | GLOBAL | unknown | VDP | 63 | open |
-| [Revive Adserver](https://hackerone.com/revive_adserver) | GLOBAL | unknown | VDP | 1 | open |
-| [RGhost](https://hackerone.com/rghost) | GLOBAL | unknown | VDP | 1 | paused |
-| [Ring](https://hackerone.com/ring) | GLOBAL | unknown | up to 30,000 USD | 30 | open |
-| [Ripio](https://hackerone.com/ripio) | GLOBAL | unknown | up to 25,000 USD | 25 | open |
-| [Ro](https://hackerone.com/ro) | GLOBAL | unknown | VDP | 17 | open |
-| [Robinhood Markets](https://hackerone.com/robinhood_markets) | GLOBAL | unknown | VDP | 31 | open |
-| [Robinhood Markets Bounty](https://hackerone.com/robinhood) | GLOBAL | unknown | up to 25,000 USD | 25 | open |
-| [Roblox](https://hackerone.com/roblox) | GLOBAL | unknown | up to 10,000 USD | 7 | open |
-| [Rocket.Chat](https://hackerone.com/rocket_chat) | GLOBAL | unknown | VDP | 5 | paused |
-| [Rockstar Games](https://hackerone.com/rockstargames) | GLOBAL | unknown | up to 25,000 USD | 9 | open |
-| [Ruby](https://hackerone.com/ruby) | GLOBAL | unknown | up to 500 USD | 1 | open |
-| [Ruby on Rails](https://hackerone.com/rails) | GLOBAL | unknown | VDP | 1 | open |
-| [RubyGems](https://hackerone.com/rubygems) | GLOBAL | unknown | VDP | 4 | open |
-| [S-Pankki](https://hackerone.com/s-pankki) | FI | unknown | up to 5,000 USD | 8 | open |
-| [Scopely](https://hackerone.com/scopely) | GLOBAL | unknown | up to 10,000 USD | 24 | open |
-| [SecNews](https://hackerone.com/secnews) | GR | unknown | up to 50 USD | 1 | paused |
-| [Semrush](https://hackerone.com/semrush) | GLOBAL | unknown | up to 8,500 USD | 9 | open |
-| [Semtech](https://hackerone.com/semtech) | GLOBAL | unknown | VDP | 42 | open |
-| [ServiceNow Disclosure](https://hackerone.com/servicenow-disclosure) | GLOBAL | unknown | VDP | 3 | open |
-| [Sheer](https://hackerone.com/sheer_bbp) | GLOBAL | unknown | up to 3,000 USD | 2 | paused |
-| [SHEIN](https://hackerone.com/shein) | GLOBAL | unknown | up to 2,000 USD | 7 | open |
-| [Shopify](https://hackerone.com/shopify) | GLOBAL | unknown | up to 200,000 USD | 24 | open |
-| [shopify-scripts](https://hackerone.com/shopify-scripts) | GLOBAL | unknown | up to 100 USD | 0 | paused |
-| [Shutterfly VDP](https://hackerone.com/shutterfly_vdp) | GLOBAL | unknown | VDP | 35 | open |
-| [SideFX](https://hackerone.com/sidefx) | GLOBAL | unknown | up to 5,000 USD | 1 | paused |
-| [Simple Poll](https://hackerone.com/simple_poll) | GLOBAL | unknown | VDP | 4 | open |
-| [SingleStore](https://hackerone.com/singlestore) | GLOBAL | unknown | VDP | 14 | open |
-| [SIX Group](https://hackerone.com/six-group) | GLOBAL | unknown | up to 7,500 USD | 57 | open |
-| [SKALE Network](https://hackerone.com/skale_network) | GLOBAL | unknown | up to 50,000 USD | 4 | paused |
-| [Slack](https://hackerone.com/slack) | GLOBAL | unknown | up to 17,000 USD | 19 | open |
-| [Smartsheet (VDP)](https://hackerone.com/smartsheet_vdp) | GLOBAL | unknown | VDP | 5 | open |
-| [SMTP2GO BBP](https://hackerone.com/smtp2go) | GLOBAL | unknown | up to 3,000 USD | 3 | open |
-| [Smule](https://hackerone.com/smule) | GLOBAL | unknown | VDP | 7 | paused |
-| [Snapchat](https://hackerone.com/snapchat) | GLOBAL | unknown | up to 35,000 USD | 40 | open |
-| [Solidus](https://hackerone.com/solidus) | GLOBAL | unknown | VDP | 2 | open |
-| [Sony](https://hackerone.com/sony) | GLOBAL | unknown | VDP | 1 | open |
-| [Sorare](https://hackerone.com/sorare) | GLOBAL | unknown | up to 5,000 USD | 3 | open |
-| [SpaceXSI](https://hackerone.com/spacexsi) | GLOBAL | unknown | up to 20,000 USD | 32 | open |
-| [Spell](https://hackerone.com/spell) | GLOBAL | unknown | VDP | 1 | paused |
-| [Spotify](https://hackerone.com/spotify) | GLOBAL | unknown | up to 8,000 USD | 45 | open |
-| [Staging.every.org](https://hackerone.com/stagingdoteverydotorg) | GLOBAL | unknown | VDP | 1 | open |
-| [Standard Notes](https://hackerone.com/standard_notes) | GLOBAL | unknown | VDP | 0 | paused |
-| [Starbucks](https://hackerone.com/starbucks) | GLOBAL | unknown | up to 6,000 USD | 10 | open |
-| [Starbucks China](https://hackerone.com/starbucks_china) | GLOBAL | unknown | up to 3,000 USD | 3 | open |
-| [Starbucks Japan](https://hackerone.com/starbucks_japan) | GLOBAL | unknown | up to 3,000 USD | 7 | open |
-| [Starling Bank VDP](https://hackerone.com/starling_bank) | GLOBAL | unknown | VDP | 12 | open |
-| [Stellar.org](https://hackerone.com/stellar) | GLOBAL | unknown | VDP | 0 | open |
-| [StopTheHacker](https://hackerone.com/stopthehacker) | GLOBAL | unknown | VDP | 0 | paused |
-| [Streak](https://hackerone.com/streak_com) | GLOBAL | unknown | VDP | 4 | open |
-| [Stripchat](https://hackerone.com/stripchat) | GLOBAL | unknown | up to 5,000 USD | 2 | open |
-| [Stripe](https://hackerone.com/stripe) | GLOBAL | unknown | up to 15,000 USD | 55 | open |
-| [Stripo Inc](https://hackerone.com/stripo) | GLOBAL | unknown | VDP | 2 | open |
-| [Supabase](https://hackerone.com/supabase) | GLOBAL | unknown | VDP | 8 | open |
-| [Superbet](https://hackerone.com/superbet) | RO | unknown | up to 10,000 USD | 27 | open |
-| [Superhuman (formerly Grammarly)](https://hackerone.com/superhuman) | GLOBAL | unknown | up to 100,000 USD | 29 | open |
-| [Sweatco Ltd](https://hackerone.com/sweatco_ltd) | IN | unknown | VDP | 1 | paused |
-| [Syfe](https://hackerone.com/syfe_bbp) | GLOBAL | unknown | up to 1,500 USD | 8 | open |
-| [Taxwell VDP](https://hackerone.com/taxwell-vdp) | GLOBAL | unknown | VDP | 6 | open |
-| [TD Bank Group](https://hackerone.com/td-bank) | GLOBAL | unknown | VDP | 19 | open |
-| [Temu](https://hackerone.com/temu) | GLOBAL | unknown | up to 25,000 USD | 6 | open |
-| [Tenable](https://hackerone.com/tenable) | GLOBAL | unknown | VDP | 15 | open |
-| [Teradici](https://hackerone.com/teradici) | GLOBAL | unknown | Bounty (unspecified) | 0 | paused |
-| [Tesco](https://hackerone.com/tesco) | GLOBAL | unknown | VDP | 24 | open |
-| [The Browser Company of NYC](https://hackerone.com/bcny) | GLOBAL | unknown | up to 20,000 USD | 6 | open |
-| [The Walt Disney Company](https://hackerone.com/disney) | GLOBAL | unknown | VDP | 18 | open |
-| [Thnks](https://hackerone.com/thnks) | GLOBAL | unknown | VDP | 4 | open |
-| [Thomson Reuters](https://hackerone.com/thomsonreuters-public) | GLOBAL | unknown | VDP | 2 | open |
-| [TikTok](https://hackerone.com/tiktok) | GLOBAL | unknown | up to 25,000 USD | 34 | open |
-| [Tinder](https://hackerone.com/tinder) | GLOBAL | unknown | up to 20,000 USD | 8 | open |
-| [Tines (VDP)](https://hackerone.com/tines_automation_vdp) | GLOBAL | unknown | VDP | 2 | open |
-| [TomTom](https://hackerone.com/tomtom) | GLOBAL | unknown | VDP | 4 | open |
-| [Tools for Humanity](https://hackerone.com/toolsforhumanity) | GLOBAL | unknown | up to 25,000 USD | 22 | open |
-| [Top Echelon Software](https://hackerone.com/top_echelon_software) | GLOBAL | unknown | VDP | 3 | open |
-| [Tor](https://hackerone.com/torproject) | GLOBAL | unknown | up to 4,000 USD | 1 | open |
-| [Toyota](https://hackerone.com/toyota) | GLOBAL | unknown | VDP | 28 | open |
-| [Traffic Factory](https://hackerone.com/trafficfactory) | GLOBAL | unknown | up to 50 USD | 0 | paused |
-| [TransUnion LLC](https://hackerone.com/transunion) | GLOBAL | unknown | VDP | 156 | open |
-| [Treasury Board of Canada Secretariat/Secrétariat du Conseil du Trésor du Canada](https://hackerone.com/tbs-sct) | CA | unknown | VDP | 20 | open |
-| [Trellix](https://hackerone.com/trellix) | GLOBAL | unknown | VDP | 6 | open |
-| [Trendyol](https://hackerone.com/trendyol) | GLOBAL | unknown | up to 3,000 USD | 11 | open |
-| [Trip.com](https://hackerone.com/trip_com) | GLOBAL | unknown | up to 5,500 USD | 16 | open |
-| [TRON DAO](https://hackerone.com/tron_dao) | GLOBAL | unknown | up to 100,000 USD | 1 | open |
-| [Truist Financial](https://hackerone.com/truist_financial) | GLOBAL | unknown | VDP | 14 | open |
-| [Tucows (VDP)](https://hackerone.com/tucows_vdp) | GLOBAL | unknown | VDP | 11 | open |
-| [Twilio](https://hackerone.com/twilio) | GLOBAL | unknown | up to 8,000 USD | 63 | open |
-| [U.S. Department of State](https://hackerone.com/us-department-of-state) | GLOBAL | government | VDP | 24 | open |
-| [U.S. Dept Of Defense](https://hackerone.com/deptofdefense) | GLOBAL | unknown | VDP | 0 | open |
-| [U.S. General Services Administration](https://hackerone.com/gsa_vdp) | GLOBAL | government | VDP | 426 | paused |
-| [Uber](https://hackerone.com/uber) | GLOBAL | unknown | up to 15,000 USD | 4 | open |
-| [Ubiquiti Inc.](https://hackerone.com/ui) | GLOBAL | unknown | up to 30,000 USD | 53 | open |
-| [Udemy](https://hackerone.com/udemy) | GLOBAL | unknown | up to 2,000 USD | 2 | open |
-| [Unico IDtech](https://hackerone.com/unico_idtech) | GLOBAL | unknown | up to 10,000 USD | 9 | open |
-| [Unikrn](https://hackerone.com/unikrn) | GLOBAL | unknown | up to 50 USD | 25 | paused |
-| [Uniti](https://hackerone.com/unitigroup) | GLOBAL | unknown | VDP | 29 | open |
-| [UPchieve](https://hackerone.com/upchieve) | GLOBAL | unknown | VDP | 0 | paused |
-| [UpHabit](https://hackerone.com/uphabit) | GLOBAL | unknown | VDP | 4 | paused |
-| [UPS VDP](https://hackerone.com/ups) | GLOBAL | unknown | VDP | 3 | open |
-| [Upserve](https://hackerone.com/upserve) | GLOBAL | unknown | up to 2,025 USD | 18 | paused |
-| [Urban Company](https://hackerone.com/urbancompany) | GLOBAL | unknown | up to 4,000 USD | 12 | open |
-| [Urban Dictionary](https://hackerone.com/urbandictionary) | GLOBAL | unknown | Bounty (unspecified) | 16 | paused |
-| [USPS - United States Postal Service](https://hackerone.com/usps) | GLOBAL | unknown | VDP | 17 | open |
-| [Valve](https://hackerone.com/valve) | GLOBAL | unknown | up to 7,500 USD | 21 | open |
-| [Vanguard](https://hackerone.com/vanguard) | GLOBAL | unknown | VDP | 1 | open |
-| [Varonis](https://hackerone.com/varonis) | GLOBAL | unknown | up to 7,000 USD | 6 | open |
-| [Vectra AI, Inc. (Response)](https://hackerone.com/vectra_ai_vdp) | GLOBAL | unknown | VDP | 9 | open |
-| [Veeam](https://hackerone.com/veeam) | GLOBAL | unknown | VDP | 6 | open |
-| [Vendasta](https://hackerone.com/vendasta) | GLOBAL | unknown | VDP | 11 | open |
-| [Vercel](https://hackerone.com/vercel) | GLOBAL | unknown | up to 10,000 USD | 27 | open |
-| [Vercel Open Source](https://hackerone.com/vercel-open-source) | GLOBAL | unknown | up to 10,000 USD | 19 | paused |
-| [Vercel Sandbox](https://hackerone.com/vercel_sandbox) | GLOBAL | unknown | up to 50,000 USD | 1 | paused |
-| [Verily Life Sciences](https://hackerone.com/verily_life_sciences) | GLOBAL | unknown | up to 10,000 USD | 6 | open |
-| [Verisk VDP](https://hackerone.com/verisk_vdp) | GLOBAL | unknown | VDP | 2 | open |
-| [Version Cake](https://hackerone.com/versioncake) | GLOBAL | unknown | VDP | 1 | open |
-| [VF Corporation - VDP](https://hackerone.com/vf-corporation-vdp) | GLOBAL | unknown | VDP | 5 | open |
-| [Via](https://hackerone.com/ridewithvia) | GLOBAL | unknown | up to 2,500 USD | 13 | open |
-| [Vimeo](https://hackerone.com/vimeo) | GLOBAL | unknown | up to 6,000 USD | 30 | open |
-| [Visa](https://hackerone.com/visa) | GLOBAL | unknown | up to 5,000 USD | 177 | open |
-| [VLC (European Commission - DIGIT)](https://hackerone.com/vlc_h1c) | GLOBAL | unknown | up to 50 USD | 0 | paused |
-| [Vodafone](https://hackerone.com/vodafone) | GLOBAL | unknown | VDP | 67 | open |
-| [Vodafone Oman](https://hackerone.com/vodafone_oman) | OM | unknown | up to 10,000 USD | 7 | open |
-| [Vueling](https://hackerone.com/vueling_vdp) | GLOBAL | unknown | VDP | 1 | paused |
-| [WakaTime](https://hackerone.com/wakatime) | GLOBAL | unknown | VDP | 1 | open |
-| [Walt.io](https://hackerone.com/walt_io) | GLOBAL | unknown | up to 100,000 USD | 11 | open |
-| [Wealthsimple](https://hackerone.com/wealthsimple) | GLOBAL | unknown | up to 20,000 USD | 6 | open |
-| [Weblate](https://hackerone.com/weblate) | GLOBAL | unknown | VDP | 6 | open |
-| [WebSummit](https://hackerone.com/websummit) | GLOBAL | unknown | up to 10 USD | 0 | paused |
-| [WellHive](https://hackerone.com/wellhive) | GLOBAL | unknown | VDP | 4 | open |
-| [Wells Fargo Bounty](https://hackerone.com/wellsfargo-bbp) | GLOBAL | unknown | up to 15,000 USD | 14 | open |
-| [Whatnot](https://hackerone.com/whatnot) | GLOBAL | unknown | up to 10,000 USD | 7 | open |
-| [WHO COVID-19 Mobile App](https://hackerone.com/who-covid-19-mobile-app) | GLOBAL | unknown | VDP | 5 | open |
-| [Whoop Bug Bounty](https://hackerone.com/whoop_bug_bounty) | GLOBAL | unknown | up to 3,000 USD | 8 | open |
-| [Wickr](https://hackerone.com/wickr) | GLOBAL | unknown | up to 25,000 USD | 13 | open |
-| [WINK](https://hackerone.com/wink_jq3al) | GLOBAL | unknown | up to 100 USD | 1 | paused |
-| [WisdomTree, Inc.](https://hackerone.com/wisdomtree) | GLOBAL | unknown | up to 6,500 USD | 6 | open |
-| [Wolt](https://hackerone.com/wolt) | GLOBAL | unknown | up to 3,500 USD | 12 | open |
-| [WordPoints](https://hackerone.com/wordpoints) | GLOBAL | unknown | up to 50 USD | 2 | paused |
-| [WordPress](https://hackerone.com/wordpress) | GLOBAL | unknown | up to 10 USD | 23 | open |
-| [Worklytics](https://hackerone.com/worklytics) | GLOBAL | unknown | VDP | 1 | open |
-| [Worldpay](https://hackerone.com/worldpay) | GLOBAL | unknown | VDP | 3 | paused |
-| [WP API](https://hackerone.com/wp-api) | GLOBAL | unknown | up to 50 USD | 0 | paused |
-| [Xiaomi](https://hackerone.com/xiaomi) | GLOBAL | unknown | up to 50 USD | 66 | open |
-| [XP Inc Vulnerability Disclosure](https://hackerone.com/xp_inc_vdp) | BR | unknown | VDP | 14 | open |
-| [XVIDEOS](https://hackerone.com/xvideos) | GLOBAL | unknown | up to 20,000 USD | 5 | open |
-| [Y Combinator](https://hackerone.com/ycombinator) | GLOBAL | unknown | VDP | 6 | paused |
-| [Yelp](https://hackerone.com/yelp) | GLOBAL | unknown | up to 10,000 USD | 8 | open |
-| [Yoti](https://hackerone.com/yoti) | GLOBAL | unknown | up to 4,000 USD | 9 | open |
-| [Yuga Labs](https://hackerone.com/yuga_labs) | GLOBAL | unknown | up to 10,000 USD | 12 | open |
-| [Zabbix](https://hackerone.com/zabbix) | GLOBAL | unknown | up to 3,000 USD | 1 | paused |
-| [Zebra VDP](https://hackerone.com/zebra_vdp) | GLOBAL | unknown | VDP | 55 | open |
-| [Zooplus](https://hackerone.com/zooplus) | DE | unknown | up to 5,000 USD | 4 | open |
-| [Zurich Insurance](https://hackerone.com/zurich-insurance) | GLOBAL | unknown | VDP | 43 | open |
+> 💰 Monetary bounty · 🛡️ Safe harbor (as stated) · 🏆 Hall of Fame · 📜 Certificate · 🏅 Public credit · ✉️ Appreciation letter · 🎁 Swag · 🔒 Restricted / invite-only · 📩 Passive only
+> *Absence of an icon does not prove a feature is unavailable — always check the official policy.*
+
+- [1win](https://hackerone.com/1win_com) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 3,000 USD)
+  - Submission state: open
+  - In-scope assets: 14
+  - Out-of-scope assets: 0
+  - Website: https://1win.com
+
+  </details>
+- [23andMe Bug Bounty](https://hackerone.com/23andme_bbp) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 5,500 USD)
+  - Submission state: open
+  - In-scope assets: 18
+  - Out-of-scope assets: 0
+  - Website: http://23andme.org
+  - Platform-managed program
+
+  </details>
+- [3CX](https://hackerone.com/3cx) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 3,500 USD)
+  - Submission state: open
+  - In-scope assets: 14
+  - Out-of-scope assets: 2
+  - Website: https://www.3cx.com
+  - Platform-managed program
+
+  </details>
+- [6sense VDP](https://hackerone.com/6sense-vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 3
+  - Out-of-scope assets: 0
+  - Website: http://6sense.com
+  - Platform-managed program
+
+  </details>
+- [8x8](https://hackerone.com/8x8-bounty) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 1,000 USD)
+  - Submission state: open
+  - In-scope assets: 117
+  - Out-of-scope assets: 23
+  - Website: https://www.8x8.com
+
+  </details>
+- [ABB Information Systems Ltd](https://hackerone.com/abb)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 1063
+  - Out-of-scope assets: 3
+  - Website: http://abb.com
+  - Platform-managed program
+
+  </details>
+- [Abercrombie & Fitch Bug Bounty](https://hackerone.com/abercrombie_fitch_bbp) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 4,000 USD)
+  - Submission state: open
+  - In-scope assets: 8
+  - Out-of-scope assets: 2
+  - Website: http://abercrombie.com
+  - Platform-managed program
+
+  </details>
+- [Abercrombie & Fitch Management Co.](https://hackerone.com/abercrombie_fitch)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 8
+  - Out-of-scope assets: 0
+  - Website: http://abercrombie.com
+  - Platform-managed program
+
+  </details>
+- [ABN AMRO Bank VDP](https://hackerone.com/abn_amro_vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 20
+  - Out-of-scope assets: 0
+  - Website: http://abnamro.com
+  - Platform-managed program
+
+  </details>
+- [Acronis](https://hackerone.com/acronis) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 10,000 USD)
+  - Submission state: open
+  - In-scope assets: 21
+  - Out-of-scope assets: 2
+  - Website: https://www.acronis.com
+
+  </details>
+- [Adevinta](https://hackerone.com/adevinta_vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 19
+  - Out-of-scope assets: 0
+  - Website: http://adevinta.com
+  - Platform-managed program
+
+  </details>
+- [Aegean Airlines Vulnerability Disclosure](https://hackerone.com/aegean_airlines_vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 292
+  - Out-of-scope assets: 1
+  - Website: http://aegeanair.com
+  - Platform-managed program
+
+  </details>
+- [Aeromexico VDP](https://hackerone.com/aeromexico_vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 13
+  - Out-of-scope assets: 2
+  - Website: http://www.aeromexico.com/
+  - Platform-managed program
+
+  </details>
+- [Affirm](https://hackerone.com/affirm) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 5,000 USD)
+  - Submission state: open
+  - In-scope assets: 3
+  - Out-of-scope assets: 1
+  - Website: http://www.affirm.com
+  - Platform-managed program
+
+  </details>
+- [Agoda Public](https://hackerone.com/agoda-public) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 6,000 USD)
+  - Submission state: open
+  - In-scope assets: 3
+  - Out-of-scope assets: 0
+  - Website: https://www.agoda.com/
+  - Platform-managed program
+
+  </details>
+- [Agoric](https://hackerone.com/agoric) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 10,000 USD)
+  - Submission state: paused
+  - In-scope assets: 4
+  - Out-of-scope assets: 4
+  - Website: https://agoric.com
+
+  </details>
+- [AIG](https://hackerone.com/aig)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 18
+  - Out-of-scope assets: 9
+  - Website: https://www.aig.com
+  - Platform-managed program
+
+  </details>
+- [Airbnb](https://hackerone.com/airbnb) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 25,000 USD)
+  - Submission state: open
+  - In-scope assets: 26
+  - Out-of-scope assets: 9
+  - Website: https://www.airbnb.com
+
+  </details>
+- [Airtable](https://hackerone.com/airtable) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 3,500 USD)
+  - Submission state: open
+  - In-scope assets: 7
+  - Out-of-scope assets: 11
+  - Website: https://staging.airtable.com/
+  - Platform-managed program
+
+  </details>
+- [Aiven Ltd](https://hackerone.com/aiven_ltd) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 10,000 USD)
+  - Submission state: paused
+  - In-scope assets: 18
+  - Out-of-scope assets: 5
+  - Website: https://aiven.io
+
+  </details>
+- [Algolia](https://hackerone.com/algolia) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 100 USD)
+  - Submission state: paused
+  - In-scope assets: 4
+  - Out-of-scope assets: 0
+  - Website: https://algolia.com
+
+  </details>
+- [Alibaba BBP](https://hackerone.com/alibaba) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 50 USD)
+  - Submission state: paused
+  - In-scope assets: 13
+  - Out-of-scope assets: 0
+  - Website: https://security.alibaba.com
+
+  </details>
+- [Alibaba VDP](https://hackerone.com/alibaba_vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 28
+  - Out-of-scope assets: 0
+  - Website: https://xianzhi-next.aliyun.com/
+  - Platform-managed program
+
+  </details>
+- [Allegion](https://hackerone.com/allegion)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 240
+  - Out-of-scope assets: 3
+  - Website: http://allegion.com
+  - Platform-managed program
+
+  </details>
+- [Alohi](https://hackerone.com/alohi)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 11
+  - Out-of-scope assets: 0
+  - Website: https://www.alohi.com
+
+  </details>
+- [ALSCO](https://hackerone.com/alsco) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 2,500 USD)
+  - Submission state: open
+  - In-scope assets: 2
+  - Out-of-scope assets: 0
+  - Website: http://alscotoday.com
+
+  </details>
+- [Alshaya](https://hackerone.com/alshaya)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 184
+  - Out-of-scope assets: 7
+  - Website: https://alshaya.com
+  - Platform-managed program
+
+  </details>
+- [Alvosec](https://hackerone.com/alvosec) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 50 USD)
+  - Submission state: paused
+  - In-scope assets: 5
+  - Out-of-scope assets: 0
+  - Website: https://alvosec.com
+
+  </details>
+- [Amazon Vulnerability Research Program](https://hackerone.com/amazonvrp) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 30,000 USD)
+  - Submission state: open
+  - In-scope assets: 120
+  - Out-of-scope assets: 10
+  - Website: https://www.amazon.com
+
+  </details>
+- [Amitree Inc](https://hackerone.com/amitree_inc) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 2
+  - Out-of-scope assets: 3
+  - Website: http://www.amitree.com
+
+  </details>
+- [Anduril Industries](https://hackerone.com/anduril_industries) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 25,000 USD)
+  - Submission state: open
+  - In-scope assets: 4
+  - Out-of-scope assets: 2
+  - Website: https://www.anduril.com
+  - Platform-managed program
+
+  </details>
+- [Anker](https://hackerone.com/anker) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 1,000 USD)
+  - Submission state: open
+  - In-scope assets: 19
+  - Out-of-scope assets: 0
+  - Website: https://www.anker-in.com/
+  - Platform-managed program
+
+  </details>
+- [Anthropic](https://hackerone.com/anthropic) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 10,000 USD)
+  - Submission state: open
+  - In-scope assets: 15
+  - Out-of-scope assets: 1
+  - Website: http://www.anthropic.com
+
+  </details>
+- [Anthropic Model Safety](https://hackerone.com/anthropic-model-safety)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 6
+  - Out-of-scope assets: 0
+  - Website: http://www.anthropic.com
+  - Platform-managed program
+
+  </details>
+- [Anywhere Real Estate](https://hackerone.com/anywhererealestate)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 16
+  - Out-of-scope assets: 2
+  - Website: http://anywhere.re
+  - Platform-managed program
+
+  </details>
+- [AODocs](https://hackerone.com/aodocs) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 2
+  - Out-of-scope assets: 0
+  - Website: https://www.aodocs.com
+
+  </details>
+- [Aon](https://hackerone.com/aon)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 257
+  - Out-of-scope assets: 1
+  - Website: http://aon.com
+  - Platform-managed program
+
+  </details>
+- [Apache Kafka (European Commission - DIGIT)](https://hackerone.com/apache_kafka_h1c) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 50 USD)
+  - Submission state: paused
+  - In-scope assets: 1
+  - Out-of-scope assets: 0
+  - Website: http://ec.europa.eu
+
+  </details>
+- [APNIC](https://hackerone.com/apnic)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 18
+  - Out-of-scope assets: 9
+  - Website: http://apnic.net
+  - Platform-managed program
+
+  </details>
+- [Arc](https://hackerone.com/arc-bbp) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 200,000 USD)
+  - Submission state: open
+  - In-scope assets: 6
+  - Out-of-scope assets: 3
+  - Website: https://www.arc.io
+  - Platform-managed program
+
+  </details>
+- [arkadiyt-projects](https://hackerone.com/arkadiyt-projects)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 8
+  - Out-of-scope assets: 0
+  - Website: https://arkadiyt.com
+
+  </details>
+- [Arkose Labs](https://hackerone.com/arkose_labs) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 7,000 USD)
+  - Submission state: open
+  - In-scope assets: 8
+  - Out-of-scope assets: 2
+  - Website: https://www.arkoselabs.com/
+  - Platform-managed program
+
+  </details>
+- [Aspen](https://hackerone.com/aspen) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 1
+  - Out-of-scope assets: 1
+  - Website: http://aspen.io/
+
+  </details>
+- [Assa Abloy Americas](https://hackerone.com/assa_abloy_americas)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 36
+  - Out-of-scope assets: 0
+  - Website: http://www.assaabloy.com
+  - Platform-managed program
+
+  </details>
+- [AT&T](https://hackerone.com/att) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 5,000 USD)
+  - Submission state: open
+  - In-scope assets: 1
+  - Out-of-scope assets: 77
+  - Website: https://www.att.com
+  - Platform-managed program
+
+  </details>
+- [Audible](https://hackerone.com/audible) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 25,000 USD)
+  - Submission state: open
+  - In-scope assets: 4
+  - Out-of-scope assets: 12
+  - Website: http://audible.com
+
+  </details>
+- [Autodesk](https://hackerone.com/autodesk)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 1
+  - Out-of-scope assets: 0
+  - Website: https://www.autodesk.com/trust/overview
+  - Platform-managed program
+
+  </details>
+- [Automattic](https://hackerone.com/automattic) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty
+  - Submission state: open
+  - In-scope assets: 30
+  - Out-of-scope assets: 12
+  - Website: https://automattic.com
+
+  </details>
+- [Avalara](https://hackerone.com/avalara)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 14
+  - Out-of-scope assets: 0
+  - Website: http://avalara.com
+  - Platform-managed program
+
+  </details>
+- [Aven (Response)](https://hackerone.com/aven_response)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 4
+  - Out-of-scope assets: 0
+  - Website: https://www.aven.com/
+  - Platform-managed program
+
+  </details>
+- [AWS VDP](https://hackerone.com/aws_vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 555
+  - Out-of-scope assets: 1
+  - Website: https://aws.amazon.com/
+  - Platform-managed program
+
+  </details>
+- [Badoo](https://hackerone.com/badoo) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 140 USD)
+  - Submission state: paused
+  - In-scope assets: 0
+  - Out-of-scope assets: 0
+  - Website: https://badoo.com
+
+  </details>
+- [Baird](https://hackerone.com/baird_vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 2
+  - Out-of-scope assets: 7
+  - Website: http://www.rwbaird.com/
+  - Platform-managed program
+
+  </details>
+- [Banco BMG VDP](https://hackerone.com/banco_bmg) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 26
+  - Out-of-scope assets: 0
+  - Country: BR (inferred by scraper, unverified)
+  - Website: https://bancobmg.com.br
+
+  </details>
+- [Banco Plata](https://hackerone.com/banco_plata) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 5,000 USD)
+  - Submission state: open
+  - In-scope assets: 7
+  - Out-of-scope assets: 4
+  - Country: MX (inferred by scraper, unverified)
+  - Website: http://bancoplata.mx
+  - Platform-managed program
+
+  </details>
+- [BankUnited](https://hackerone.com/bankunited)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 20
+  - Out-of-scope assets: 0
+  - Website: http://bankunited.com
+  - Platform-managed program
+
+  </details>
+- [Basecamp](https://hackerone.com/basecamp) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 10,000 USD)
+  - Submission state: open
+  - In-scope assets: 17
+  - Out-of-scope assets: 3
+  - Website: https://37signals.com/policies/security/response
+
+  </details>
+- [Beiersdorf](https://hackerone.com/beiersdorf)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 0
+  - Out-of-scope assets: 0
+  - Website: https://www.beiersdorf.com
+  - Platform-managed program
+
+  </details>
+- [Best Buy](https://hackerone.com/bestbuy)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 1
+  - Out-of-scope assets: 3
+  - Website: https://www.bestbuy.com
+  - Platform-managed program
+
+  </details>
+- [BILL VDP](https://hackerone.com/bill_vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 10
+  - Out-of-scope assets: 2
+  - Website: https://www.bill.com
+  - Platform-managed program
+
+  </details>
+- [Bime](https://hackerone.com/bime) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 50 USD)
+  - Submission state: paused
+  - In-scope assets: 0
+  - Out-of-scope assets: 0
+  - Website: https://www.bimeanalytics.com
+
+  </details>
+- [bitaccess](https://hackerone.com/bitaccess) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 100 USD)
+  - Submission state: paused
+  - In-scope assets: 0
+  - Out-of-scope assets: 1
+  - Country: CA (inferred by scraper, unverified)
+  - Website: http://bitaccess.ca
+
+  </details>
+- [BitMEX](https://hackerone.com/bitmex) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 30,000 USD)
+  - Submission state: open
+  - In-scope assets: 4
+  - Out-of-scope assets: 10
+  - Website: https://www.bitmex.com
+  - Platform-managed program
+
+  </details>
+- [Bitwarden](https://hackerone.com/bitwarden)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 29
+  - Out-of-scope assets: 24
+  - Website: https://bitwarden.com/
+
+  </details>
+- [BlackRock](https://hackerone.com/blackrock)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 4
+  - Out-of-scope assets: 0
+  - Website: http://blackrock.com
+  - Platform-managed program
+
+  </details>
+- [Blend Labs](https://hackerone.com/blend-labs) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 1,000 USD)
+  - Submission state: open
+  - In-scope assets: 1
+  - Out-of-scope assets: 0
+  - Website: https://blend.com
+  - Platform-managed program
+
+  </details>
+- [Booking.com](https://hackerone.com/bookingcom) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 3,000 USD)
+  - Submission state: open
+  - In-scope assets: 49
+  - Out-of-scope assets: 29
+  - Website: http://www.booking.com
+  - Platform-managed program
+
+  </details>
+- [Boozt Fashion AB](https://hackerone.com/boozt) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 5,500 USD)
+  - Submission state: open
+  - In-scope assets: 7
+  - Out-of-scope assets: 3
+  - Website: https://www.boozt.com
+  - Platform-managed program
+
+  </details>
+- [Bose (VDP)](https://hackerone.com/bose_vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 12
+  - Out-of-scope assets: 0
+  - Website: http://bose.com
+  - Platform-managed program
+
+  </details>
+- [Box BB](https://hackerone.com/box_private) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 5,000 USD)
+  - Submission state: open
+  - In-scope assets: 12
+  - Out-of-scope assets: 2
+  - Website: http://box.com
+  - Platform-managed program
+
+  </details>
+- [Brave Software](https://hackerone.com/brave) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 10,000 USD)
+  - Submission state: paused
+  - In-scope assets: 5
+  - Out-of-scope assets: 0
+  - Website: https://brave.com
+
+  </details>
+- [Braze, Inc.](https://hackerone.com/braze_inc) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 5,000 USD)
+  - Submission state: open
+  - In-scope assets: 4
+  - Out-of-scope assets: 0
+  - Website: http://braze.com
+  - Platform-managed program
+
+  </details>
+- [Brightspeed](https://hackerone.com/brightspeed)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 5
+  - Out-of-scope assets: 2
+  - Website: http://brightspeed.com
+  - Platform-managed program
+
+  </details>
+- [British Airways VDP](https://hackerone.com/british_airways_vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 7
+  - Out-of-scope assets: 3
+  - Website: http://britishairways.com
+  - Platform-managed program
+
+  </details>
+- [BTFS](https://hackerone.com/btfs) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 5,000 USD)
+  - Submission state: paused
+  - In-scope assets: 0
+  - Out-of-scope assets: 2
+  - Website: https://www.bittorrent.com/btfs/
+
+  </details>
+- [Bumba](https://hackerone.com/bumba_bbp) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 2,000 USD)
+  - Submission state: open
+  - In-scope assets: 1
+  - Out-of-scope assets: 0
+  - Website: http://bumba.global
+  - Platform-managed program
+
+  </details>
+- [Bumble](https://hackerone.com/bumble) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 6,000 USD)
+  - Submission state: open
+  - In-scope assets: 50
+  - Out-of-scope assets: 5
+  - Website: https://bumble.com/
+  - Platform-managed program
+
+  </details>
+- [Bybit Fintech Ltd](https://hackerone.com/bybit_fintech) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 10,000 USD)
+  - Submission state: open
+  - In-scope assets: 14
+  - Out-of-scope assets: 0
+  - Website: https://www.bybit.com
+  - Platform-managed program
+
+  </details>
+- [Bykea](https://hackerone.com/bykea) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 5,000 USD)
+  - Submission state: open
+  - In-scope assets: 16
+  - Out-of-scope assets: 2
+  - Website: https://bykea.com
+
+  </details>
+- [Callsign](https://hackerone.com/callsign)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 5
+  - Out-of-scope assets: 7
+  - Website: https://www.callsign_com
+  - Platform-managed program
+
+  </details>
+- [Canada Goose Inc.](https://hackerone.com/canada_goose_inc)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 3
+  - Out-of-scope assets: 0
+  - Website: https://canadagoose.com
+  - Platform-managed program
+
+  </details>
+- [Capital One](https://hackerone.com/capital-one)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 27
+  - Out-of-scope assets: 18
+  - Website: https://capitalone.com
+  - Platform-managed program
+
+  </details>
+- [Capital One Bug Bounty](https://hackerone.com/capital-one-bounty) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 5,000 USD)
+  - Submission state: open
+  - In-scope assets: 10
+  - Out-of-scope assets: 2
+  - Website: http://capitalone.com
+  - Platform-managed program
+
+  </details>
+- [Caterpillar](https://hackerone.com/caterpillar)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 0
+  - Out-of-scope assets: 0
+  - Website: http://cat.com
+  - Platform-managed program
+
+  </details>
+- [CBRE](https://hackerone.com/cbre)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 8688
+  - Out-of-scope assets: 0
+  - Website: http://www.cbre.com
+  - Platform-managed program
+
+  </details>
+- [Cedars-Sinai](https://hackerone.com/cedars-sinai)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 39
+  - Out-of-scope assets: 0
+  - Organisation type: education
+  - Website: http://cedars-sinai.edu
+  - Platform-managed program
+
+  </details>
+- [Central Security Project](https://hackerone.com/central-security-project)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 3
+  - Out-of-scope assets: 0
+  - Website: https://www.sonatype.com/central-security-project
+
+  </details>
+- [CERT/CC](https://hackerone.com/cert)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 0
+  - Out-of-scope assets: 0
+  - Website: https://www.kb.cert.org/vuls
+
+  </details>
+- [CFP Time](https://hackerone.com/cfptime) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 1
+  - Out-of-scope assets: 0
+  - Website: https://www.cfptime.org
+
+  </details>
+- [Chainlink](https://hackerone.com/chainlink) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 100,000 USD)
+  - Submission state: open
+  - In-scope assets: 8
+  - Out-of-scope assets: 15
+  - Website: https://chain.link/
+
+  </details>
+- [Chaturbate](https://hackerone.com/chaturbate) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 3,001 USD)
+  - Submission state: open
+  - In-scope assets: 9
+  - Out-of-scope assets: 3
+  - Website: https://chaturbate.com
+  - Platform-managed program
+
+  </details>
+- [Chia Network](https://hackerone.com/chia_network) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 50,000 USD)
+  - Submission state: open
+  - In-scope assets: 9
+  - Out-of-scope assets: 0
+  - Website: http://chia.net
+
+  </details>
+- [Chorus](https://hackerone.com/chorus_jg4l2) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 0
+  - Out-of-scope assets: 1
+  - Website: http://www.chorus.ai
+
+  </details>
+- [Circle](https://hackerone.com/circle-bbp) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 5,000 USD)
+  - Submission state: open
+  - In-scope assets: 27
+  - Out-of-scope assets: 0
+  - Website: https://www.circle.com/
+  - Platform-managed program
+
+  </details>
+- [Cirrus Insight](https://hackerone.com/cirrusinsight) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 2
+  - Out-of-scope assets: 0
+  - Website: http://www.cirrusinsight.com
+
+  </details>
+- [Citi Group](https://hackerone.com/citi_group)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 1
+  - Out-of-scope assets: 0
+  - Website: http://citigroup.com
+  - Platform-managed program
+
+  </details>
+- [City of Los Angeles](https://hackerone.com/city_of_los_angeles_vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 2
+  - Out-of-scope assets: 0
+  - Website: http://lacity.org
+  - Platform-managed program
+
+  </details>
+- [Clarivate](https://hackerone.com/clarivate)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 5026
+  - Out-of-scope assets: 3
+  - Website: http://clarivate.com
+  - Platform-managed program
+
+  </details>
+- [CLEAR](https://hackerone.com/clear) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 15,000 USD)
+  - Submission state: open
+  - In-scope assets: 17
+  - Out-of-scope assets: 4
+  - Website: https://www.clearme.com/
+  - Platform-managed program
+
+  </details>
+- [Clear Street Disclosure Program](https://hackerone.com/clear_street_vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 1
+  - Out-of-scope assets: 0
+  - Website: https://www.clearstreet.io/
+  - Platform-managed program
+
+  </details>
+- [Cloud Software Group](https://hackerone.com/csg-public) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 5,000 USD)
+  - Submission state: open
+  - In-scope assets: 17
+  - Out-of-scope assets: 16
+  - Website: http://citrix.com
+
+  </details>
+- [Cloudflare Public Bug Bounty](https://hackerone.com/cloudflare) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 10,000 USD)
+  - Submission state: open
+  - In-scope assets: 51
+  - Out-of-scope assets: 33
+  - Website: https://www.cloudflare.com/disclosure
+
+  </details>
+- [Coalition, Inc.](https://hackerone.com/coalition)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 4
+  - Out-of-scope assets: 3
+  - Website: https://www.coalitioninc.com/
+
+  </details>
+- [CodeIgniter](https://hackerone.com/codeigniter) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 2
+  - Out-of-scope assets: 1
+  - Website: https://www.codeigniter.com/
+
+  </details>
+- [Cognition](https://hackerone.com/cognition)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 8
+  - Out-of-scope assets: 0
+  - Website: https://cognition.ai
+  - Platform-managed program
+
+  </details>
+- [Cognizant](https://hackerone.com/cognizant)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 26
+  - Out-of-scope assets: 0
+  - Website: http://www.cognizant.com
+  - Platform-managed program
+
+  </details>
+- [Coinbase](https://hackerone.com/coinbase) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 15,000 USD)
+  - Submission state: open
+  - In-scope assets: 16
+  - Out-of-scope assets: 5
+  - Website: https://coinbase.com/security
+  - Platform-managed program
+
+  </details>
+- [CoinDCX Vulnerability Disclosure](https://hackerone.com/coindcx_vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 9
+  - Out-of-scope assets: 0
+  - Website: http://coindcx.com
+
+  </details>
+- [CoinMate.io](https://hackerone.com/coinmate) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 500 USD)
+  - Submission state: open
+  - In-scope assets: 0
+  - Out-of-scope assets: 0
+  - Website: https://coinmate.io
+
+  </details>
+- [CoinSpot](https://hackerone.com/coinspot) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 50,000 USD)
+  - Submission state: open
+  - In-scope assets: 4
+  - Out-of-scope assets: 0
+  - Country: AU (inferred by scraper, unverified)
+  - Website: http://coinspot.com.au
+  - Platform-managed program
+
+  </details>
+- [CompanyHub](https://hackerone.com/companyhub) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 3
+  - Out-of-scope assets: 0
+  - Website: http://companyhub.com
+
+  </details>
+- [Compass](https://hackerone.com/compass-bbp) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 6,000 USD)
+  - Submission state: open
+  - In-scope assets: 3
+  - Out-of-scope assets: 37
+  - Website: https://www.compass.com/
+  - Platform-managed program
+
+  </details>
+- [Concrete CMS](https://hackerone.com/concretecms)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 1
+  - Out-of-scope assets: 3
+  - Website: https://www.concretecms.org
+
+  </details>
+- [Copper](https://hackerone.com/copper) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 2
+  - Out-of-scope assets: 0
+  - Website: https://copper.com/security
+
+  </details>
+- [Corebridge Financial](https://hackerone.com/corebridge_financial)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 21
+  - Out-of-scope assets: 0
+  - Website: https://www.corebridgefinancial.com/
+  - Platform-managed program
+
+  </details>
+- [Cornershop](https://hackerone.com/cornershop) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 2,500 USD)
+  - Submission state: paused
+  - In-scope assets: 7
+  - Out-of-scope assets: 7
+  - Website: http://cornershopapp.com
+
+  </details>
+- [Corporate Tools](https://hackerone.com/corporatetools) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 5,000 USD)
+  - Submission state: open
+  - In-scope assets: 100
+  - Out-of-scope assets: 15
+  - Website: http://corporatetools.com
+
+  </details>
+- [Cosmos](https://hackerone.com/cosmos) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 50,000 USD)
+  - Submission state: paused
+  - In-scope assets: 11
+  - Out-of-scope assets: 1
+  - Website: https://cosmoslabs.io
+
+  </details>
+- [Costco](https://hackerone.com/costco)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 14
+  - Out-of-scope assets: 1
+  - Website: http://www.costco.com
+  - Platform-managed program
+
+  </details>
+- [Coupang](https://hackerone.com/coupang) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 6,000 USD)
+  - Submission state: open
+  - In-scope assets: 65
+  - Out-of-scope assets: 0
+  - Platform-managed program
+
+  </details>
+- [Coupang Taiwan](https://hackerone.com/coupang_tw) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 6,000 USD)
+  - Submission state: open
+  - In-scope assets: 47
+  - Out-of-scope assets: 0
+  - Website: https://www.tw.coupang.com
+  - Platform-managed program
+
+  </details>
+- [Courier](https://hackerone.com/trycourier) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 5
+  - Out-of-scope assets: 4
+  - Website: https://www.courier.com
+
+  </details>
+- [Coursera](https://hackerone.com/coursera)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 1
+  - Out-of-scope assets: 0
+  - Website: https://www.coursera.org
+
+  </details>
+- [Credit Karma](https://hackerone.com/creditkarma) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 5,000 USD)
+  - Submission state: open
+  - In-scope assets: 14
+  - Out-of-scope assets: 10
+  - Website: https://creditkarma.com
+  - Platform-managed program
+
+  </details>
+- [Crowdstrike](https://hackerone.com/crowdstrike) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 8,000 USD)
+  - Submission state: open
+  - In-scope assets: 20
+  - Out-of-scope assets: 3
+  - Website: https://www.crowdstrike.com/
+
+  </details>
+- [Crypto.com](https://hackerone.com/crypto) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 1,000,000 USD)
+  - Submission state: open
+  - In-scope assets: 24
+  - Out-of-scope assets: 7
+  - Website: https://crypto.com
+
+  </details>
+- [CS Money](https://hackerone.com/cs_money) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 5,000 USD)
+  - Submission state: open
+  - In-scope assets: 5
+  - Out-of-scope assets: 3
+  - Website: https://cs.money
+
+  </details>
+- [curl](https://hackerone.com/curl)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 1
+  - Out-of-scope assets: 0
+  - Country: SE (inferred by scraper, unverified)
+  - Website: https://curl.se
+
+  </details>
+- [d-you App & German EUDI Wallet Ecosystem](https://hackerone.com/common_codes) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 15,000 USD)
+  - Submission state: open
+  - In-scope assets: 12
+  - Out-of-scope assets: 3
+  - Country: DE (inferred by scraper, unverified)
+  - Organisation type: government
+  - Website: https://eudi-wallet.gov.de/
+  - Platform-managed program
+
+  </details>
+- [DailyPay VDP](https://hackerone.com/dailypay_vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 10
+  - Out-of-scope assets: 3
+  - Website: http://dailypay.com
+
+  </details>
+- [Daimler Truck](https://hackerone.com/daimler_truck)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 272
+  - Out-of-scope assets: 5
+  - Website: https://www.daimlertruck.com/
+  - Platform-managed program
+
+  </details>
+- [Databricks](https://hackerone.com/databricks) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 10,000 USD)
+  - Submission state: open
+  - In-scope assets: 9
+  - Out-of-scope assets: 4
+  - Website: https://databricks.com/
+  - Platform-managed program
+
+  </details>
+- [Deconf](https://hackerone.com/deconf_com) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 1
+  - Out-of-scope assets: 0
+  - Website: https://www.exactmetrics.com
+
+  </details>
+- [DefectDojo](https://hackerone.com/defectdojo)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 1
+  - Out-of-scope assets: 0
+  - Website: https://www.defectdojo.com
+
+  </details>
+- [delight.im](https://hackerone.com/delight_im) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 8
+  - Out-of-scope assets: 2
+  - Website: https://www.delight.im/
+
+  </details>
+- [Deribit](https://hackerone.com/deribit) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 50,000 USD)
+  - Submission state: open
+  - In-scope assets: 8
+  - Out-of-scope assets: 5
+  - Website: http://test.deribit.com
+  - Platform-managed program
+
+  </details>
+- [Deriv.com](https://hackerone.com/deriv) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 7,500 USD)
+  - Submission state: open
+  - In-scope assets: 18
+  - Out-of-scope assets: 7
+  - Website: https://www.deriv.com
+
+  </details>
+- [DIB-VDP](https://hackerone.com/dib-vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 1106
+  - Out-of-scope assets: 55
+  - Website: http://bit.ly/4bhRa8B
+
+  </details>
+- [DigitalSellz](https://hackerone.com/digitalsellz) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 0
+  - Out-of-scope assets: 0
+  - Website: https://www.digitalsellz.com/
+
+  </details>
+- [Disclosure Assistance](https://hackerone.com/disclosure-assistance)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 0
+  - Out-of-scope assets: 0
+  - Website: https://hackerone.com/disclosure-assistance
+
+  </details>
+- [Discourse](https://hackerone.com/discourse) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 2,048 USD)
+  - Submission state: open
+  - In-scope assets: 2
+  - Out-of-scope assets: 0
+  - Website: https://discourse.org
+
+  </details>
+- [Discover VDP](https://hackerone.com/discover-vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 2
+  - Out-of-scope assets: 0
+  - Website: http://www.discover.com
+  - Platform-managed program
+
+  </details>
+- [Divvy Homes](https://hackerone.com/divvy-homes)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 3
+  - Out-of-scope assets: 0
+  - Website: http://divvyhomes.com
+
+  </details>
+- [Django](https://hackerone.com/django) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 250 USD)
+  - Submission state: paused
+  - In-scope assets: 0
+  - Out-of-scope assets: 0
+
+  </details>
+- [DocuSign](https://hackerone.com/docusign)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 1
+  - Out-of-scope assets: 8
+  - Website: http://docusign.com
+  - Platform-managed program
+
+  </details>
+- [DoorDash](https://hackerone.com/doordash) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 12,000 USD)
+  - Submission state: open
+  - In-scope assets: 3
+  - Out-of-scope assets: 16
+  - Website: http://doordash.com
+  - Platform-managed program
+
+  </details>
+- [Doppler](https://hackerone.com/doppler) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 10,000 USD)
+  - Submission state: open
+  - In-scope assets: 6
+  - Out-of-scope assets: 6
+  - Website: https://www.doppler.com
+  - Platform-managed program
+
+  </details>
+- [Dropcontact](https://hackerone.com/dropcontact) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 1
+  - Out-of-scope assets: 0
+  - Website: http://www.dropcontact.com
+
+  </details>
+- [Drugs.com](https://hackerone.com/drugs_com) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 3
+  - Out-of-scope assets: 0
+  - Website: https://www.drugs.com/
+
+  </details>
+- [DuckDuckGo](https://hackerone.com/duckduckgo)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 4
+  - Out-of-scope assets: 0
+  - Website: https://duckduckgo.com
+  - Platform-managed program
+
+  </details>
+- [Dust](https://hackerone.com/dust)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 2
+  - Out-of-scope assets: 0
+  - Country: TT (inferred by scraper, unverified)
+  - Website: http://dust.tt
+
+  </details>
+- [Dynatrace](https://hackerone.com/dynatrace) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 10,000 USD)
+  - Submission state: paused
+  - In-scope assets: 10
+  - Out-of-scope assets: 7
+  - Website: https://dynatrace.com
+  - Platform-managed program
+
+  </details>
+- [Dyson](https://hackerone.com/dyson) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 10,000 USD)
+  - Submission state: open
+  - In-scope assets: 66
+  - Out-of-scope assets: 32
+  - Website: http://dyson.com
+  - Platform-managed program
+
+  </details>
+- [Early Warning](https://hackerone.com/early_warning) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 12,000 USD)
+  - Submission state: open
+  - In-scope assets: 17
+  - Out-of-scope assets: 16
+  - Website: https://earlywarning.com
+  - Platform-managed program
+
+  </details>
+- [Earny](https://hackerone.com/earny) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 5
+  - Out-of-scope assets: 0
+  - Website: http://www.earny.co
+
+  </details>
+- [Ed](https://hackerone.com/ed) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 6
+  - Out-of-scope assets: 6
+  - Website: https://edoverflow.com
+
+  </details>
+- [eero](https://hackerone.com/eero) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 30,000 USD)
+  - Submission state: open
+  - In-scope assets: 5
+  - Out-of-scope assets: 3
+  - Website: https://eero.com/
+
+  </details>
+- [Elastic](https://hackerone.com/elastic) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 9,000 USD)
+  - Submission state: open
+  - In-scope assets: 34
+  - Out-of-scope assets: 39
+  - Website: https://www.elastic.co/
+  - Platform-managed program
+
+  </details>
+- [eMoney Advisor](https://hackerone.com/emoney-advisor)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 3
+  - Out-of-scope assets: 0
+  - Website: https://www.emoneyadvisor.com/
+  - Platform-managed program
+
+  </details>
+- [Endless Group](https://hackerone.com/endless_group) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 7
+  - Out-of-scope assets: 4
+  - Website: https://endlessgroup.org
+
+  </details>
+- [Enjin](https://hackerone.com/enjin) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 1,500 USD)
+  - Submission state: open
+  - In-scope assets: 6
+  - Out-of-scope assets: 7
+  - Website: https://enjin.io
+
+  </details>
+- [Epic Games](https://hackerone.com/epicgames) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 25,000 USD)
+  - Submission state: open
+  - In-scope assets: 86
+  - Out-of-scope assets: 103
+  - Website: https://epicgames.com
+  - Platform-managed program
+
+  </details>
+- [Epic Games VDP](https://hackerone.com/epicgames-vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 91
+  - Out-of-scope assets: 9
+  - Website: http://epicgames.com
+  - Platform-managed program
+
+  </details>
+- [Equifax-vdp](https://hackerone.com/equifax)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 288
+  - Out-of-scope assets: 5
+  - Website: http://www.equifax.com
+  - Platform-managed program
+
+  </details>
+- [ESLint](https://hackerone.com/eslint) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 3
+  - Out-of-scope assets: 0
+  - Website: https://eslint.org
+
+  </details>
+- [Essity](https://hackerone.com/essity)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 482
+  - Out-of-scope assets: 8
+  - Website: http://essity.com
+
+  </details>
+- [Esteé  Lauder](https://hackerone.com/estee-lauder) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 471
+  - Out-of-scope assets: 0
+  - Website: http://elcompanies.com
+
+  </details>
+- [Eternal](https://hackerone.com/eternal) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 4,000 USD)
+  - Submission state: open
+  - In-scope assets: 34
+  - Out-of-scope assets: 15
+  - Website: https://www.eternal.com
+
+  </details>
+- [Evernote](https://hackerone.com/evernote) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 5,000 USD)
+  - Submission state: open
+  - In-scope assets: 9
+  - Out-of-scope assets: 2
+  - Website: http://evernote.com
+  - Platform-managed program
+
+  </details>
+- [EXNESS](https://hackerone.com/exness) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 15,000 USD)
+  - Submission state: open
+  - In-scope assets: 14
+  - Out-of-scope assets: 1
+  - Website: https://www.exness.com
+
+  </details>
+- [Exodus](https://hackerone.com/exodus) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 10,000 USD)
+  - Submission state: open
+  - In-scope assets: 28
+  - Out-of-scope assets: 34
+  - Website: https://www.exodus.com
+
+  </details>
+- [Expedia Group Bug Bounty](https://hackerone.com/expediagroup_bbp) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 20,000 USD)
+  - Submission state: paused
+  - In-scope assets: 77
+  - Out-of-scope assets: 3
+  - Website: https://www.expediagroup.com/
+  - Platform-managed program
+
+  </details>
+- [Expedia Group VDP](https://hackerone.com/expediagroup)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 33
+  - Out-of-scope assets: 5
+  - Website: https://www.expediagroup.com/
+  - Platform-managed program
+
+  </details>
+- [Experian](https://hackerone.com/experian)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 0
+  - Out-of-scope assets: 7
+  - Website: http://experian.com
+  - Platform-managed program
+
+  </details>
+- [ExpressionEngine](https://hackerone.com/expressionengine)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 0
+  - Out-of-scope assets: 0
+  - Website: https://expressionengine.com/
+
+  </details>
+- [FanDuel](https://hackerone.com/fanduel) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 3,500 USD)
+  - Submission state: open
+  - In-scope assets: 20
+  - Out-of-scope assets: 3
+  - Website: https://fanduel.com
+
+  </details>
+- [FanDuel Response](https://hackerone.com/fanduel-vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 1
+  - Out-of-scope assets: 1
+  - Website: http://fanduel.com
+  - Platform-managed program
+
+  </details>
+- [FantasyTote](https://hackerone.com/fantasytote) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 0
+  - Out-of-scope assets: 0
+  - Website: https://www.fantasytote.com/
+
+  </details>
+- [Faraday, Inc.](https://hackerone.com/faraday_inc) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 1,550 USD)
+  - Submission state: open
+  - In-scope assets: 12
+  - Out-of-scope assets: 4
+  - Website: https://faraday.ai
+  - Platform-managed program
+
+  </details>
+- [Fastify](https://hackerone.com/fastify) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 1
+  - Out-of-scope assets: 0
+  - Website: https://www.fastify.io/
+
+  </details>
+- [Fastly VDP](https://hackerone.com/fastly-vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 6
+  - Out-of-scope assets: 3
+  - Website: http://fastly.com
+  - Platform-managed program
+
+  </details>
+- [Ferrero](https://hackerone.com/ferrero)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 416
+  - Out-of-scope assets: 1
+  - Website: https://www.ferrero.com
+  - Platform-managed program
+
+  </details>
+- [Fertitta Entertainment](https://hackerone.com/fertitta_entertainment)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 21
+  - Out-of-scope assets: 2
+  - Website: https://www.fertittaentertainmentinc.com/
+  - Platform-managed program
+
+  </details>
+- [FetLife](https://hackerone.com/fetlife) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 100 USD)
+  - Submission state: open
+  - In-scope assets: 3
+  - Out-of-scope assets: 9
+  - Website: https://fetlife.com
+
+  </details>
+- [Fidelity](https://hackerone.com/fidelity)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 19
+  - Out-of-scope assets: 50
+  - Website: https://www.fidelity.com
+  - Platform-managed program
+
+  </details>
+- [Fifth Third Bank VDP](https://hackerone.com/fifth_third_bank_vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 73
+  - Out-of-scope assets: 3
+  - Website: http://53.com
+  - Platform-managed program
+
+  </details>
+- [Fig](https://hackerone.com/fig) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 1
+  - Out-of-scope assets: 2
+  - Website: https://www.fig.co/
+
+  </details>
+- [Figma](https://hackerone.com/figma) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 50,000 USD)
+  - Submission state: open
+  - In-scope assets: 8
+  - Out-of-scope assets: 1
+  - Website: https://figma.com
+  - Platform-managed program
+
+  </details>
+- [Files.com](https://hackerone.com/files) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 15,000 USD)
+  - Submission state: open
+  - In-scope assets: 10
+  - Out-of-scope assets: 7
+  - Website: https://www.files.com/
+
+  </details>
+- [FileZilla](https://hackerone.com/filezilla) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 5,000 USD)
+  - Submission state: paused
+  - In-scope assets: 5
+  - Out-of-scope assets: 1
+  - Website: https://filezilla-project.org/
+
+  </details>
+- [FileZilla (European Commission - DIGIT)](https://hackerone.com/filezilla_h1c) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 50 USD)
+  - Submission state: paused
+  - In-scope assets: 3
+  - Out-of-scope assets: 1
+  - Website: http://ec.europa.eu
+
+  </details>
+- [Finnair Vulnerability Disclosure](https://hackerone.com/finnair_vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 41
+  - Out-of-scope assets: 2
+  - Website: https://www.finnair.com
+  - Platform-managed program
+
+  </details>
+- [FINRA Response](https://hackerone.com/finra)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 2
+  - Out-of-scope assets: 2
+  - Website: http://finra.org
+  - Platform-managed program
+
+  </details>
+- [Fiserv](https://hackerone.com/fiserv)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 10922
+  - Out-of-scope assets: 19
+  - Website: https://www.fiserv.com
+  - Platform-managed program
+
+  </details>
+- [Flexport VDP](https://hackerone.com/flexport_vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 2
+  - Out-of-scope assets: 0
+  - Website: https://flexport.com
+  - Platform-managed program
+
+  </details>
+- [Flickr](https://hackerone.com/flickr) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 8,500 USD)
+  - Submission state: open
+  - In-scope assets: 5
+  - Out-of-scope assets: 17
+  - Website: https://www.flickr.com/
+  - Platform-managed program
+
+  </details>
+- [Flipkart](https://hackerone.com/flipkart) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 4,000 USD)
+  - Submission state: open
+  - In-scope assets: 10
+  - Out-of-scope assets: 0
+  - Website: https://flipkart.com
+  - Platform-managed program
+
+  </details>
+- [FloQast](https://hackerone.com/floqast) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 50 USD)
+  - Submission state: open
+  - In-scope assets: 4
+  - Out-of-scope assets: 4
+  - Website: https://floqast.com
+
+  </details>
+- [Flutter UK&I](https://hackerone.com/flutteruki) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 5,000 USD)
+  - Submission state: open
+  - In-scope assets: 44
+  - Out-of-scope assets: 36
+  - Website: https://www.flutter.com/our-business/our-divisions
+  - Platform-managed program
+
+  </details>
+- [Ford](https://hackerone.com/ford)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 27
+  - Out-of-scope assets: 0
+  - Website: http://ford.com
+  - Platform-managed program
+
+  </details>
+- [ForeScout Technologies](https://hackerone.com/forescout_technologies) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 4,000 USD)
+  - Submission state: open
+  - In-scope assets: 63
+  - Out-of-scope assets: 8
+  - Website: https://forescout.com
+  - Platform-managed program
+
+  </details>
+- [FormAssembly](https://hackerone.com/formassembly)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 7
+  - Out-of-scope assets: 4
+  - Website: https://www.formassembly.com
+
+  </details>
+- [Fresenius](https://hackerone.com/fresenius)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 0
+  - Out-of-scope assets: 0
+  - Website: http://www.fresenius.com
+  - Platform-managed program
+
+  </details>
+- [Freshworks](https://hackerone.com/freshworks) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 1,500 USD)
+  - Submission state: open
+  - In-scope assets: 16
+  - Out-of-scope assets: 10
+  - Website: https://www.freshworks.com/
+
+  </details>
+- [Front](https://hackerone.com/fronthq) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 10,000 USD)
+  - Submission state: open
+  - In-scope assets: 6
+  - Out-of-scope assets: 0
+  - Website: https://frontapp.com
+  - Platform-managed program
+
+  </details>
+- [GCash Vulnerability Disclosure](https://hackerone.com/gcash_vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 8
+  - Out-of-scope assets: 0
+  - Website: https://gcash.com/
+
+  </details>
+- [Gener8](https://hackerone.com/gener8) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 1
+  - Out-of-scope assets: 4
+  - Website: https://gener8ads.com
+
+  </details>
+- [General Motors](https://hackerone.com/gm)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 0
+  - Out-of-scope assets: 0
+  - Website: http://www.gm.com
+
+  </details>
+- [GetYourGuide VDP](https://hackerone.com/getyourguide_vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 11
+  - Out-of-scope assets: 0
+  - Website: https://www.getyourguide.com
+
+  </details>
+- [GitHub](https://hackerone.com/github) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 10,000 USD)
+  - Submission state: open
+  - In-scope assets: 27
+  - Out-of-scope assets: 12
+  - Website: https://bounty.github.com
+
+  </details>
+- [GitLab](https://hackerone.com/gitlab) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 35,000 USD)
+  - Submission state: open
+  - In-scope assets: 19
+  - Out-of-scope assets: 25
+  - Website: https://about.gitlab.com
+  - Platform-managed program
+
+  </details>
+- [GlassWire](https://hackerone.com/glasswire) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 50 USD)
+  - Submission state: paused
+  - In-scope assets: 0
+  - Out-of-scope assets: 0
+  - Website: http://www.glasswire.com
+
+  </details>
+- [Global Payments](https://hackerone.com/global-payments) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 43
+  - Out-of-scope assets: 5
+  - Website: http://globalpayments.com
+  - Platform-managed program
+
+  </details>
+- [Glovo](https://hackerone.com/glovo) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 0
+  - Out-of-scope assets: 0
+  - Website: https://glovoapp.com
+
+  </details>
+- [Gmelius](https://hackerone.com/gmelius)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 3
+  - Out-of-scope assets: 1
+  - Website: https://gmelius.com
+
+  </details>
+- [GoCardless Bug Bounty Program](https://hackerone.com/gocardless_bbp) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 900 USD)
+  - Submission state: open
+  - In-scope assets: 20
+  - Out-of-scope assets: 23
+  - Website: https://gocardless.com
+  - Platform-managed program
+
+  </details>
+- [GoCD](https://hackerone.com/gocd) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 1
+  - Out-of-scope assets: 1
+  - Website: https://github.com/gocd/gocd
+
+  </details>
+- [GoDaddy VDP](https://hackerone.com/godaddy-vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 0
+  - Out-of-scope assets: 0
+  - Website: http://godaddy.com
+  - Platform-managed program
+
+  </details>
+- [Gogo VDP](https://hackerone.com/gogo_vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 1
+  - Out-of-scope assets: 29
+  - Website: http://gogoair.com
+
+  </details>
+- [Goldman Sachs](https://hackerone.com/goldmansachs) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 15,000 USD)
+  - Submission state: open
+  - In-scope assets: 39
+  - Out-of-scope assets: 20
+  - Website: https://www.goldmansachs.com/
+  - Platform-managed program
+
+  </details>
+- [GoodRx](https://hackerone.com/goodrx) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 7,500 USD)
+  - Submission state: open
+  - In-scope assets: 3
+  - Out-of-scope assets: 7
+  - Website: https://www.goodrx.com
+  - Platform-managed program
+
+  </details>
+- [Grab](https://hackerone.com/grab) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 15,000 USD)
+  - Submission state: open
+  - In-scope assets: 32
+  - Out-of-scope assets: 1
+  - Website: https://grab.com
+  - Platform-managed program
+
+  </details>
+- [Greenfly](https://hackerone.com/greenfly) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 2
+  - Out-of-scope assets: 1
+  - Website: https://www.greenfly.com/
+
+  </details>
+- [Greenhouse.io](https://hackerone.com/greenhouse) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 3,000 USD)
+  - Submission state: open
+  - In-scope assets: 12
+  - Out-of-scope assets: 3
+  - Website: https://app.greenhouse.io
+  - Platform-managed program
+
+  </details>
+- [Grindr](https://hackerone.com/grindr) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 4,000 USD)
+  - Submission state: open
+  - In-scope assets: 9
+  - Out-of-scope assets: 16
+  - Website: https://www.grindr.com
+
+  </details>
+- [GSA Bounty](https://hackerone.com/gsa_bbp) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 3,000 USD)
+  - Submission state: paused
+  - In-scope assets: 46
+  - Out-of-scope assets: 11
+  - Organisation type: government
+  - Website: http://gsa.gov
+
+  </details>
+- [Gymshark](https://hackerone.com/gymshark)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 7
+  - Out-of-scope assets: 3
+  - Website: https://gymshark.com
+  - Platform-managed program
+
+  </details>
+- [h1-ctf](https://hackerone.com/h1-ctf) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 1
+  - Out-of-scope assets: 3
+
+  </details>
+- [Hack The Box](https://hackerone.com/hack_the_box)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 11
+  - Out-of-scope assets: 0
+  - Website: https://www.hackthebox.com/
+  - Platform-managed program
+
+  </details>
+- [HackerOne](https://hackerone.com/security) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 15,000 USD)
+  - Submission state: open
+  - In-scope assets: 26
+  - Out-of-scope assets: 8
+  - Website: https://hackerone.com
+  - Platform-managed program
+
+  </details>
+- [Hanno's projects](https://hackerone.com/hannob) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 0
+  - Out-of-scope assets: 0
+  - Country: DE (inferred by scraper, unverified)
+  - Website: https://hboeck.de/
+
+  </details>
+- [HCL Software Inc.](https://hackerone.com/hcl_software)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 48
+  - Out-of-scope assets: 1
+  - Website: http://hcl-software.com
+  - Platform-managed program
+
+  </details>
+- [Helium](https://hackerone.com/helium) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 1,000 USD)
+  - Submission state: paused
+  - In-scope assets: 1
+  - Out-of-scope assets: 27
+  - Website: http://www.helium.com
+
+  </details>
+- [Hemi VDP](https://hackerone.com/hemi_labs_vdp) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 6
+  - Out-of-scope assets: 3
+  - Website: http://hemi.xyz
+
+  </details>
+- [Henkel](https://hackerone.com/henkel_vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 275
+  - Out-of-scope assets: 8
+  - Website: https://henkel.com
+  - Platform-managed program
+
+  </details>
+- [Hertz VDP](https://hackerone.com/hertz)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 5
+  - Out-of-scope assets: 0
+  - Website: http://hertz.com
+  - Platform-managed program
+
+  </details>
+- [Hex](https://hackerone.com/hex) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 3
+  - Out-of-scope assets: 0
+  - Website: https://hex.tech
+
+  </details>
+- [Hexagon-VDP](https://hackerone.com/hexagon_vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 1
+  - Out-of-scope assets: 0
+  - Website: http://hexagon.com
+  - Platform-managed program
+
+  </details>
+- [Hilton](https://hackerone.com/hilton) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 10,000 USD)
+  - Submission state: open
+  - In-scope assets: 24
+  - Out-of-scope assets: 14
+  - Website: http://hilton.com
+  - Platform-managed program
+
+  </details>
+- [Hiro](https://hackerone.com/hiro) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 25 USD)
+  - Submission state: paused
+  - In-scope assets: 0
+  - Out-of-scope assets: 0
+  - Website: https://hiro.so
+
+  </details>
+- [Home Bargains](https://hackerone.com/homebargains) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 25 USD)
+  - Submission state: paused
+  - In-scope assets: 2
+  - Out-of-scope assets: 3
+  - Website: https://home.bargains
+
+  </details>
+- [Homebrew](https://hackerone.com/homebrew) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 0
+  - Out-of-scope assets: 0
+  - Website: https://brew.sh
+
+  </details>
+- [hostinger](https://hackerone.com/hostinger) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 25,000 USD)
+  - Submission state: open
+  - In-scope assets: 11
+  - Out-of-scope assets: 0
+  - Website: https://www.hostinger.com
+
+  </details>
+- [Hotmart (VDP)](https://hackerone.com/hotmartvdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 1
+  - Out-of-scope assets: 3
+  - Website: http://hotmart.com
+  - Platform-managed program
+
+  </details>
+- [HPE VDP](https://hackerone.com/hpe_vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 207
+  - Out-of-scope assets: 0
+  - Website: http://hpe.com
+  - Platform-managed program
+
+  </details>
+- [HubSpot](https://hackerone.com/hubspot) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 10,000 USD)
+  - Submission state: open
+  - In-scope assets: 15
+  - Out-of-scope assets: 6
+  - Website: http://hubspot.com
+  - Platform-managed program
+
+  </details>
+- [Hud App](https://hackerone.com/hudapp) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 8
+  - Out-of-scope assets: 1
+  - Website: https://www.hudapp.com
+
+  </details>
+- [Hy-Vee](https://hackerone.com/hy-vee)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 3
+  - Out-of-scope assets: 0
+  - Website: http://hy-vee.com
+  - Platform-managed program
+
+  </details>
+- [Hyatt Hotels](https://hackerone.com/hyatt) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 10,000 USD)
+  - Submission state: open
+  - In-scope assets: 58
+  - Out-of-scope assets: 0
+  - Website: http://www.hyatt.com
+  - Platform-managed program
+
+  </details>
+- [Hyland Software](https://hackerone.com/hyland_software)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 14
+  - Out-of-scope assets: 0
+  - Website: http://hyland.com
+  - Platform-managed program
+
+  </details>
+- [HYPR](https://hackerone.com/hypr-corp) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 5,000 USD)
+  - Submission state: open
+  - In-scope assets: 6
+  - Out-of-scope assets: 4
+  - Website: https://www.hypr.com
+
+  </details>
+- [Ian Dunn](https://hackerone.com/iandunn-projects) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty
+  - Submission state: paused
+  - In-scope assets: 2
+  - Out-of-scope assets: 1
+
+  </details>
+- [IBM](https://hackerone.com/ibm)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 3
+  - Out-of-scope assets: 0
+  - Website: https://www.ibm.com
+
+  </details>
+- [Imgur](https://hackerone.com/imgur) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 50 USD)
+  - Submission state: paused
+  - In-scope assets: 0
+  - Out-of-scope assets: 0
+  - Website: http://imgur.com
+
+  </details>
+- [ImpressCMS](https://hackerone.com/impresscms) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 1
+  - Out-of-scope assets: 0
+  - Website: https://www.impresscms.org
+
+  </details>
+- [Inditex](https://hackerone.com/inditex) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 8,000 USD)
+  - Submission state: open
+  - In-scope assets: 4
+  - Out-of-scope assets: 0
+  - Website: https://www.inditex.com/
+  - Platform-managed program
+
+  </details>
+- [inDrive](https://hackerone.com/indrive) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 15,000 USD)
+  - Submission state: open
+  - In-scope assets: 174
+  - Out-of-scope assets: 5
+  - Website: https://indrive.com/
+
+  </details>
+- [Infogram](https://hackerone.com/infogram) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 1
+  - Out-of-scope assets: 2
+  - Website: http://infogram.com
+
+  </details>
+- [Informatica](https://hackerone.com/informatica)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 5
+  - Out-of-scope assets: 0
+  - Website: https://www.informatica.com/
+
+  </details>
+- [Insightly](https://hackerone.com/insightly) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 3,000 USD)
+  - Submission state: paused
+  - In-scope assets: 9
+  - Out-of-scope assets: 17
+  - Website: http://insightly.com
+  - Platform-managed program
+
+  </details>
+- [Inspectorio](https://hackerone.com/inspectorio) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 3,000 USD)
+  - Submission state: open
+  - In-scope assets: 11
+  - Out-of-scope assets: 0
+  - Website: http://inspectorio.com
+  - Platform-managed program
+
+  </details>
+- [Instacart](https://hackerone.com/instacart) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 20,000 USD)
+  - Submission state: open
+  - In-scope assets: 10
+  - Out-of-scope assets: 11
+  - Website: https://instacart.com
+  - Platform-managed program
+
+  </details>
+- [Insulet Corporation](https://hackerone.com/insulet_corporation)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 19
+  - Out-of-scope assets: 0
+  - Website: http://www.insulet.com
+  - Platform-managed program
+
+  </details>
+- [Inter & Co. VDP](https://hackerone.com/interco_vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 27
+  - Out-of-scope assets: 0
+  - Website: https://inter.co
+  - Platform-managed program
+
+  </details>
+- [Internet Bug Bounty](https://hackerone.com/ibb) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 2,257 USD)
+  - Submission state: paused
+  - In-scope assets: 20
+  - Out-of-scope assets: 0
+  - Website: https://www.hackerone.com/internet-bug-bounty
+
+  </details>
+- [Intuit](https://hackerone.com/intuit_rdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 5
+  - Out-of-scope assets: 0
+  - Website: https://intuit.com
+  - Platform-managed program
+
+  </details>
+- [InvestNext](https://hackerone.com/investnext) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 4
+  - Out-of-scope assets: 1
+  - Website: https://www.investnext.com
+
+  </details>
+- [Invision Power Services, Inc.](https://hackerone.com/ips)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 0
+  - Out-of-scope assets: 0
+  - Website: http://www.invisioncommunity.com
+
+  </details>
+- [ION Group](https://hackerone.com/ion)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 1444
+  - Out-of-scope assets: 1
+  - Website: https://iongroup.com/
+  - Platform-managed program
+
+  </details>
+- [IRCCloud](https://hackerone.com/irccloud) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 50 USD)
+  - Submission state: paused
+  - In-scope assets: 12
+  - Out-of-scope assets: 0
+  - Website: https://www.irccloud.com
+
+  </details>
+- [Itaú Unibanco](https://hackerone.com/itau_unibanco) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 137
+  - Out-of-scope assets: 0
+  - Country: BR (inferred by scraper, unverified)
+  - Website: http://itau.com.br
+  - Platform-managed program
+
+  </details>
+- [JamieWeb](https://hackerone.com/jamieweb) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 6
+  - Out-of-scope assets: 2
+  - Website: https://www.jamieweb.net
+
+  </details>
+- [JetBlue](https://hackerone.com/jetblue)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 16
+  - Out-of-scope assets: 9
+  - Website: https://www.jetblue.com
+  - Platform-managed program
+
+  </details>
+- [JNJ Mobile](https://hackerone.com/jnj_mobile) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 1
+  - Out-of-scope assets: 0
+  - Website: http://www.jnjmobile.com
+
+  </details>
+- [John Deere](https://hackerone.com/john-deere)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 2097
+  - Out-of-scope assets: 81
+  - Website: http://deere.com
+  - Platform-managed program
+
+  </details>
+- [Judge.me](https://hackerone.com/judgeme) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 3,000 USD)
+  - Submission state: open
+  - In-scope assets: 6
+  - Out-of-scope assets: 0
+  - Website: https://judge.me
+  - Platform-managed program
+
+  </details>
+- [Kartpay](https://hackerone.com/kartpay) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 1
+  - Out-of-scope assets: 3
+  - Website: http://Kartpay.com
+
+  </details>
+- [Kaseya](https://hackerone.com/kaseya)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 36
+  - Out-of-scope assets: 2
+  - Website: http://kaseya.com
+  - Platform-managed program
+
+  </details>
+- [KAYAK](https://hackerone.com/kayak) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 5,000 USD)
+  - Submission state: open
+  - In-scope assets: 12
+  - Out-of-scope assets: 7
+  - Website: https://www.kayak.com
+  - Platform-managed program
+
+  </details>
+- [KeyBank](https://hackerone.com/keybank)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 19
+  - Out-of-scope assets: 0
+  - Website: https://www.key.com
+  - Platform-managed program
+
+  </details>
+- [Khan Academy](https://hackerone.com/khanacademy)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 0
+  - Out-of-scope assets: 0
+  - Website: https://www.khanacademy.org/
+
+  </details>
+- [KHealth](https://hackerone.com/khealth) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 3,000 USD)
+  - Submission state: open
+  - In-scope assets: 17
+  - Out-of-scope assets: 5
+  - Website: https://www.khealth.com
+  - Platform-managed program
+
+  </details>
+- [Kiwi.com](https://hackerone.com/kiwicom) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 5,000 USD)
+  - Submission state: open
+  - In-scope assets: 9
+  - Out-of-scope assets: 23
+  - Website: https://www.kiwi.com
+  - Platform-managed program
+
+  </details>
+- [KIWI.KI GmbH](https://hackerone.com/kiwi-ki) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 100 USD)
+  - Submission state: paused
+  - In-scope assets: 3
+  - Out-of-scope assets: 0
+  - Website: http://kiwi.ki
+
+  </details>
+- [KKR-VDP](https://hackerone.com/kkr_vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 60
+  - Out-of-scope assets: 0
+  - Website: http://kkr.com
+  - Platform-managed program
+
+  </details>
+- [Klarna](https://hackerone.com/klarna) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 7,000 USD)
+  - Submission state: open
+  - In-scope assets: 8
+  - Out-of-scope assets: 8
+  - Website: https://klarna.com
+  - Platform-managed program
+
+  </details>
+- [KOHO](https://hackerone.com/koho) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 5,000 USD)
+  - Submission state: open
+  - In-scope assets: 11
+  - Out-of-scope assets: 2
+  - Country: CA (inferred by scraper, unverified)
+  - Website: https://koho.ca
+
+  </details>
+- [Kraken Tech (VDP)](https://hackerone.com/kraken-tech)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 0
+  - Out-of-scope assets: 0
+  - Website: https://kraken.tech/
+  - Platform-managed program
+
+  </details>
+- [Krisp](https://hackerone.com/krisp) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 1,500 USD)
+  - Submission state: open
+  - In-scope assets: 12
+  - Out-of-scope assets: 7
+  - Website: https://krisp.ai
+
+  </details>
+- [Kubernetes](https://hackerone.com/kubernetes) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 10,000 USD)
+  - Submission state: open
+  - In-scope assets: 82
+  - Out-of-scope assets: 2
+  - Website: https://kubernetes.io/
+  - Platform-managed program
+
+  </details>
+- [Lark Technologies](https://hackerone.com/lark_technologies) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 5,000 USD)
+  - Submission state: open
+  - In-scope assets: 17
+  - Out-of-scope assets: 0
+  - Website: https://www.larksuite.com
+  - Platform-managed program
+
+  </details>
+- [LATAM Airlines](https://hackerone.com/latamairlines)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 75
+  - Out-of-scope assets: 9
+  - Website: https://latam.com
+  - Platform-managed program
+
+  </details>
+- [LaunchDarkly](https://hackerone.com/launchdarkly) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 7,500 USD)
+  - Submission state: paused
+  - In-scope assets: 6
+  - Out-of-scope assets: 5
+  - Website: https://launchdarkly.com
+
+  </details>
+- [Legal Robot](https://hackerone.com/legalrobot) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 20 USD)
+  - Submission state: paused
+  - In-scope assets: 4
+  - Out-of-scope assets: 0
+  - Website: https://www.legalrobot.com
+
+  </details>
+- [lemlist](https://hackerone.com/lemlist)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 5
+  - Out-of-scope assets: 8
+  - Website: https://lemlist.com
+
+  </details>
+- [Liberapay](https://hackerone.com/liberapay) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 1,500 USD)
+  - Submission state: paused
+  - In-scope assets: 3
+  - Out-of-scope assets: 2
+  - Website: https://liberapay.com
+
+  </details>
+- [LibSass](https://hackerone.com/libsass) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 0
+  - Out-of-scope assets: 0
+  - Website: https://github.com/sass/libsass
+
+  </details>
+- [Lichess](https://hackerone.com/lichess) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 48
+  - Out-of-scope assets: 0
+  - Website: https://lichess.org
+
+  </details>
+- [LinkedIn](https://hackerone.com/linkedin) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 15,000 USD)
+  - Submission state: open
+  - In-scope assets: 5
+  - Out-of-scope assets: 0
+  - Website: https://www.linkedin.com
+  - Platform-managed program
+
+  </details>
+- [Linux Foundation Decentralized Trust](https://hackerone.com/hyperledger) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 2,000 USD)
+  - Submission state: paused
+  - In-scope assets: 26
+  - Out-of-scope assets: 41
+  - Website: https://www.lfdecentralizedtrust.org/
+
+  </details>
+- [Live Nation](https://hackerone.com/live_nation) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 10,000 USD)
+  - Submission state: open
+  - In-scope assets: 25
+  - Out-of-scope assets: 0
+  - Website: http://livenation.com
+  - Platform-managed program
+
+  </details>
+- [Liverpool Victoria](https://hackerone.com/liverpool_victoria)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 1
+  - Out-of-scope assets: 0
+  - Website: http://lv.com
+  - Platform-managed program
+
+  </details>
+- [Localize](https://hackerone.com/localizejs) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 1,000 USD)
+  - Submission state: paused
+  - In-scope assets: 4
+  - Out-of-scope assets: 0
+  - Website: https://localizestaging.com
+
+  </details>
+- [Logitech](https://hackerone.com/logitech) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 2,000 USD)
+  - Submission state: open
+  - In-scope assets: 86
+  - Out-of-scope assets: 7
+  - Website: https://www.logitech.com
+  - Platform-managed program
+
+  </details>
+- [LogSnitch](https://hackerone.com/logsnitch) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 8
+  - Out-of-scope assets: 0
+  - Website: https://logsnitch.com
+
+  </details>
+- [Lovable VDP](https://hackerone.com/lovable-vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 5
+  - Out-of-scope assets: 1
+  - Website: http://lovable.dev
+  - Platform-managed program
+
+  </details>
+- [Lowe's Companies VDP](https://hackerone.com/lowes)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 8
+  - Out-of-scope assets: 2
+  - Website: http://lowes.com
+  - Platform-managed program
+
+  </details>
+- [LPL Financial VDP](https://hackerone.com/lpl_financial-vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 3
+  - Out-of-scope assets: 1
+  - Website: http://lplfinancial.lpl.com
+  - Platform-managed program
+
+  </details>
+- [Luminor](https://hackerone.com/luminor)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 5
+  - Out-of-scope assets: 2
+  - Country: LV (inferred by scraper, unverified)
+  - Website: http://www.luminor.lv
+
+  </details>
+- [LY Corporation](https://hackerone.com/line) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 100 USD)
+  - Submission state: paused
+  - In-scope assets: 20
+  - Out-of-scope assets: 11
+  - Website: https://line.me
+
+  </details>
+- [Lyst](https://hackerone.com/lyst) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 5,000 USD)
+  - Submission state: open
+  - In-scope assets: 7
+  - Out-of-scope assets: 1
+  - Website: https://www.lyst.com
+  - Platform-managed program
+
+  </details>
+- [M&T Bank Vulnerability Disclosure](https://hackerone.com/mtb)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 11
+  - Out-of-scope assets: 2
+  - Website: http://mtb.com
+  - Platform-managed program
+
+  </details>
+- [Magic Eden](https://hackerone.com/magic-eden) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 10,000 USD)
+  - Submission state: open
+  - In-scope assets: 2
+  - Out-of-scope assets: 15
+  - Website: http://magiceden.io
+  - Platform-managed program
+
+  </details>
+- [Mailtime Technology Inc.](https://hackerone.com/mailtime_technology_inc) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 2
+  - Out-of-scope assets: 0
+  - Website: https://mailtime.com
+
+  </details>
+- [MainWP](https://hackerone.com/mainwp) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 5 USD)
+  - Submission state: paused
+  - In-scope assets: 2
+  - Out-of-scope assets: 0
+  - Website: https://mainwp.com
+
+  </details>
+- [Malwarebytes](https://hackerone.com/malwarebytes) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 6,000 USD)
+  - Submission state: paused
+  - In-scope assets: 25
+  - Out-of-scope assets: 6
+  - Website: https://www.malwarebytes.com
+  - Platform-managed program
+
+  </details>
+- [Mapbox](https://hackerone.com/mapbox) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 2,000 USD)
+  - Submission state: paused
+  - In-scope assets: 15
+  - Out-of-scope assets: 2
+  - Website: https://www.mapbox.com/security
+  - Platform-managed program
+
+  </details>
+- [MapsMarker.com e.U.](https://hackerone.com/mapsmarker_com_e_u) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 1
+  - Out-of-scope assets: 2
+  - Website: https://www.mapsmarker.com
+
+  </details>
+- [MariaDB](https://hackerone.com/mariadb) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 5
+  - Out-of-scope assets: 0
+  - Website: https://mariadb.org
+
+  </details>
+- [Marriott Bug Bounty Program](https://hackerone.com/marriott) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 11,000 USD)
+  - Submission state: open
+  - In-scope assets: 59
+  - Out-of-scope assets: 41
+  - Website: http://www.marriott.com
+  - Platform-managed program
+
+  </details>
+- [Mars](https://hackerone.com/mars)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 113
+  - Out-of-scope assets: 0
+  - Website: http://mars.com
+  - Platform-managed program
+
+  </details>
+- [Matomo](https://hackerone.com/matomo) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 13,000 USD)
+  - Submission state: open
+  - In-scope assets: 11
+  - Out-of-scope assets: 5
+  - Website: https://matomo.org
+
+  </details>
+- [Mavenlink](https://hackerone.com/mavenlink) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty
+  - Submission state: paused
+  - In-scope assets: 0
+  - Out-of-scope assets: 0
+  - Website: https://www.mavenlink.com
+
+  </details>
+- [McGraw Hill](https://hackerone.com/mcgrawhill)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 8
+  - Out-of-scope assets: 0
+  - Website: http://mheducation.com
+  - Platform-managed program
+
+  </details>
+- [MCUboot](https://hackerone.com/mcuboot) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 1
+  - Out-of-scope assets: 0
+  - Website: https://mcuboot.com
+
+  </details>
+- [Meesho](https://hackerone.com/meesho_bbp) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 2,500 USD)
+  - Submission state: open
+  - In-scope assets: 16
+  - Out-of-scope assets: 15
+  - Website: https://meesho.com
+
+  </details>
+- [Mendix](https://hackerone.com/mendix)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 23
+  - Out-of-scope assets: 4
+  - Website: https://mendix.com
+  - Platform-managed program
+
+  </details>
+- [MercadoLibre](https://hackerone.com/mercadolibre) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 10,000 USD)
+  - Submission state: open
+  - In-scope assets: 78
+  - Out-of-scope assets: 9
+  - Website: https://www.mercadolibre.com
+  - Platform-managed program
+
+  </details>
+- [Merck & Co., Inc., Rahway, NJ, USA](https://hackerone.com/msd)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 3
+  - Out-of-scope assets: 0
+  - Platform-managed program
+
+  </details>
+- [Mergify](https://hackerone.com/mergify) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 10,000 USD)
+  - Submission state: open
+  - In-scope assets: 2
+  - Out-of-scope assets: 3
+  - Website: http://mergify.com
+
+  </details>
+- [MetaMask](https://hackerone.com/metamask) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 50,000 USD)
+  - Submission state: paused
+  - In-scope assets: 13
+  - Out-of-scope assets: 22
+  - Website: https://metamask.io/
+  - Platform-managed program
+
+  </details>
+- [Midpoint (European Commission - DIGIT)](https://hackerone.com/midpoint_h1c) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 50 USD)
+  - Submission state: paused
+  - In-scope assets: 1
+  - Out-of-scope assets: 0
+  - Website: http://ec.europa.eu
+
+  </details>
+- [Mintel](https://hackerone.com/mintel)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 23
+  - Out-of-scope assets: 0
+  - Website: https://mintel.com
+  - Platform-managed program
+
+  </details>
+- [Mobile Vikings](https://hackerone.com/mobilevikings) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 0
+  - Out-of-scope assets: 0
+  - Country: BE (inferred by scraper, unverified)
+  - Website: https://mobilevikings.be/
+
+  </details>
+- [MobiSystems Ltd.](https://hackerone.com/mobisystems_ltd) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 4
+  - Out-of-scope assets: 0
+  - Website: https://www.mobisystems.com
+
+  </details>
+- [MOD Supply Chain VDP](https://hackerone.com/mod_supply_chain_vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 185
+  - Out-of-scope assets: 19
+
+  </details>
+- [Modern Treasury](https://hackerone.com/modern_treasury) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 10,000 USD)
+  - Submission state: open
+  - In-scope assets: 2
+  - Out-of-scope assets: 6
+  - Website: https://moderntreasury.com
+  - Platform-managed program
+
+  </details>
+- [Monarch Money](https://hackerone.com/monarch_money)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 4
+  - Out-of-scope assets: 0
+  - Website: http://www.monarchmoney.com
+  - Platform-managed program
+
+  </details>
+- [Mondelēz International](https://hackerone.com/mondelez) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 368
+  - Out-of-scope assets: 9
+  - Website: https://www.mondelezinternational.com/
+
+  </details>
+- [Monero](https://hackerone.com/monero)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 0
+  - Out-of-scope assets: 0
+  - Website: https://getmonero.org
+
+  </details>
+- [Moneybird](https://hackerone.com/moneybird) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 50 USD)
+  - Submission state: open
+  - In-scope assets: 4
+  - Out-of-scope assets: 0
+  - Website: https://www.moneybird.com
+
+  </details>
+- [MongoDB](https://hackerone.com/mongodb) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 8,500 USD)
+  - Submission state: open
+  - In-scope assets: 29
+  - Out-of-scope assets: 1
+  - Website: https://mongodb.com
+  - Platform-managed program
+
+  </details>
+- [MoonPay](https://hackerone.com/moonpay) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 20,000 USD)
+  - Submission state: open
+  - In-scope assets: 21
+  - Out-of-scope assets: 19
+  - Website: https://moonpay.com
+
+  </details>
+- [Moov](https://hackerone.com/moov)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 7
+  - Out-of-scope assets: 5
+  - Website: http://moov.io
+  - Platform-managed program
+
+  </details>
+- [Mozilla](https://hackerone.com/mozilla) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 15,000 USD)
+  - Submission state: paused
+  - In-scope assets: 24
+  - Out-of-scope assets: 0
+  - Website: https://www.mozilla.org
+  - Platform-managed program
+
+  </details>
+- [MSCI](https://hackerone.com/msci)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 1
+  - Out-of-scope assets: 2
+  - Website: https://msci.com
+  - Platform-managed program
+
+  </details>
+- [MTN Group](https://hackerone.com/mtn_group)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 498
+  - Out-of-scope assets: 150
+  - Website: https://www.mtn.com/
+  - Platform-managed program
+
+  </details>
+- [Mueller Water Products (VDP)](https://hackerone.com/mueller_water_products_vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 0
+  - Out-of-scope assets: 0
+  - Website: http://muellerwaterproducts.com
+  - Platform-managed program
+
+  </details>
+- [MUFG VDP](https://hackerone.com/mufg-vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 2
+  - Out-of-scope assets: 58
+  - Website: http://mufgamericas.com
+  - Platform-managed program
+
+  </details>
+- [Myndr](https://hackerone.com/myndr)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 3
+  - Out-of-scope assets: 3
+  - Country: NL (inferred by scraper, unverified)
+  - Website: https://www.myndr.nl/
+
+  </details>
+- [N45HT](https://hackerone.com/n45ht) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 1
+  - Out-of-scope assets: 1
+  - Country: ID (inferred by scraper, unverified)
+  - Website: https://n45ht.or.id
+
+  </details>
+- [Navient Solutions LLC](https://hackerone.com/navient_solutions)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 1
+  - Out-of-scope assets: 12
+  - Website: https://navient.com
+
+  </details>
+- [NBA Public Bug Bounty](https://hackerone.com/nba-public) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 6,000 USD)
+  - Submission state: open
+  - In-scope assets: 453
+  - Out-of-scope assets: 36
+  - Website: https://www.nba.com
+  - Platform-managed program
+
+  </details>
+- [Nebius AI Vulnerability Disclosure](https://hackerone.com/nebius_ai_vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 21
+  - Out-of-scope assets: 0
+  - Website: https://nebius.com
+  - Platform-managed program
+
+  </details>
+- [Neon](https://hackerone.com/neon_bbp) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 5,000 USD)
+  - Submission state: open
+  - In-scope assets: 4
+  - Out-of-scope assets: 0
+  - Website: http://neon.tech
+  - Platform-managed program
+
+  </details>
+- [Netflix](https://hackerone.com/netflix) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 25,000 USD)
+  - Submission state: open
+  - In-scope assets: 30
+  - Out-of-scope assets: 9
+  - Website: http://netflix.com
+  - Platform-managed program
+
+  </details>
+- [NetScaler Public Program](https://hackerone.com/netscaler_public_program) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 5,000 USD)
+  - Submission state: open
+  - In-scope assets: 3
+  - Out-of-scope assets: 0
+
+  </details>
+- [Newegg](https://hackerone.com/newegg) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 2,500 USD)
+  - Submission state: open
+  - In-scope assets: 7
+  - Out-of-scope assets: 2
+  - Website: https://newegg.com
+  - Platform-managed program
+
+  </details>
+- [Nextcloud](https://hackerone.com/nextcloud) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 100 USD)
+  - Submission state: open
+  - In-scope assets: 94
+  - Out-of-scope assets: 8
+  - Website: https://nextcloud.com
+
+  </details>
+- [Nimiq](https://hackerone.com/nimiq) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 50,000 USD)
+  - Submission state: paused
+  - In-scope assets: 1
+  - Out-of-scope assets: 7
+  - Website: http://nimiq.com
+
+  </details>
+- [Nintendo](https://hackerone.com/nintendo) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 50,000 USD)
+  - Submission state: open
+  - In-scope assets: 7
+  - Out-of-scope assets: 2
+  - Website: http://www.nintendo.com
+
+  </details>
+- [NISC-VDP](https://hackerone.com/nisc)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 11
+  - Out-of-scope assets: 4
+  - Website: http://nisc.coop
+  - Platform-managed program
+
+  </details>
+- [Node.js](https://hackerone.com/nodejs) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 500 USD)
+  - Submission state: open
+  - In-scope assets: 1
+  - Out-of-scope assets: 0
+  - Website: https://nodejs.org
+
+  </details>
+- [Nokogiri](https://hackerone.com/nokogiri) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 0
+  - Out-of-scope assets: 0
+  - Website: http://nokogiri.org
+
+  </details>
+- [Nominet](https://hackerone.com/nominet)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 3
+  - Out-of-scope assets: 0
+  - Country: GB (inferred by scraper, unverified)
+  - Website: http://nominet.uk
+  - Platform-managed program
+
+  </details>
+- [Northern.tech](https://hackerone.com/northerntechhq) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 3,000 USD)
+  - Submission state: paused
+  - In-scope assets: 5
+  - Out-of-scope assets: 1
+  - Website: https://northern.tech
+
+  </details>
+- [Notion Labs, Inc.](https://hackerone.com/notion) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 5,000 USD)
+  - Submission state: open
+  - In-scope assets: 13
+  - Out-of-scope assets: 0
+  - Website: https://www.notion.com
+  - Platform-managed program
+
+  </details>
+- [Nuri](https://hackerone.com/nuri) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 8
+  - Out-of-scope assets: 0
+  - Website: https://www.nuri.com
+
+  </details>
+- [Nutanix](https://hackerone.com/nutanix)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 17
+  - Out-of-scope assets: 6
+  - Website: https://www.nutanix.com
+  - Platform-managed program
+
+  </details>
+- [OakNorth Bank](https://hackerone.com/oaknorth_bank)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 11
+  - Out-of-scope assets: 0
+  - Country: GB (inferred by scraper, unverified)
+  - Website: https://oaknorth.co.uk/
+  - Platform-managed program
+
+  </details>
+- [OANDA](https://hackerone.com/oanda)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 7
+  - Out-of-scope assets: 0
+  - Website: https://oanda.com
+  - Platform-managed program
+
+  </details>
+- [Oasis Protocol Foundation](https://hackerone.com/oasisprotocol) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 10,000 USD)
+  - Submission state: paused
+  - In-scope assets: 13
+  - Out-of-scope assets: 1
+  - Website: https://oasisprotocol.org
+
+  </details>
+- [Octopus Energy Group](https://hackerone.com/octopus-energy)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 1
+  - Out-of-scope assets: 0
+  - Website: https://octopusenergy.group/
+  - Platform-managed program
+
+  </details>
+- [Ohio Secretary of State](https://hackerone.com/ohiosecretaryofstate)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 10
+  - Out-of-scope assets: 0
+  - Organisation type: government
+  - Website: https://ohiosos.gov
+  - Platform-managed program
+
+  </details>
+- [OKG](https://hackerone.com/okg) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 30,000 USD)
+  - Submission state: open
+  - In-scope assets: 10
+  - Out-of-scope assets: 7
+
+  </details>
+- [Omarchy](https://hackerone.com/omarchy) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 1,500 USD)
+  - Submission state: open
+  - In-scope assets: 1
+  - Out-of-scope assets: 0
+  - Website: http://omarchy.org
+
+  </details>
+- [Omise](https://hackerone.com/omise) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 800 USD)
+  - Submission state: open
+  - In-scope assets: 7
+  - Out-of-scope assets: 0
+  - Website: https://www.omise.co
+
+  </details>
+- [Omnicell](https://hackerone.com/omnicell)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 3
+  - Out-of-scope assets: 0
+  - Website: http://omnicell.com
+  - Platform-managed program
+
+  </details>
+- [On](https://hackerone.com/on)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 5
+  - Out-of-scope assets: 8
+  - Website: https://on-running.com
+
+  </details>
+- [OpenMage](https://hackerone.com/openmage)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 3
+  - Out-of-scope assets: 1
+  - Website: https://www.openmage.org/
+
+  </details>
+- [Oportun](https://hackerone.com/oportun_vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 44
+  - Out-of-scope assets: 72
+  - Website: https://www.oportun.com
+  - Platform-managed program
+
+  </details>
+- [OPPO](https://hackerone.com/oppo_bbp) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 12,000 USD)
+  - Submission state: open
+  - In-scope assets: 133
+  - Out-of-scope assets: 1
+  - Website: https://security.oppo.com/en/
+  - Platform-managed program
+
+  </details>
+- [Overloop](https://hackerone.com/overloop) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 1
+  - Out-of-scope assets: 0
+  - Website: https://overloop.com
+
+  </details>
+- [ownCloud](https://hackerone.com/owncloud) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 50 USD)
+  - Submission state: paused
+  - In-scope assets: 15
+  - Out-of-scope assets: 2
+  - Website: https://www.owncloud.com
+
+  </details>
+- [OWOX, Inc.](https://hackerone.com/owox)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 0
+  - Out-of-scope assets: 0
+  - Website: https://bi.owox.com
+
+  </details>
+- [PagerDuty](https://hackerone.com/pagerduty)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 18
+  - Out-of-scope assets: 4
+  - Website: https://pagerduty.com
+  - Platform-managed program
+
+  </details>
+- [Palantir Public](https://hackerone.com/palantir_public) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 10,000 USD)
+  - Submission state: open
+  - In-scope assets: 2
+  - Out-of-scope assets: 16
+  - Website: https://palantir.com
+
+  </details>
+- [Palo Alto Software](https://hackerone.com/palo_alto_software)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 4
+  - Out-of-scope assets: 5
+  - Website: https://paloalto.com
+
+  </details>
+- [Panther Labs](https://hackerone.com/panther_labs) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 1,337 USD)
+  - Submission state: paused
+  - In-scope assets: 3
+  - Out-of-scope assets: 14
+  - Website: https://www.panther.com
+
+  </details>
+- [Paragon Initiative Enterprises](https://hackerone.com/paragonie) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty
+  - Submission state: paused
+  - In-scope assets: 12
+  - Out-of-scope assets: 0
+  - Website: https://github.com/paragonie
+
+  </details>
+- [Parrot Sec](https://hackerone.com/parrot_sec) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 2
+  - Out-of-scope assets: 0
+  - Website: https://www.parrotsec.org/
+
+  </details>
+- [passhash](https://hackerone.com/passhash) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 1
+  - Out-of-scope assets: 0
+  - Website: https://github.com/dhui/passhash
+
+  </details>
+- [Payoneer](https://hackerone.com/payoneer) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 5,000 USD)
+  - Submission state: open
+  - In-scope assets: 5
+  - Out-of-scope assets: 10
+  - Website: http://payoneer.com
+  - Platform-managed program
+
+  </details>
+- [PayPal](https://hackerone.com/paypal) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 30,000 USD)
+  - Submission state: open
+  - In-scope assets: 42
+  - Out-of-scope assets: 8
+  - Website: http://paypal.com/
+  - Platform-managed program
+
+  </details>
+- [Paystack Vulnerability Disclosure](https://hackerone.com/paystack-vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 14
+  - Out-of-scope assets: 0
+  - Website: https://paystack.com/
+
+  </details>
+- [Peloton](https://hackerone.com/peloton)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 5
+  - Out-of-scope assets: 1
+  - Website: http://onepeloton.com
+  - Platform-managed program
+
+  </details>
+- [Penn Entertainment](https://hackerone.com/penn_entertainment)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 11
+  - Out-of-scope assets: 5
+  - Website: https://www.pennentertainment.com/
+  - Platform-managed program
+
+  </details>
+- [People Interactive](https://hackerone.com/people_interactive) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 2
+  - Out-of-scope assets: 0
+  - Website: http://people-group.com
+
+  </details>
+- [PepsiCo VDP](https://hackerone.com/pepsico_vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 227
+  - Out-of-scope assets: 0
+  - Website: http://pepsico.com
+  - Platform-managed program
+
+  </details>
+- [Pfizer](https://hackerone.com/pfizer)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 0
+  - Out-of-scope assets: 0
+  - Website: https://www.pfizer.com
+  - Platform-managed program
+
+  </details>
+- [Phabricator](https://hackerone.com/phabricator) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 300 USD)
+  - Submission state: open
+  - In-scope assets: 0
+  - Out-of-scope assets: 0
+  - Website: http://phacility.com/phabricator/
+
+  </details>
+- [PhonePe](https://hackerone.com/phonepe_vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 13
+  - Out-of-scope assets: 0
+  - Website: https://www.phonepe.com/
+
+  </details>
+- [phpBB](https://hackerone.com/phpbb)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 1
+  - Out-of-scope assets: 1
+  - Website: https://www.phpbb.com
+
+  </details>
+- [Picsart](https://hackerone.com/picsart)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 18
+  - Out-of-scope assets: 0
+  - Website: http://picsart.com
+  - Platform-managed program
+
+  </details>
+- [Ping Identity](https://hackerone.com/pingidentity) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 2,400 USD)
+  - Submission state: open
+  - In-scope assets: 10
+  - Out-of-scope assets: 16
+  - Website: https://www.pingidentity.com/
+  - Platform-managed program
+
+  </details>
+- [pixiv](https://hackerone.com/pixiv) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 4,000 USD)
+  - Submission state: open
+  - In-scope assets: 18
+  - Out-of-scope assets: 3
+  - Website: https://www.pixiv.net
+  - Platform-managed program
+
+  </details>
+- [Plaid](https://hackerone.com/plaid) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 15,000 USD)
+  - Submission state: open
+  - In-scope assets: 12
+  - Out-of-scope assets: 1
+  - Website: https://plaid.com
+  - Platform-managed program
+
+  </details>
+- [Planet Labs](https://hackerone.com/planet-labs)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 4
+  - Out-of-scope assets: 0
+  - Website: http://planet.com
+  - Platform-managed program
+
+  </details>
+- [PlayStation](https://hackerone.com/playstation) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 49,999 USD)
+  - Submission state: open
+  - In-scope assets: 24
+  - Out-of-scope assets: 0
+  - Website: https://www.playstation.com
+  - Platform-managed program
+
+  </details>
+- [Playtika](https://hackerone.com/playtika) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 5,000 USD)
+  - Submission state: open
+  - In-scope assets: 65
+  - Out-of-scope assets: 0
+  - Website: https://www.playtika.com
+  - Platform-managed program
+
+  </details>
+- [Polygon Technology](https://hackerone.com/polygon-technology) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 20,000 USD)
+  - Submission state: open
+  - In-scope assets: 8
+  - Out-of-scope assets: 6
+  - Website: https://polygon.technology
+  - Platform-managed program
+
+  </details>
+- [PornBox](https://hackerone.com/pornbox) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 3,000 USD)
+  - Submission state: open
+  - In-scope assets: 4
+  - Out-of-scope assets: 0
+  - Website: https://pornbox.com
+  - Platform-managed program
+
+  </details>
+- [PortSwigger Web Security](https://hackerone.com/portswigger) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 15,000 USD)
+  - Submission state: open
+  - In-scope assets: 10
+  - Out-of-scope assets: 3
+  - Website: https://portswigger.net
+
+  </details>
+- [Priceline](https://hackerone.com/priceline) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 5,000 USD)
+  - Submission state: open
+  - In-scope assets: 13
+  - Out-of-scope assets: 45
+  - Website: http://www.priceline.com/
+  - Platform-managed program
+
+  </details>
+- [PRISM](https://hackerone.com/prism_vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 27
+  - Out-of-scope assets: 0
+  - Website: https://www.prismlife.com/
+  - Platform-managed program
+
+  </details>
+- [Privy (Bounty)](https://hackerone.com/privy-bbp) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 10,000 USD)
+  - Submission state: open
+  - In-scope assets: 12
+  - Out-of-scope assets: 4
+  - Website: http://privy.io
+  - Platform-managed program
+
+  </details>
+- [ProductBoard, Inc.](https://hackerone.com/productboard)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 2
+  - Out-of-scope assets: 0
+  - Website: http://productboard.com
+  - Platform-managed program
+
+  </details>
+- [Prudential Financial](https://hackerone.com/prudential-financial)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 2
+  - Out-of-scope assets: 10
+  - Website: https://www.prudential.com/
+  - Platform-managed program
+
+  </details>
+- [PUBG](https://hackerone.com/pubg)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 2
+  - Out-of-scope assets: 0
+  - Website: https://pubg.com/en/main
+  - Platform-managed program
+
+  </details>
+- [Publitas](https://hackerone.com/publitas) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 0
+  - Out-of-scope assets: 0
+  - Website: https://www.publitas.com
+
+  </details>
+- [Pushwoosh](https://hackerone.com/pushwoosh) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 0
+  - Out-of-scope assets: 0
+  - Website: https://www.pushwoosh.com
+
+  </details>
+- [PuTTY (European Commission - DIGIT)](https://hackerone.com/putty_h1c) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 50 USD)
+  - Submission state: paused
+  - In-scope assets: 1
+  - Out-of-scope assets: 0
+  - Website: http://ec.europa.eu
+
+  </details>
+- [Python Cryptographic Authority](https://hackerone.com/pyca) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 7
+  - Out-of-scope assets: 0
+  - Website: https://cryptography.io
+
+  </details>
+- [QinetiQ Response](https://hackerone.com/qinetiq)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 30
+  - Out-of-scope assets: 1
+  - Website: https://www.qinetiq.com
+  - Platform-managed program
+
+  </details>
+- [Quora](https://hackerone.com/quora) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 11,000 USD)
+  - Submission state: open
+  - In-scope assets: 4
+  - Out-of-scope assets: 0
+  - Website: http://www.quora.com
+
+  </details>
+- [R3](https://hackerone.com/r3)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 1
+  - Out-of-scope assets: 2
+  - Website: http://r3.com
+
+  </details>
+- [Raivo](https://hackerone.com/raivo) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 7
+  - Out-of-scope assets: 0
+  - Website: https://raivo-otp.com/
+
+  </details>
+- [RATELIMITED](https://hackerone.com/ratelimited) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 0
+  - Out-of-scope assets: 0
+  - Website: https://ratelimited.me
+
+  </details>
+- [Razorpay](https://hackerone.com/razorpay) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 3,000 USD)
+  - Submission state: open
+  - In-scope assets: 6
+  - Out-of-scope assets: 0
+  - Website: https://razorpay.com
+
+  </details>
+- [RBKmoney](https://hackerone.com/rbkmoney) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 0
+  - Out-of-scope assets: 0
+  - Website: https://rbk.money
+
+  </details>
+- [Rebellion Defense](https://hackerone.com/rebellion-defense) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 6
+  - Out-of-scope assets: 0
+  - Website: https://www.rebelliondefense.com
+
+  </details>
+- [Recreation.gov](https://hackerone.com/recreation_gov_vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 7
+  - Out-of-scope assets: 0
+  - Organisation type: government
+  - Website: https://www.recreation.gov/
+  - Platform-managed program
+
+  </details>
+- [Reddit](https://hackerone.com/reddit) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 15,000 USD)
+  - Submission state: open
+  - In-scope assets: 27
+  - Out-of-scope assets: 2
+  - Website: https://www.reddit.com
+  - Platform-managed program
+
+  </details>
+- [Redis VDP](https://hackerone.com/redis-vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 8
+  - Out-of-scope assets: 0
+  - Website: http://redis.io
+  - Platform-managed program
+
+  </details>
+- [Redox](https://hackerone.com/redox_bbp) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 7,500 USD)
+  - Submission state: open
+  - In-scope assets: 9
+  - Out-of-scope assets: 6
+  - Website: https://www.redoxengine.com
+  - Platform-managed program
+
+  </details>
+- [Regions Financial](https://hackerone.com/regions_financial)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 20
+  - Out-of-scope assets: 2
+  - Website: http://regions.com
+  - Platform-managed program
+
+  </details>
+- [REI BBP](https://hackerone.com/rei_bbp) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 7,000 USD)
+  - Submission state: open
+  - In-scope assets: 6
+  - Out-of-scope assets: 20
+  - Website: http://rei.com
+  - Platform-managed program
+
+  </details>
+- [REI VDP](https://hackerone.com/rei_vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 6
+  - Out-of-scope assets: 16
+  - Website: http://rei.com
+  - Platform-managed program
+
+  </details>
+- [Remitano](https://hackerone.com/remitano) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 50 USD)
+  - Submission state: paused
+  - In-scope assets: 5
+  - Out-of-scope assets: 8
+  - Website: http://remitano.com
+
+  </details>
+- [Remitly](https://hackerone.com/remitly) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 9,000 USD)
+  - Submission state: open
+  - In-scope assets: 73
+  - Out-of-scope assets: 1
+  - Website: https://www.remitly.com
+
+  </details>
+- [Render](https://hackerone.com/render)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 3
+  - Out-of-scope assets: 2
+  - Website: http://render.com
+
+  </details>
+- [Replyify](https://hackerone.com/replyify) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 5
+  - Out-of-scope assets: 5
+  - Website: https://replyify.com
+
+  </details>
+- [ResMed](https://hackerone.com/resmed)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 63
+  - Out-of-scope assets: 0
+  - Website: https://www.resmed.com/en-us/
+  - Platform-managed program
+
+  </details>
+- [Revive Adserver](https://hackerone.com/revive_adserver)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 1
+  - Out-of-scope assets: 1
+  - Website: https://www.revive-adserver.com
+
+  </details>
+- [RGhost](https://hackerone.com/rghost) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 1
+  - Out-of-scope assets: 0
+  - Website: https://rghost.net
+
+  </details>
+- [Ring](https://hackerone.com/ring) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 30,000 USD)
+  - Submission state: open
+  - In-scope assets: 30
+  - Out-of-scope assets: 3
+  - Website: http://ring.com
+
+  </details>
+- [Ripio](https://hackerone.com/ripio) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 25,000 USD)
+  - Submission state: open
+  - In-scope assets: 25
+  - Out-of-scope assets: 0
+  - Website: http://ripio.com
+
+  </details>
+- [Ro](https://hackerone.com/ro)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 17
+  - Out-of-scope assets: 10
+  - Website: https://ro.co
+  - Platform-managed program
+
+  </details>
+- [Robinhood Markets](https://hackerone.com/robinhood_markets)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 31
+  - Out-of-scope assets: 42
+  - Website: http://robinhood.com
+  - Platform-managed program
+
+  </details>
+- [Robinhood Markets Bounty](https://hackerone.com/robinhood) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 25,000 USD)
+  - Submission state: open
+  - In-scope assets: 25
+  - Out-of-scope assets: 43
+  - Website: http://robinhood.com
+  - Platform-managed program
+
+  </details>
+- [Roblox](https://hackerone.com/roblox) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 10,000 USD)
+  - Submission state: open
+  - In-scope assets: 7
+  - Out-of-scope assets: 1
+  - Website: https://www.roblox.com
+  - Platform-managed program
+
+  </details>
+- [Rocket.Chat](https://hackerone.com/rocket_chat) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 5
+  - Out-of-scope assets: 0
+  - Website: https://rocket.chat
+
+  </details>
+- [Rockstar Games](https://hackerone.com/rockstargames) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 25,000 USD)
+  - Submission state: open
+  - In-scope assets: 9
+  - Out-of-scope assets: 6
+  - Website: http://www.rockstargames.com/
+  - Platform-managed program
+
+  </details>
+- [Ruby](https://hackerone.com/ruby) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 500 USD)
+  - Submission state: open
+  - In-scope assets: 1
+  - Out-of-scope assets: 1
+  - Website: https://www.ruby-lang.org
+
+  </details>
+- [Ruby on Rails](https://hackerone.com/rails)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 1
+  - Out-of-scope assets: 1
+  - Website: http://rubyonrails.org/security
+
+  </details>
+- [RubyGems](https://hackerone.com/rubygems)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 4
+  - Out-of-scope assets: 9
+  - Website: https://rubygems.org
+
+  </details>
+- [S-Pankki](https://hackerone.com/s-pankki) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 5,000 USD)
+  - Submission state: open
+  - In-scope assets: 8
+  - Out-of-scope assets: 0
+  - Country: FI (inferred by scraper, unverified)
+  - Website: https://www.s-pankki.fi
+  - Platform-managed program
+
+  </details>
+- [Scopely](https://hackerone.com/scopely) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 10,000 USD)
+  - Submission state: open
+  - In-scope assets: 24
+  - Out-of-scope assets: 4
+  - Website: https://scopely.com
+  - Platform-managed program
+
+  </details>
+- [SecNews](https://hackerone.com/secnews) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 50 USD)
+  - Submission state: paused
+  - In-scope assets: 1
+  - Out-of-scope assets: 0
+  - Country: GR (inferred by scraper, unverified)
+  - Website: https://www.secnews.gr
+
+  </details>
+- [Semrush](https://hackerone.com/semrush) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 8,500 USD)
+  - Submission state: open
+  - In-scope assets: 9
+  - Out-of-scope assets: 2
+  - Website: https://www.semrush.com/
+
+  </details>
+- [Semtech](https://hackerone.com/semtech)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 42
+  - Out-of-scope assets: 0
+  - Website: https://www.semtech.com
+  - Platform-managed program
+
+  </details>
+- [ServiceNow Disclosure](https://hackerone.com/servicenow-disclosure)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 3
+  - Out-of-scope assets: 0
+  - Website: https://www.servicenow.com/
+  - Platform-managed program
+
+  </details>
+- [Sheer](https://hackerone.com/sheer_bbp) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 3,000 USD)
+  - Submission state: paused
+  - In-scope assets: 2
+  - Out-of-scope assets: 0
+  - Website: https://www.sheer.com/
+
+  </details>
+- [SHEIN](https://hackerone.com/shein) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 2,000 USD)
+  - Submission state: open
+  - In-scope assets: 7
+  - Out-of-scope assets: 0
+  - Website: http://shein.com
+  - Platform-managed program
+
+  </details>
+- [Shopify](https://hackerone.com/shopify) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 200,000 USD)
+  - Submission state: open
+  - In-scope assets: 24
+  - Out-of-scope assets: 10
+  - Website: https://www.shopify.com
+
+  </details>
+- [shopify-scripts](https://hackerone.com/shopify-scripts) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 100 USD)
+  - Submission state: paused
+  - In-scope assets: 0
+  - Out-of-scope assets: 0
+
+  </details>
+- [Shutterfly VDP](https://hackerone.com/shutterfly_vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 35
+  - Out-of-scope assets: 4
+  - Website: https://www.shutterfly.com
+  - Platform-managed program
+
+  </details>
+- [SideFX](https://hackerone.com/sidefx) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 5,000 USD)
+  - Submission state: paused
+  - In-scope assets: 1
+  - Out-of-scope assets: 0
+  - Website: http://www.sidefx.com
+  - Platform-managed program
+
+  </details>
+- [Simple Poll](https://hackerone.com/simple_poll)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 4
+  - Out-of-scope assets: 0
+  - Website: https://simplepoll.rocks
+
+  </details>
+- [SingleStore](https://hackerone.com/singlestore)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 14
+  - Out-of-scope assets: 9
+  - Website: http://singlestore.com
+  - Platform-managed program
+
+  </details>
+- [SIX Group](https://hackerone.com/six-group) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 7,500 USD)
+  - Submission state: open
+  - In-scope assets: 57
+  - Out-of-scope assets: 13
+  - Website: https://six-group.com
+  - Platform-managed program
+
+  </details>
+- [SKALE Network](https://hackerone.com/skale_network) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 50,000 USD)
+  - Submission state: paused
+  - In-scope assets: 4
+  - Out-of-scope assets: 3
+  - Website: https://skale.network
+
+  </details>
+- [Slack](https://hackerone.com/slack) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 17,000 USD)
+  - Submission state: open
+  - In-scope assets: 19
+  - Out-of-scope assets: 6
+  - Website: https://slack.com
+
+  </details>
+- [Smartsheet (VDP)](https://hackerone.com/smartsheet_vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 5
+  - Out-of-scope assets: 6
+  - Website: http://www.smartsheet.com
+  - Platform-managed program
+
+  </details>
+- [SMTP2GO BBP](https://hackerone.com/smtp2go) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 3,000 USD)
+  - Submission state: open
+  - In-scope assets: 3
+  - Out-of-scope assets: 1
+  - Website: http://smtp2go.com
+  - Platform-managed program
+
+  </details>
+- [Smule](https://hackerone.com/smule) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 7
+  - Out-of-scope assets: 0
+  - Website: https://www.smule.com
+
+  </details>
+- [Snapchat](https://hackerone.com/snapchat) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 35,000 USD)
+  - Submission state: open
+  - In-scope assets: 40
+  - Out-of-scope assets: 6
+  - Website: https://www.snapchat.com/
+
+  </details>
+- [Solidus](https://hackerone.com/solidus)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 2
+  - Out-of-scope assets: 1
+  - Website: http://solidus.io
+
+  </details>
+- [Sony](https://hackerone.com/sony)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 1
+  - Out-of-scope assets: 1
+  - Website: http://www.sony.com
+  - Platform-managed program
+
+  </details>
+- [Sorare](https://hackerone.com/sorare) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 5,000 USD)
+  - Submission state: open
+  - In-scope assets: 3
+  - Out-of-scope assets: 0
+  - Website: https://sorare.com
+  - Platform-managed program
+
+  </details>
+- [SpaceXSI](https://hackerone.com/spacexsi) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 20,000 USD)
+  - Submission state: open
+  - In-scope assets: 32
+  - Out-of-scope assets: 1
+  - Website: https://spacexsi.com
+
+  </details>
+- [Spell](https://hackerone.com/spell) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 1
+  - Out-of-scope assets: 0
+  - Website: https://spell.run
+
+  </details>
+- [Spotify](https://hackerone.com/spotify) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 8,000 USD)
+  - Submission state: open
+  - In-scope assets: 45
+  - Out-of-scope assets: 9
+  - Website: https://spotify.com
+  - Platform-managed program
+
+  </details>
+- [Staging.every.org](https://hackerone.com/stagingdoteverydotorg)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 1
+  - Out-of-scope assets: 0
+  - Website: https://staging.every.org
+
+  </details>
+- [Standard Notes](https://hackerone.com/standard_notes) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 0
+  - Out-of-scope assets: 0
+  - Website: https://standardnotes.com
+
+  </details>
+- [Starbucks](https://hackerone.com/starbucks) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 6,000 USD)
+  - Submission state: open
+  - In-scope assets: 10
+  - Out-of-scope assets: 6
+  - Website: http://www.starbucks.com
+  - Platform-managed program
+
+  </details>
+- [Starbucks China](https://hackerone.com/starbucks_china) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 3,000 USD)
+  - Submission state: open
+  - In-scope assets: 3
+  - Out-of-scope assets: 1
+  - Website: http://starbucks.com
+  - Platform-managed program
+
+  </details>
+- [Starbucks Japan](https://hackerone.com/starbucks_japan) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 3,000 USD)
+  - Submission state: open
+  - In-scope assets: 7
+  - Out-of-scope assets: 0
+  - Website: http://starbucks.com
+  - Platform-managed program
+
+  </details>
+- [Starling Bank VDP](https://hackerone.com/starling_bank)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 12
+  - Out-of-scope assets: 0
+  - Website: https://starlingbank.com
+
+  </details>
+- [Stellar.org](https://hackerone.com/stellar)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 0
+  - Out-of-scope assets: 0
+  - Website: https://www.stellar.org
+
+  </details>
+- [StopTheHacker](https://hackerone.com/stopthehacker) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 0
+  - Out-of-scope assets: 0
+  - Website: http://www.stopthehacker.com
+
+  </details>
+- [Streak](https://hackerone.com/streak_com)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 4
+  - Out-of-scope assets: 0
+  - Website: https://www.streak.com/
+
+  </details>
+- [Stripchat](https://hackerone.com/stripchat) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 5,000 USD)
+  - Submission state: open
+  - In-scope assets: 2
+  - Out-of-scope assets: 9
+  - Website: https://stripchat.com
+
+  </details>
+- [Stripe](https://hackerone.com/stripe) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 15,000 USD)
+  - Submission state: open
+  - In-scope assets: 55
+  - Out-of-scope assets: 3
+  - Website: https://stripe.com
+  - Platform-managed program
+
+  </details>
+- [Stripo Inc](https://hackerone.com/stripo)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 2
+  - Out-of-scope assets: 0
+  - Website: https://stripo.email
+
+  </details>
+- [Supabase](https://hackerone.com/supabase)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 8
+  - Out-of-scope assets: 9
+  - Website: https://supabase.com
+
+  </details>
+- [Superbet](https://hackerone.com/superbet) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 10,000 USD)
+  - Submission state: open
+  - In-scope assets: 27
+  - Out-of-scope assets: 17
+  - Country: RO (inferred by scraper, unverified)
+  - Website: https://superbet.ro
+  - Platform-managed program
+
+  </details>
+- [Superhuman (formerly Grammarly)](https://hackerone.com/superhuman) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 100,000 USD)
+  - Submission state: open
+  - In-scope assets: 29
+  - Out-of-scope assets: 2
+  - Website: https://superhuman.com/
+  - Platform-managed program
+
+  </details>
+- [Sweatco Ltd](https://hackerone.com/sweatco_ltd) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 1
+  - Out-of-scope assets: 0
+  - Country: IN (inferred by scraper, unverified)
+  - Website: http://sweatco.in
+
+  </details>
+- [Syfe](https://hackerone.com/syfe_bbp) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 1,500 USD)
+  - Submission state: open
+  - In-scope assets: 8
+  - Out-of-scope assets: 0
+  - Website: https://syfe.com
+  - Platform-managed program
+
+  </details>
+- [Taxwell VDP](https://hackerone.com/taxwell-vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 6
+  - Out-of-scope assets: 1
+  - Website: https://taxwell.com
+  - Platform-managed program
+
+  </details>
+- [TD Bank Group](https://hackerone.com/td-bank)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 19
+  - Out-of-scope assets: 0
+  - Website: https://www.td.com/
+  - Platform-managed program
+
+  </details>
+- [Temu](https://hackerone.com/temu) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 25,000 USD)
+  - Submission state: open
+  - In-scope assets: 6
+  - Out-of-scope assets: 0
+  - Website: https://temu.com
+  - Platform-managed program
+
+  </details>
+- [Tenable](https://hackerone.com/tenable)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 15
+  - Out-of-scope assets: 16
+  - Website: http://www.tenable.com
+  - Platform-managed program
+
+  </details>
+- [Teradici](https://hackerone.com/teradici) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty
+  - Submission state: paused
+  - In-scope assets: 0
+  - Out-of-scope assets: 0
+  - Website: https://hp.com/
+
+  </details>
+- [Tesco](https://hackerone.com/tesco)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 24
+  - Out-of-scope assets: 7
+  - Website: http://tesco.com
+  - Platform-managed program
+
+  </details>
+- [The Browser Company of NYC](https://hackerone.com/bcny) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 20,000 USD)
+  - Submission state: open
+  - In-scope assets: 6
+  - Out-of-scope assets: 5
+  - Website: http://thebrowser.company
+  - Platform-managed program
+
+  </details>
+- [The Walt Disney Company](https://hackerone.com/disney)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 18
+  - Out-of-scope assets: 14
+  - Website: https://thewaltdisneycompany.com/
+  - Platform-managed program
+
+  </details>
+- [Thnks](https://hackerone.com/thnks)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 4
+  - Out-of-scope assets: 0
+  - Website: http://www.thnks.com
+
+  </details>
+- [Thomson Reuters](https://hackerone.com/thomsonreuters-public)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 2
+  - Out-of-scope assets: 0
+  - Website: https://thomsonreuters.com
+  - Platform-managed program
+
+  </details>
+- [TikTok](https://hackerone.com/tiktok) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 25,000 USD)
+  - Submission state: open
+  - In-scope assets: 34
+  - Out-of-scope assets: 15
+  - Website: http://tiktok.com
+  - Platform-managed program
+
+  </details>
+- [Tinder](https://hackerone.com/tinder) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 20,000 USD)
+  - Submission state: open
+  - In-scope assets: 8
+  - Out-of-scope assets: 5
+  - Website: https://tinder.com
+  - Platform-managed program
+
+  </details>
+- [Tines (VDP)](https://hackerone.com/tines_automation_vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 2
+  - Out-of-scope assets: 0
+  - Website: http://www.tines.com
+  - Platform-managed program
+
+  </details>
+- [TomTom](https://hackerone.com/tomtom)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 4
+  - Out-of-scope assets: 0
+  - Website: https://www.tomtom.com/
+  - Platform-managed program
+
+  </details>
+- [Tools for Humanity](https://hackerone.com/toolsforhumanity) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 25,000 USD)
+  - Submission state: open
+  - In-scope assets: 22
+  - Out-of-scope assets: 3
+  - Website: https://toolsforhumanity.com
+  - Platform-managed program
+
+  </details>
+- [Top Echelon Software](https://hackerone.com/top_echelon_software)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 3
+  - Out-of-scope assets: 0
+  - Website: https://www.topechelon.com
+
+  </details>
+- [Tor](https://hackerone.com/torproject) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 4,000 USD)
+  - Submission state: open
+  - In-scope assets: 1
+  - Out-of-scope assets: 0
+  - Website: https://www.torproject.org/
+
+  </details>
+- [Toyota](https://hackerone.com/toyota)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 28
+  - Out-of-scope assets: 0
+  - Website: http://www.toyota.com
+
+  </details>
+- [Traffic Factory](https://hackerone.com/trafficfactory) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 50 USD)
+  - Submission state: paused
+  - In-scope assets: 0
+  - Out-of-scope assets: 0
+  - Website: https://www.trafficfactory.com/
+
+  </details>
+- [TransUnion LLC](https://hackerone.com/transunion)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 156
+  - Out-of-scope assets: 5
+  - Website: http://transunion.com
+  - Platform-managed program
+
+  </details>
+- [Treasury Board of Canada Secretariat/Secrétariat du Conseil du Trésor du Canada](https://hackerone.com/tbs-sct)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 20
+  - Out-of-scope assets: 13
+  - Country: CA (inferred by scraper, unverified)
+  - Website: https://www.tbs-sct.canada.ca/
+  - Platform-managed program
+
+  </details>
+- [Trellix](https://hackerone.com/trellix)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 6
+  - Out-of-scope assets: 0
+  - Website: https://www.trellix.com
+  - Platform-managed program
+
+  </details>
+- [Trendyol](https://hackerone.com/trendyol) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 3,000 USD)
+  - Submission state: open
+  - In-scope assets: 11
+  - Out-of-scope assets: 0
+
+  </details>
+- [Trip.com](https://hackerone.com/trip_com) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 5,500 USD)
+  - Submission state: open
+  - In-scope assets: 16
+  - Out-of-scope assets: 4
+  - Website: http://trip.com
+  - Platform-managed program
+
+  </details>
+- [TRON DAO](https://hackerone.com/tron_dao) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 100,000 USD)
+  - Submission state: open
+  - In-scope assets: 1
+  - Out-of-scope assets: 0
+  - Website: http://tron.network
+
+  </details>
+- [Truist Financial](https://hackerone.com/truist_financial)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 14
+  - Out-of-scope assets: 2
+  - Website: https://www.truist.com
+  - Platform-managed program
+
+  </details>
+- [Tucows (VDP)](https://hackerone.com/tucows_vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 11
+  - Out-of-scope assets: 6
+  - Website: http://tucows.com
+  - Platform-managed program
+
+  </details>
+- [Twilio](https://hackerone.com/twilio) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 8,000 USD)
+  - Submission state: open
+  - In-scope assets: 63
+  - Out-of-scope assets: 50
+  - Website: https://www.twilio.com/
+  - Platform-managed program
+
+  </details>
+- [U.S. Department of State](https://hackerone.com/us-department-of-state)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 24
+  - Out-of-scope assets: 0
+  - Organisation type: government
+  - Website: https://www.state.gov
+  - Platform-managed program
+
+  </details>
+- [U.S. Dept Of Defense](https://hackerone.com/deptofdefense)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 0
+  - Out-of-scope assets: 0
+  - Website: https://bit.ly/3ntULtN
+
+  </details>
+- [U.S. General Services Administration](https://hackerone.com/gsa_vdp) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 426
+  - Out-of-scope assets: 80
+  - Organisation type: government
+  - Website: http://gsa.gov
+
+  </details>
+- [Uber](https://hackerone.com/uber) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 15,000 USD)
+  - Submission state: open
+  - In-scope assets: 4
+  - Out-of-scope assets: 20
+  - Website: https://www.uber.com
+  - Platform-managed program
+
+  </details>
+- [Ubiquiti Inc.](https://hackerone.com/ui) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 30,000 USD)
+  - Submission state: open
+  - In-scope assets: 53
+  - Out-of-scope assets: 14
+  - Website: https://ui.com
+  - Platform-managed program
+
+  </details>
+- [Udemy](https://hackerone.com/udemy) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 2,000 USD)
+  - Submission state: open
+  - In-scope assets: 2
+  - Out-of-scope assets: 20
+  - Website: http://udemy.com
+  - Platform-managed program
+
+  </details>
+- [Unico IDtech](https://hackerone.com/unico_idtech) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 10,000 USD)
+  - Submission state: open
+  - In-scope assets: 9
+  - Out-of-scope assets: 0
+  - Website: http://unico.io
+  - Platform-managed program
+
+  </details>
+- [Unikrn](https://hackerone.com/unikrn) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 50 USD)
+  - Submission state: paused
+  - In-scope assets: 25
+  - Out-of-scope assets: 0
+  - Website: https://unikrn.com
+
+  </details>
+- [Uniti](https://hackerone.com/unitigroup)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 29
+  - Out-of-scope assets: 7
+  - Website: https://uniti.com
+  - Platform-managed program
+
+  </details>
+- [UPchieve](https://hackerone.com/upchieve) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 0
+  - Out-of-scope assets: 0
+  - Website: https://upchieve.org
+
+  </details>
+- [UpHabit](https://hackerone.com/uphabit) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 4
+  - Out-of-scope assets: 1
+  - Website: https://uphabit.com
+
+  </details>
+- [UPS VDP](https://hackerone.com/ups)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 3
+  - Out-of-scope assets: 0
+  - Website: https://www.ups.com
+  - Platform-managed program
+
+  </details>
+- [Upserve](https://hackerone.com/upserve) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 2,025 USD)
+  - Submission state: paused
+  - In-scope assets: 18
+  - Out-of-scope assets: 24
+  - Website: http://upserve.com
+
+  </details>
+- [Urban Company](https://hackerone.com/urbancompany) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 4,000 USD)
+  - Submission state: open
+  - In-scope assets: 12
+  - Out-of-scope assets: 1
+  - Website: https://www.urbancompany.com
+
+  </details>
+- [Urban Dictionary](https://hackerone.com/urbandictionary) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty
+  - Submission state: paused
+  - In-scope assets: 16
+  - Out-of-scope assets: 0
+  - Website: https://www.urbandictionary.com
+
+  </details>
+- [USPS - United States Postal Service](https://hackerone.com/usps)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 17
+  - Out-of-scope assets: 0
+  - Website: https://www.usps.com
+  - Platform-managed program
+
+  </details>
+- [Valve](https://hackerone.com/valve) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 7,500 USD)
+  - Submission state: open
+  - In-scope assets: 21
+  - Out-of-scope assets: 5
+  - Website: https://www.valvesoftware.com
+  - Platform-managed program
+
+  </details>
+- [Vanguard](https://hackerone.com/vanguard)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 1
+  - Out-of-scope assets: 0
+  - Website: http://vanguard.com
+  - Platform-managed program
+
+  </details>
+- [Varonis](https://hackerone.com/varonis) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 7,000 USD)
+  - Submission state: open
+  - In-scope assets: 6
+  - Out-of-scope assets: 3
+  - Website: https://www.varonis.com/
+  - Platform-managed program
+
+  </details>
+- [Vectra AI, Inc. (Response)](https://hackerone.com/vectra_ai_vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 9
+  - Out-of-scope assets: 1
+  - Website: https://www.vectra.ai
+  - Platform-managed program
+
+  </details>
+- [Veeam](https://hackerone.com/veeam)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 6
+  - Out-of-scope assets: 2
+  - Website: http://www.veeam.com
+  - Platform-managed program
+
+  </details>
+- [Vendasta](https://hackerone.com/vendasta)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 11
+  - Out-of-scope assets: 6
+  - Website: http://vendasta.com
+  - Platform-managed program
+
+  </details>
+- [Vercel](https://hackerone.com/vercel) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 10,000 USD)
+  - Submission state: open
+  - In-scope assets: 27
+  - Out-of-scope assets: 1
+  - Website: https://vercel.com/
+  - Platform-managed program
+
+  </details>
+- [Vercel Open Source](https://hackerone.com/vercel-open-source) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 10,000 USD)
+  - Submission state: paused
+  - In-scope assets: 19
+  - Out-of-scope assets: 0
+  - Website: https://vercel.com/
+  - Platform-managed program
+
+  </details>
+- [Vercel Sandbox](https://hackerone.com/vercel_sandbox) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 50,000 USD)
+  - Submission state: paused
+  - In-scope assets: 1
+  - Out-of-scope assets: 0
+  - Website: https://vercel.com/
+
+  </details>
+- [Verily Life Sciences](https://hackerone.com/verily_life_sciences) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 10,000 USD)
+  - Submission state: open
+  - In-scope assets: 6
+  - Out-of-scope assets: 0
+  - Website: http://verily.com
+  - Platform-managed program
+
+  </details>
+- [Verisk VDP](https://hackerone.com/verisk_vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 2
+  - Out-of-scope assets: 0
+  - Website: http://verisk.com
+  - Platform-managed program
+
+  </details>
+- [Version Cake](https://hackerone.com/versioncake)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 1
+  - Out-of-scope assets: 0
+  - Website: https://github.com/bwillis/versioncake
+
+  </details>
+- [VF Corporation - VDP](https://hackerone.com/vf-corporation-vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 5
+  - Out-of-scope assets: 79
+  - Website: http://vfc.com
+  - Platform-managed program
+
+  </details>
+- [Via](https://hackerone.com/ridewithvia) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 2,500 USD)
+  - Submission state: open
+  - In-scope assets: 13
+  - Out-of-scope assets: 6
+  - Website: https://ridewithvia.com
+
+  </details>
+- [Vimeo](https://hackerone.com/vimeo) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 6,000 USD)
+  - Submission state: open
+  - In-scope assets: 30
+  - Out-of-scope assets: 39
+  - Website: https://vimeo.com
+  - Platform-managed program
+
+  </details>
+- [Visa](https://hackerone.com/visa) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 5,000 USD)
+  - Submission state: open
+  - In-scope assets: 177
+  - Out-of-scope assets: 3
+  - Website: http://www.visa.com
+  - Platform-managed program
+
+  </details>
+- [VLC (European Commission - DIGIT)](https://hackerone.com/vlc_h1c) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 50 USD)
+  - Submission state: paused
+  - In-scope assets: 0
+  - Out-of-scope assets: 0
+  - Website: http://ec.europa.eu
+
+  </details>
+- [Vodafone](https://hackerone.com/vodafone)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 67
+  - Out-of-scope assets: 14
+  - Website: http://vodafone.com
+  - Platform-managed program
+
+  </details>
+- [Vodafone Oman](https://hackerone.com/vodafone_oman) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 10,000 USD)
+  - Submission state: open
+  - In-scope assets: 7
+  - Out-of-scope assets: 0
+  - Country: OM (inferred by scraper, unverified)
+  - Website: http://www.vodafone.om
+
+  </details>
+- [Vueling](https://hackerone.com/vueling_vdp) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 1
+  - Out-of-scope assets: 0
+  - Website: https://www.vueling.com/en
+
+  </details>
+- [WakaTime](https://hackerone.com/wakatime)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 1
+  - Out-of-scope assets: 0
+  - Website: https://wakatime.com
+
+  </details>
+- [Walt.io](https://hackerone.com/walt_io) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 100,000 USD)
+  - Submission state: open
+  - In-scope assets: 11
+  - Out-of-scope assets: 3
+  - Website: https://walt.io/
+  - Platform-managed program
+
+  </details>
+- [Wealthsimple](https://hackerone.com/wealthsimple) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 20,000 USD)
+  - Submission state: open
+  - In-scope assets: 6
+  - Out-of-scope assets: 13
+  - Website: https://www.wealthsimple.com
+  - Platform-managed program
+
+  </details>
+- [Weblate](https://hackerone.com/weblate)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 6
+  - Out-of-scope assets: 1
+  - Website: https://weblate.org/
+
+  </details>
+- [WebSummit](https://hackerone.com/websummit) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 10 USD)
+  - Submission state: paused
+  - In-scope assets: 0
+  - Out-of-scope assets: 0
+  - Website: http://videos.websummit.net
+
+  </details>
+- [WellHive](https://hackerone.com/wellhive)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 4
+  - Out-of-scope assets: 1
+  - Platform-managed program
+
+  </details>
+- [Wells Fargo Bounty](https://hackerone.com/wellsfargo-bbp) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 15,000 USD)
+  - Submission state: open
+  - In-scope assets: 14
+  - Out-of-scope assets: 2
+  - Website: https://www.wellsfargo.com
+  - Platform-managed program
+
+  </details>
+- [Whatnot](https://hackerone.com/whatnot) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 10,000 USD)
+  - Submission state: open
+  - In-scope assets: 7
+  - Out-of-scope assets: 0
+  - Website: https://www.whatnot.com
+  - Platform-managed program
+
+  </details>
+- [WHO COVID-19 Mobile App](https://hackerone.com/who-covid-19-mobile-app)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 5
+  - Out-of-scope assets: 2
+
+  </details>
+- [Whoop Bug Bounty](https://hackerone.com/whoop_bug_bounty) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 3,000 USD)
+  - Submission state: open
+  - In-scope assets: 8
+  - Out-of-scope assets: 4
+  - Website: https://www.whoop.com
+  - Platform-managed program
+
+  </details>
+- [Wickr](https://hackerone.com/wickr) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 25,000 USD)
+  - Submission state: open
+  - In-scope assets: 13
+  - Out-of-scope assets: 1
+  - Website: http://www.wickr.com
+  - Platform-managed program
+
+  </details>
+- [WINK](https://hackerone.com/wink_jq3al) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 100 USD)
+  - Submission state: paused
+  - In-scope assets: 1
+  - Out-of-scope assets: 0
+  - Website: https://www.wink.com/
+
+  </details>
+- [WisdomTree, Inc.](https://hackerone.com/wisdomtree) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 6,500 USD)
+  - Submission state: open
+  - In-scope assets: 6
+  - Out-of-scope assets: 3
+  - Website: https://www.wisdomtree.com
+  - Platform-managed program
+
+  </details>
+- [Wolt](https://hackerone.com/wolt) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 3,500 USD)
+  - Submission state: open
+  - In-scope assets: 12
+  - Out-of-scope assets: 12
+  - Website: https://wolt.com
+  - Platform-managed program
+
+  </details>
+- [WordPoints](https://hackerone.com/wordpoints) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 50 USD)
+  - Submission state: paused
+  - In-scope assets: 2
+  - Out-of-scope assets: 0
+
+  </details>
+- [WordPress](https://hackerone.com/wordpress) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 10 USD)
+  - Submission state: open
+  - In-scope assets: 23
+  - Out-of-scope assets: 10
+  - Website: https://wordpress.org/
+
+  </details>
+- [Worklytics](https://hackerone.com/worklytics)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 1
+  - Out-of-scope assets: 0
+  - Website: http://www.worklytics.co
+
+  </details>
+- [Worldpay](https://hackerone.com/worldpay) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 3
+  - Out-of-scope assets: 0
+  - Website: http://worldpay.com
+  - Platform-managed program
+
+  </details>
+- [WP API](https://hackerone.com/wp-api) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 50 USD)
+  - Submission state: paused
+  - In-scope assets: 0
+  - Out-of-scope assets: 0
+  - Website: http://wp-api.org/
+
+  </details>
+- [Xiaomi](https://hackerone.com/xiaomi) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 50 USD)
+  - Submission state: open
+  - In-scope assets: 66
+  - Out-of-scope assets: 0
+  - Website: http://www.mi.com
+
+  </details>
+- [XP Inc Vulnerability Disclosure](https://hackerone.com/xp_inc_vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 14
+  - Out-of-scope assets: 0
+  - Country: BR (inferred by scraper, unverified)
+  - Website: https://www.xpi.com.br/
+  - Platform-managed program
+
+  </details>
+- [XVIDEOS](https://hackerone.com/xvideos) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 20,000 USD)
+  - Submission state: open
+  - In-scope assets: 5
+  - Out-of-scope assets: 2
+  - Website: https://www.xvideos.com
+  - Platform-managed program
+
+  </details>
+- [Y Combinator](https://hackerone.com/ycombinator) (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: paused
+  - In-scope assets: 6
+  - Out-of-scope assets: 1
+  - Website: http://www.ycombinator.com
+
+  </details>
+- [Yelp](https://hackerone.com/yelp) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 10,000 USD)
+  - Submission state: open
+  - In-scope assets: 8
+  - Out-of-scope assets: 7
+  - Website: https://www.yelp.com
+
+  </details>
+- [Yoti](https://hackerone.com/yoti) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 4,000 USD)
+  - Submission state: open
+  - In-scope assets: 9
+  - Out-of-scope assets: 4
+  - Website: http://www.yoti.com
+
+  </details>
+- [Yuga Labs](https://hackerone.com/yuga_labs) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 10,000 USD)
+  - Submission state: open
+  - In-scope assets: 12
+  - Out-of-scope assets: 0
+  - Website: http://www.yuga.com
+  - Platform-managed program
+
+  </details>
+- [Zabbix](https://hackerone.com/zabbix) 💰 (paused)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 3,000 USD)
+  - Submission state: paused
+  - In-scope assets: 1
+  - Out-of-scope assets: 10
+  - Website: https://zabbix.com
+  - Platform-managed program
+
+  </details>
+- [Zebra VDP](https://hackerone.com/zebra_vdp)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 55
+  - Out-of-scope assets: 29
+  - Website: http://zebra.com
+  - Platform-managed program
+
+  </details>
+- [Zooplus](https://hackerone.com/zooplus) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: paid bounty (up to 5,000 USD)
+  - Submission state: open
+  - In-scope assets: 4
+  - Out-of-scope assets: 34
+  - Country: DE (inferred by scraper, unverified)
+  - Website: http://zooplus.de
+  - Platform-managed program
+
+  </details>
+- [Zurich Insurance](https://hackerone.com/zurich-insurance)
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: VDP only, no monetary bounty listed on platform
+  - Submission state: open
+  - In-scope assets: 43
+  - Out-of-scope assets: 0
+  - Website: http://zurich.com
+  - Platform-managed program
+
+  </details>
 
 ---
 *Auto-generated from [`data/platforms/`](../../data/platforms/) via `vdp-atlas-scraper`. Do not edit manually.*

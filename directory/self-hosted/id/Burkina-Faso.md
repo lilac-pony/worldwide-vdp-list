@@ -4,6 +4,9 @@
 
 **0 VDP & bounty aktif** · **1 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1)
 
+> 💰 Bounty berbayar · 🛡️ *Safe harbor* tertulis · 🏆 Hall of Fame · 📜 Sertifikat · 🏅 Kredit publik · ✉️ Surat apresiasi · 🎁 Suvenir · 🔒 Terbatas/khusus undangan · 📩 Pasif saja
+> *Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia — selalu periksa kebijakan resmi.*
+
 ## Pemerintah pusat (1)
 
 ### Kontak pelaporan pasif (1)
@@ -11,7 +14,15 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**ANSSI-BF / CIRT.BF**](https://anssi.bf/) (FR) - CSIRT/SOC operasional sejak Apr 2025; email insiden dari catatan AFRINIC, verifikasi di situs resmi.
+- [ANSSI-BF / CIRT.BF](https://anssi.bf/) 📩
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Bahasa: FR
+  - Domain: `anssi.bf`
+  - CSIRT/SOC operasional sejak Apr 2025; email insiden dari catatan AFRINIC, verifikasi di situs resmi.
+
+  </details>
 
 ---
 *Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

@@ -4,94 +4,238 @@
 
 **13 VDP & bounty aktif** · **9 kontak pasif** · [Pemerintah pusat (6)](#pemerintah-pusat-6) · [Perusahaan & platform (13)](#perusahaan--platform-13) · [Universitas & institusi (3)](#universitas--institusi-3)
 
+> 💰 Bounty berbayar · 🛡️ *Safe harbor* tertulis · 🏆 Hall of Fame · 📜 Sertifikat · 🏅 Kredit publik · ✉️ Surat apresiasi · 🎁 Suvenir · 🔒 Terbatas/khusus undangan · 📩 Pasif saja
+> *Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia — selalu periksa kebijakan resmi.*
+
 ## Pemerintah pusat (6)
 
-- [**NVDP - National Vulnerability Disclosure Program (BCSI)**](https://bcsi.gov.bd/nvdp/) · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar (likely paid) · EN
-  Portal National Vulnerability Disclosure Program hanya dengan undangan, detail halaman langsung belum terverifikasi. **Batasan:** khusus undangan.
+- [NVDP - National Vulnerability Disclosure Program (BCSI)](https://bcsi.gov.bd/nvdp/) 💰 🔒 khusus undangan
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Imbalan: Bounty berbayar (likely paid)
+  - Bahasa: EN
+  - Domain: `bcsi.gov.bd`
+  - Kanal: portal
+  - Portal National Vulnerability Disclosure Program hanya dengan undangan, detail halaman langsung belum terverifikasi.
+
+  </details>
 
 ### Kontak pelaporan pasif (5)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**BGD e-GOV CIRT incident reporting**](https://cirt.gov.bd/report-incident) (EN/BN) - Formulir insiden daring CIRT Bangladesh Computer Council dengan data pelapor, domain/IP terdampak, unggahan bukti, dan jenis insiden. Tidak ada ketentuan pengungkapan kerentanan, safe harbor, Hall of Fame, atau hadiah.
-- [**gems.gov.bd**](https://gems.gov.bd/.well-known/security.txt) - security.txt pemerintah, baru tercatat; situs pemerintah lain lewat BGD e-GOV CIRT.
-- [**land.gov.bd**](https://land.gov.bd/.well-known/security.txt) (BN/EN) - security.txt kedaluwarsa; tanya dulu.
-- [**ldtax**](https://ldtax.gov.bd/.well-known/security.txt) (BN/EN) - Layanan pajak tanah; kontak Gmail pengembang; temuan pasif saja; data warga; ekstra hati-hati.
-- [**National Cyber Security Agency (NCSA) - Cyber Incident Reporting System (CIRS)**](https://ncsa.gov.bd/) (BN/EN) - Badan Keamanan Siber Nasional (penerus Badan Keamanan Digital) mengoperasikan Sistem Pelaporan Insiden Siber (CIRS) di report.ncsa.gov.bd, yang diluncurkan pada 4 Agustus 2026 untuk melaporkan insiden siber. Ini adalah saluran pelaporan insiden, bukan program pengungkapan kerentanan atau bug bounty. Situs lembaga ini memblokir sebagian jaringan datacenter, tetapi layanan CIRS ditautkan dari beranda resmi NCSA.
+- [BGD e-GOV CIRT incident reporting](https://cirt.gov.bd/report-incident) 📩
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Bahasa: EN/BN
+  - Domain: `cirt.gov.bd`
+  - Kanal: portal
+  - Formulir insiden daring CIRT Bangladesh Computer Council dengan data pelapor, domain/IP terdampak, unggahan bukti, dan jenis insiden. Tidak ada ketentuan pengungkapan kerentanan, safe harbor, Hall of Fame, atau hadiah.
+
+  </details>
+- [gems.gov.bd](https://gems.gov.bd/.well-known/security.txt) 📩
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Domain: `gems.gov.bd`
+  - Kanal: security_txt
+  - security.txt pemerintah, baru tercatat; situs pemerintah lain lewat BGD e-GOV CIRT.
+
+  </details>
+- [land.gov.bd](https://land.gov.bd/.well-known/security.txt) 📩
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Bahasa: BN/EN
+  - Domain: `land.gov.bd`
+  - Kanal: security_txt
+  - security.txt kedaluwarsa; tanya dulu.
+
+  </details>
+- [ldtax](https://ldtax.gov.bd/.well-known/security.txt) 📩
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Bahasa: BN/EN
+  - Domain: `ldtax.gov.bd`
+  - Kanal: security_txt
+  - Layanan pajak tanah; kontak Gmail pengembang; temuan pasif saja; data warga; ekstra hati-hati.
+
+  </details>
+- [National Cyber Security Agency (NCSA) - Cyber Incident Reporting System (CIRS)](https://ncsa.gov.bd/) 📩
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Pengajuan: https://report.ncsa.gov.bd/
+  - Bahasa: BN/EN
+  - Domain: `ncsa.gov.bd`
+  - Kanal: portal
+  - Badan Keamanan Siber Nasional (penerus Badan Keamanan Digital) mengoperasikan Sistem Pelaporan Insiden Siber (CIRS) di report.ncsa.gov.bd, yang diluncurkan pada 4 Agustus 2026 untuk melaporkan insiden siber. Ini adalah saluran pelaporan insiden, bukan program pengungkapan kerentanan atau bug bounty. Situs lembaga ini memblokir sebagian jaringan datacenter, tetapi layanan CIRS ditautkan dari beranda resmi NCSA.
+
+  </details>
 
 ## Perusahaan & platform (13)
 
-- [**AIHR BD**](https://aihrbd.com/vulnerability-disclosure) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame, Ucapan terima kasih · EN
-  HoF + kredit advisory; ack 24 jam; permukaan auth/billing/API multi-tenant.
-  <details><summary>Kutipan safe harbor</summary>
+- [AIHR BD](https://aihrbd.com/vulnerability-disclosure) 🛡️ 🏆 🏅
+  <details>
+  <summary>Informasi tambahan</summary>
 
-  - **Kutipan safe harbor:** "Research conducted in accordance with this policy is considered authorised. We will not pursue or support any legal action related to good-faith research, and we will work to make sure you are not penalised by anti-hacking laws or our Terms of Service for activity that complies with these rules."
-
-  </details>
-
-- [**BangladeshExport.com**](https://bangladeshexport.com/vdp) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
-  Halaman VDP resmi: safe harbor eksplisit (tidak menuntut peneliti itikad baik); ack ≤72 jam, triase & retest; pengakuan publik "Security Testing Helpers" (1 nama sejauh ini: Sh3kaf, lapor 2026-10-14, perbaikan terkonfirmasi 2026-11-05); eksplisit tanpa uang (platform beta)
-  <details><summary>Kutipan safe harbor</summary>
-
-  - **Kutipan safe harbor:** "We will not pursue legal action against researchers who:"
+  - Safe harbor: Eksplisit
+  - Kutipan safe harbor: "Research conducted in accordance with this policy is considered authorised. We will not pursue or support any legal action related to good-faith research, and we will work to make sure you are not penalised by anti-hacking laws or our Terms of Service for activity that complies with these rules."
+  - Pengakuan: Hall of Fame, Ucapan terima kasih
+  - Bahasa: EN
+  - Domain: `aihrbd.com`
+  - Kanal: portal
+  - HoF + kredit advisory; ack 24 jam; permukaan auth/billing/API multi-tenant.
 
   </details>
 
-- [**civic.bd Vulnerability Disclosure Policy**](https://civic.bd/legal/vdp) · `security@civic.bd` · **Safe harbor:** Eksplisit · EN/BN
-  civic.bd dijelaskan sebagai sistem operasi sipil digital nasional yang menangani data pengaduan warga. Cakupan: civic.bd dan *.civic.bd, permukaan terautentikasi maupun tidak; dependensi pihak ketiga dan sistem instansi yang dirutekan dikecualikan. Laporan ke security@civic.bd; target konfirmasi 72 jam. Safe harbor: tidak ada tindakan hukum bagi kepatuhan beriktikad baik. Dilarang mengungkap publik sebelum perbaikan; tidak ada Hall of Fame atau bounty.
-  <details><summary>Kutipan safe harbor</summary>
+- [BangladeshExport.com](https://bangladeshexport.com/vdp) 🛡️ 🏆
+  <details>
+  <summary>Informasi tambahan</summary>
 
-  - **Kutipan safe harbor:** "If you make a good-faith effort to comply with this policy during your research, we will not pursue legal action."
-
-  </details>
-
-- [**GSMTEL Bangladesh**](https://gsmtel.com.bd/) · `support@gsmtel.com.bd` · **Safe harbor:** Eksplisit · EN
-  Laporkan ke support@gsmtel.com.bd dengan subjek '[SECURITY DISCLOSURE]'. Uji hanya dengan akun milik sendiri; dilarang DoS, brute-force, rekayasa sosial, atau scraping massal.
-  <details><summary>Kutipan safe harbor</summary>
-
-  - **Kutipan safe harbor:** "GSMTEL will acknowledge valid reports promptly, investigate and patch confirmed issues on priority, and refrain from legal action against researchers who follow this policy in good faith and allow reasonable remediation time before public disclosure."
+  - Safe harbor: Eksplisit
+  - Kutipan safe harbor: "We will not pursue legal action against researchers who:"
+  - Pengakuan: Hall of Fame
+  - Bahasa: EN
+  - Domain: `bangladeshexport.com`
+  - Kanal: email
+  - Halaman VDP resmi: safe harbor eksplisit (tidak menuntut peneliti itikad baik); ack ≤72 jam, triase & retest; pengakuan publik "Security Testing Helpers" (1 nama sejauh ini: Sh3kaf, lapor 2026-10-14, perbaikan terkonfirmasi 2026-11-05); eksplisit tanpa uang (platform beta)
 
   </details>
 
-- [**MeetPure Bangladesh**](https://meetpure.com.bd/security) · `compliance@meetpure.com.bd` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
-  Halaman keamanan dan security.txt sesuai RFC 9116 dengan kontak petugas kepatuhan. Halaman tersebut menjanjikan tidak ada tindakan hukum terhadap pelapor beritikad baik yang mengikuti panduan dan menawarkan kredit jika pelapor menginginkannya.
-  <details><summary>Kutipan safe harbor</summary>
+- [civic.bd Vulnerability Disclosure Policy](https://civic.bd/legal/vdp) 🛡️
+  <details>
+  <summary>Informasi tambahan</summary>
 
-  - **Kutipan safe harbor:** "We will not pursue legal action against anyone who reports a vulnerability in good faith and follows these guidelines."
-
-  </details>
-
-- [**Oi Technologies**](https://oitech.com.bd/vulnerability-disclosure-program/) · `support@oitech.com.bd` · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame, Suvenir, Sertifikat, Surat apresiasi · **Imbalan:** Suvenir / poin (Tidak ada bug bounty berbayar. Laporan yang memenuhi syarat dapat memperoleh pengakuan Hall of Fame, swag Oi, serta sertifikat atau surat penghargaan.) · EN
-  VDP yang diterbitkan sendiri dengan formulir laporan, kontak email, dan safe harbor eksplisit. Tidak ada imbalan uang, tetapi pengakuan mencakup Hall of Fame, swag, serta sertifikat atau surat penghargaan.
-  <details><summary>Kutipan safe harbor</summary>
-
-  - **Kutipan safe harbor:** "If you report a vulnerability to us in line with this Policy, we will not take legal action against you or ask law enforcement to investigate you, provided that you: Follow the guidelines in this Policy."
+  - Kontak: `security@civic.bd`
+  - Safe harbor: Eksplisit
+  - Kutipan safe harbor: "If you make a good-faith effort to comply with this policy during your research, we will not pursue legal action."
+  - Bahasa: EN/BN
+  - Domain: `civic.bd`
+  - Kanal: email
+  - civic.bd dijelaskan sebagai sistem operasi sipil digital nasional yang menangani data pengaduan warga. Cakupan: civic.bd dan *.civic.bd, permukaan terautentikasi maupun tidak; dependensi pihak ketiga dan sistem instansi yang dirutekan dikecualikan. Laporan ke security@civic.bd; target konfirmasi 72 jam. Safe harbor: tidak ada tindakan hukum bagi kepatuhan beriktikad baik. Dilarang mengungkap publik sebelum perbaikan; tidak ada Hall of Fame atau bounty.
 
   </details>
 
-- [**Pathao**](https://pathao.com/np/bug-bounty/) · `security@pathao.com` · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
-  Pathao adalah platform ride-sharing dan pengiriman asal Bangladesh dengan halaman bug bounty.
+- [GSMTEL Bangladesh](https://gsmtel.com.bd/) 🛡️
+  <details>
+  <summary>Informasi tambahan</summary>
 
-- [**ShopUp**](https://shopup.com.bd/web/vulnerability-disclosure-policy) · `security@shopup.org` · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · **Imbalan:** Suvenir / poin · EN
-  Hall of Fame + swag sesekali, eksplisit tanpa uang; konfirmasi safe harbor tertulis dulu (risiko DSA/CSA Bangladesh); akui ≤5 hari kerja; pemindai otomatis dilarang; disclosure publik dilarang.
-
-- [**SOHUB Connect (Solution Hub Technologies)**](https://connect.sohub.com.bd/security) · `security@sohub.com.bd` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN/BN
-  Halaman keamanan dan security.txt sesuai RFC 9116 dengan kontak keamanan khusus. Halaman tersebut menyatakan bahwa riset dengan itikad baik tidak akan dituntut secara hukum dan menawarkan pengakuan publik dengan persetujuan peneliti.
-  <details><summary>Kutipan safe harbor</summary>
-
-  - **Kutipan safe harbor:** "We do not pursue legal action against good-faith security research"
+  - Kontak: `support@gsmtel.com.bd`
+  - Kebijakan: https://gsmtel.com.bd/security-disclosure
+  - Safe harbor: Eksplisit
+  - Kutipan safe harbor: "GSMTEL will acknowledge valid reports promptly, investigate and patch confirmed issues on priority, and refrain from legal action against researchers who follow this policy in good faith and allow reasonable remediation time before public disclosure."
+  - Bahasa: EN
+  - Domain: `gsmtel.com.bd`
+  - Kanal: email
+  - Laporkan ke support@gsmtel.com.bd dengan subjek '[SECURITY DISCLOSURE]'. Uji hanya dengan akun milik sendiri; dilarang DoS, brute-force, rekayasa sosial, atau scraping massal.
 
   </details>
 
-- [**Ucare**](https://ucare.com.bd/) · `it-security@ucare.com` · **Safe harbor:** Tidak ada · **Pengakuan:** Sertifikat · EN
-  Tidak ada hadiah uang, tetapi sertifikat penghargaan ditawarkan; daftar Kontributor dipublikasikan. Tidak ada pernyataan safe harbor eksplisit.
+- [MeetPure Bangladesh](https://meetpure.com.bd/security) 🛡️ 🏅
+  <details>
+  <summary>Informasi tambahan</summary>
 
-- [**ZeroDay Test**](https://www.zerodaytest.com/contact) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
-  Hall of Fame global; "we will not take any legal action" untuk laporan sesuai kebijakan; cakupan terbatas *.zerodaytest.com; platform baru/niche, kompetisi rendah.
-  <details><summary>Kutipan safe harbor</summary>
+  - Kontak: `compliance@meetpure.com.bd`
+  - security.txt: https://meetpure.com.bd/.well-known/security.txt
+  - Safe harbor: Eksplisit
+  - Kutipan safe harbor: "We will not pursue legal action against anyone who reports a vulnerability in good faith and follows these guidelines."
+  - Pengakuan: Ucapan terima kasih
+  - Bahasa: EN
+  - Domain: `meetpure.com.bd`
+  - Kanal: security_txt, email
+  - Halaman keamanan dan security.txt sesuai RFC 9116 dengan kontak petugas kepatuhan. Halaman tersebut menjanjikan tidak ada tindakan hukum terhadap pelapor beritikad baik yang mengikuti panduan dan menawarkan kredit jika pelapor menginginkannya.
 
-  - **Kutipan safe harbor:** "If you report a bug in accordance with our policy, we will not take any legal action against you."
+  </details>
+
+- [Oi Technologies](https://oitech.com.bd/vulnerability-disclosure-program/) 🛡️ 🏆 🎁 📜 ✉️
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Kontak: `support@oitech.com.bd`
+  - Kebijakan: https://oitech.com.bd/legal/vulnerability-disclosure-policy/
+  - Safe harbor: Eksplisit
+  - Kutipan safe harbor: "If you report a vulnerability to us in line with this Policy, we will not take legal action against you or ask law enforcement to investigate you, provided that you: Follow the guidelines in this Policy."
+  - Pengakuan: Hall of Fame, Suvenir, Sertifikat, Surat apresiasi
+  - Imbalan: Suvenir / poin (Tidak ada bug bounty berbayar. Laporan yang memenuhi syarat dapat memperoleh pengakuan Hall of Fame, swag Oi, serta sertifikat atau surat penghargaan.)
+  - Bahasa: EN
+  - Domain: `oitech.com.bd`
+  - Kanal: form, email
+  - VDP yang diterbitkan sendiri dengan formulir laporan, kontak email, dan safe harbor eksplisit. Tidak ada imbalan uang, tetapi pengakuan mencakup Hall of Fame, swag, serta sertifikat atau surat penghargaan.
+
+  </details>
+
+- [Pathao](https://pathao.com/np/bug-bounty/) 💰
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Kontak: `security@pathao.com`
+  - Imbalan: Bounty berbayar
+  - Domain: `pathao.com`
+  - Kanal: email
+  - Pathao adalah platform ride-sharing dan pengiriman asal Bangladesh dengan halaman bug bounty.
+
+  </details>
+
+- [ShopUp](https://shopup.com.bd/web/vulnerability-disclosure-policy) 🏆 🎁
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Kontak: `security@shopup.org`
+  - Pengakuan: Hall of Fame
+  - Imbalan: Suvenir / poin
+  - Bahasa: EN
+  - Domain: `shopup.com.bd`
+  - Kanal: email
+  - Hall of Fame + swag sesekali, eksplisit tanpa uang; konfirmasi safe harbor tertulis dulu (risiko DSA/CSA Bangladesh); akui ≤5 hari kerja; pemindai otomatis dilarang; disclosure publik dilarang.
+
+  </details>
+
+- [SOHUB Connect (Solution Hub Technologies)](https://connect.sohub.com.bd/security) 🛡️ 🏅
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Kontak: `security@sohub.com.bd`
+  - security.txt: https://connect.sohub.com.bd/.well-known/security.txt
+  - Safe harbor: Eksplisit
+  - Kutipan safe harbor: "We do not pursue legal action against good-faith security research"
+  - Pengakuan: Ucapan terima kasih
+  - Bahasa: EN/BN
+  - Domain: `sohub.com.bd`
+  - Kanal: security_txt, email
+  - Halaman keamanan dan security.txt sesuai RFC 9116 dengan kontak keamanan khusus. Halaman tersebut menyatakan bahwa riset dengan itikad baik tidak akan dituntut secara hukum dan menawarkan pengakuan publik dengan persetujuan peneliti.
+
+  </details>
+
+- [Ucare](https://ucare.com.bd/) 📜
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Kontak: `it-security@ucare.com`
+  - Kebijakan: https://ucare.com.bd/responsible-disclosure
+  - Pengakuan: Sertifikat
+  - Bahasa: EN
+  - Domain: `ucare.com.bd`
+  - Kanal: email
+  - Tidak ada hadiah uang, tetapi sertifikat penghargaan ditawarkan; daftar Kontributor dipublikasikan. Tidak ada pernyataan safe harbor eksplisit.
+
+  </details>
+
+- [ZeroDay Test](https://www.zerodaytest.com/contact) 🛡️ 🏆
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Safe harbor: Eksplisit
+  - Kutipan safe harbor: "If you report a bug in accordance with our policy, we will not take any legal action against you."
+  - Pengakuan: Hall of Fame
+  - Bahasa: EN
+  - Domain: `zerodaytest.com`
+  - Kanal: form
+  - Hall of Fame global; "we will not take any legal action" untuk laporan sesuai kebijakan; cakupan terbatas *.zerodaytest.com; platform baru/niche, kompetisi rendah.
 
   </details>
 
@@ -100,16 +244,45 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**Grameenphone**](https://www.grameenphone.com/.well-known/security.txt) (`informationsecurity@grameenphone.com`, EN) - security.txt sesuai RFC 9116 dengan kontak keamanan informasi khusus. Tanggal Expires (2025-12-29) sudah lewat sehingga berkas ini kedaluwarsa, tetapi masih disajikan secara aktif.
-- [**SYSSOLUTION**](https://syssolution.com.bd/) (`security@syssolution.net`, EN) - Kebijakan keamanan mencakup bagian pengungkapan bertanggung jawab: laporan dikonfirmasi dalam 2 hari kerja dan dikoordinasikan. Tidak ada bug bounty berbayar.
+- [Grameenphone](https://www.grameenphone.com/.well-known/security.txt) 📩
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Kontak: `informationsecurity@grameenphone.com`
+  - Bahasa: EN
+  - Domain: `grameenphone.com`
+  - Kanal: security_txt, email
+  - security.txt sesuai RFC 9116 dengan kontak keamanan informasi khusus. Tanggal Expires (2025-12-29) sudah lewat sehingga berkas ini kedaluwarsa, tetapi masih disajikan secara aktif.
+
+  </details>
+- [SYSSOLUTION](https://syssolution.com.bd/) 📩
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Kontak: `security@syssolution.net`
+  - Kebijakan: https://syssolution.com.bd/security-policy
+  - Bahasa: EN
+  - Domain: `syssolution.com.bd`
+  - Kanal: email
+  - Kebijakan keamanan mencakup bagian pengungkapan bertanggung jawab: laporan dikonfirmasi dalam 2 hari kerja dan dikoordinasikan. Tidak ada bug bounty berbayar.
+
+  </details>
 
 ## Universitas & institusi (3)
 
-- [**NUSAIFA IT**](https://nusaifait.edu.bd/) · `info.nusaifaitbd@gmail.com` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
-  Kirim email dengan subjek SECURITY; kredit diberikan kepada pelapor yang ingin disebutkan namanya. Jangan mengakses atau menghapus data institusi.
-  <details><summary>Kutipan safe harbor</summary>
+- [NUSAIFA IT](https://nusaifait.edu.bd/) 🛡️ 🏅
+  <details>
+  <summary>Informasi tambahan</summary>
 
-  - **Kutipan safe harbor:** "We will not pursue legal action against good-faith security research"
+  - Kontak: `info.nusaifaitbd@gmail.com`
+  - Kebijakan: https://nusaifait.edu.bd/security.html
+  - Safe harbor: Eksplisit
+  - Kutipan safe harbor: "We will not pursue legal action against good-faith security research"
+  - Pengakuan: Ucapan terima kasih
+  - Bahasa: EN
+  - Domain: `nusaifait.edu.bd`
+  - Kanal: email
+  - Kirim email dengan subjek SECURITY; kredit diberikan kepada pelapor yang ingin disebutkan namanya. Jangan mengakses atau menghapus data institusi.
 
   </details>
 
@@ -118,8 +291,29 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**Bangladesh University**](https://bu.edu.bd/) (`security@bu.edu.bd`, BN/EN) - security.txt institusional dari Bangladesh University (Dhaka) dengan kotak surat keamanan khusus, bahasa Bengali dan Inggris sebagai bahasa pilihan, serta masa berlaku 2027. Tidak ada kebijakan yang ditautkan, sehingga ketentuan safe harbor dan imbalan tidak dipublikasikan.
-- [**North South University**](https://northsouth.edu/.well-known/security.txt) (`infosec.it@northsouth.edu`, EN) - security.txt sesuai RFC 9116 dipublikasikan di /.well-known/security.txt dengan kontak infosec khusus; tidak ada teks kebijakan, safe harbor, atau imbalan yang dipublikasikan.
+- [Bangladesh University](https://bu.edu.bd/) 📩
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Kontak: `security@bu.edu.bd`
+  - security.txt: https://bu.edu.bd/.well-known/security.txt
+  - Bahasa: BN/EN
+  - Domain: `bu.edu.bd`
+  - Kanal: email, security_txt
+  - security.txt institusional dari Bangladesh University (Dhaka) dengan kotak surat keamanan khusus, bahasa Bengali dan Inggris sebagai bahasa pilihan, serta masa berlaku 2027. Tidak ada kebijakan yang ditautkan, sehingga ketentuan safe harbor dan imbalan tidak dipublikasikan.
+
+  </details>
+- [North South University](https://northsouth.edu/.well-known/security.txt) 📩
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Kontak: `infosec.it@northsouth.edu`
+  - Bahasa: EN
+  - Domain: `northsouth.edu`
+  - Kanal: security_txt, email
+  - security.txt sesuai RFC 9116 dipublikasikan di /.well-known/security.txt dengan kontak infosec khusus; tidak ada teks kebijakan, safe harbor, atau imbalan yang dipublikasikan.
+
+  </details>
 
 ---
 *Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

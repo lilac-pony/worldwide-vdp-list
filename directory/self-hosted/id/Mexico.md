@@ -4,6 +4,9 @@
 
 **2 VDP & bounty aktif** · **6 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (3)](#perusahaan--platform-3) · [Universitas & institusi (4)](#universitas--institusi-4)
 
+> 💰 Bounty berbayar · 🛡️ *Safe harbor* tertulis · 🏆 Hall of Fame · 📜 Sertifikat · 🏅 Kredit publik · ✉️ Surat apresiasi · 🎁 Suvenir · 🔒 Terbatas/khusus undangan · 📩 Pasif saja
+> *Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia — selalu periksa kebijakan resmi.*
+
 ## Pemerintah pusat (1)
 
 ### Kontak pelaporan pasif (1)
@@ -11,18 +14,42 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**CERT-MX**](https://www.gob.mx/gncertmx) (`cert-mx@gn.gob.mx`, ES) - Tanpa pengakuan dijanjikan; cert-mx@gn.gob.mx (satu sumber menulis cert-mx@gn.cert.gob.mx; konfirmasi langsung), hotline 088, hanya eskalasi insiden.
+- [CERT-MX](https://www.gob.mx/gncertmx) 📩
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Kontak: `cert-mx@gn.gob.mx`
+  - Bahasa: ES
+  - Domain: `gob.mx`
+  - Kanal: email
+  - Tanpa pengakuan dijanjikan; cert-mx@gn.gob.mx (satu sumber menulis cert-mx@gn.cert.gob.mx; konfirmasi langsung), hotline 088, hanya eskalasi insiden.
+
+  </details>
 
 ## Perusahaan & platform (3)
 
-- [**ENSEP (Escuela Normal Superior del Estado de Puebla): Responsible Vulnerability Disclosure**](https://ensep.edu.mx/seguridad) · **Safe harbor:** Tidak ada · ES
-  Undangan pengungkapan bertanggung jawab yang eksplisit untuk portal institusi. Laporan harus memuat alamat terdampak, deskripsi, langkah reproduksi minimal, perkiraan dampak, bukti tanpa kata sandi/data pribadi, dan kontak. Tidak ada hadiah, pengakuan, atau safe harbor hukum. VDP eksplisit yang langka di pendidikan publik Meksiko.
+- [ENSEP (Escuela Normal Superior del Estado de Puebla): Responsible Vulnerability Disclosure](https://ensep.edu.mx/seguridad)
+  <details>
+  <summary>Informasi tambahan</summary>
 
-- [**Primero Seguros**](https://portal.primeroseguros.com/politicas_vdp.php) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · ES/EN
-  Hall of Fame (4 nama); konfirmasi scope aset via email dulu.
-  <details><summary>Kutipan safe harbor</summary>
+  - Bahasa: ES
+  - Domain: `ensep.edu.mx`
+  - Kanal: email
+  - Undangan pengungkapan bertanggung jawab yang eksplisit untuk portal institusi. Laporan harus memuat alamat terdampak, deskripsi, langkah reproduksi minimal, perkiraan dampak, bukti tanpa kata sandi/data pribadi, dan kontak. Tidak ada hadiah, pengakuan, atau safe harbor hukum. VDP eksplisit yang langka di pendidikan publik Meksiko.
 
-  - **Kutipan safe harbor:** "By complying with this Policy, we will consider your research to be authorized, we will work with you to understand and resolve the issue, and AmTrust will not recommend or pursue legal action directly related to your research."
+  </details>
+
+- [Primero Seguros](https://portal.primeroseguros.com/politicas_vdp.php) 🛡️ 🏆
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Safe harbor: Eksplisit
+  - Kutipan safe harbor: "By complying with this Policy, we will consider your research to be authorized, we will work with you to understand and resolve the issue, and AmTrust will not recommend or pursue legal action directly related to your research."
+  - Pengakuan: Hall of Fame
+  - Bahasa: ES/EN
+  - Domain: `portal.primeroseguros.com`
+  - Kanal: email
+  - Hall of Fame (4 nama); konfirmasi scope aset via email dulu.
 
   </details>
 
@@ -31,7 +58,16 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**Kueski**](https://preguntas.frecuentes.kueski.com/hc/es/articles/12325021431323-Programa-de-Divulgaci%C3%B3n-Coordinada-de-Vulnerabilidades) (ES) - Program disclosure terkoordinasi resmi, halaman publik minimal; email minta aturan program + otorisasi dulu.
+- [Kueski](https://preguntas.frecuentes.kueski.com/hc/es/articles/12325021431323-Programa-de-Divulgaci%C3%B3n-Coordinada-de-Vulnerabilidades) 📩
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Bahasa: ES
+  - Domain: `preguntas.frecuentes.kueski.com`
+  - Kanal: email
+  - Program disclosure terkoordinasi resmi, halaman publik minimal; email minta aturan program + otorisasi dulu.
+
+  </details>
 
 ## Universitas & institusi (4)
 
@@ -40,10 +76,53 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**CSIRT-CUDI (Corporación Universitaria para el Desarrollo de Internet)**](https://csirt.cudi.edu.mx/) (`csirt@cudi.edu.mx`, ES/EN) - CSIRT sektoral jaringan riset dan pendidikan nasional Meksiko (RNIE) yang melayani institusi pendidikan tinggi dan riset anggota CUDI. Profil RFC 2350 dan halaman kontak mencantumkan csirt@cudi.edu.mx untuk laporan kerentanan dan insiden. Tidak ada safe harbor, hadiah, atau pengakuan yang dinyatakan.
-- [**CSIRT-UADY (Universidad Autónoma de Yucatán)**](https://cgtic.uady.mx/csirt-uady/RFC2350) (`csirt@correo.uady.mx`, ES/EN) - CSIRT-UADY adalah tim tanggap insiden keamanan siber Universitas Autónoma de Yucatán. Profil RFC 2350 mereka mencantumkan csirt@correo.uady.mx untuk laporan insiden dan seguridad@correo.uady.mx untuk informasi umum, disertai kunci PGP. Tidak ada safe harbor, hadiah, atau pengakuan yang dinyatakan.
-- [**UNAM-CERT**](https://www.cert.unam.mx/incidentes) (ES) - "semua laporan ditangani"; izin dulu.
-- [**UV-CSIRT (Universidad Veracruzana)**](https://www.uv.mx/csirt/) (`contactocsirt@uv.mx`, ES/EN) - UV-CSIRT adalah departemen penanganan insiden keamanan siber Universidad Veracruzana. Halaman pelaporan menyebut layanan ini tersedia bagi "a los usuarios de la comunidad universitaria" (pengguna komunitas universitas) untuk melaporkan insiden pada sistem atau layanan TI institusional, melalui email contactocsirt@uv.mx atau formulir web. Profil RFC 2350 menyatakan tim melayani koordinator regional dan pimpinan unit akademik universitas. Tidak ada safe harbor atau hadiah yang dinyatakan. **Batasan:** Layanan pelaporan insiden disebutkan tersedia bagi pengguna komunitas Universidad Veracruzana, dan CSIRT melayani unit akademik universitas tersebut..
+- [CSIRT-CUDI (Corporación Universitaria para el Desarrollo de Internet)](https://csirt.cudi.edu.mx/) 📩
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Kontak: `csirt@cudi.edu.mx`
+  - Kebijakan: https://csirt.cudi.edu.mx/page6.html
+  - Pengajuan: https://csirt.cudi.edu.mx/page3.html
+  - Bahasa: ES/EN
+  - Domain: `cudi.edu.mx`
+  - Kanal: email, cert
+  - CSIRT sektoral jaringan riset dan pendidikan nasional Meksiko (RNIE) yang melayani institusi pendidikan tinggi dan riset anggota CUDI. Profil RFC 2350 dan halaman kontak mencantumkan csirt@cudi.edu.mx untuk laporan kerentanan dan insiden. Tidak ada safe harbor, hadiah, atau pengakuan yang dinyatakan.
+
+  </details>
+- [CSIRT-UADY (Universidad Autónoma de Yucatán)](https://cgtic.uady.mx/csirt-uady/RFC2350) 📩
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Kontak: `csirt@correo.uady.mx`
+  - Bahasa: ES/EN
+  - Domain: `uady.mx`
+  - Kanal: email, cert
+  - CSIRT-UADY adalah tim tanggap insiden keamanan siber Universitas Autónoma de Yucatán. Profil RFC 2350 mereka mencantumkan csirt@correo.uady.mx untuk laporan insiden dan seguridad@correo.uady.mx untuk informasi umum, disertai kunci PGP. Tidak ada safe harbor, hadiah, atau pengakuan yang dinyatakan.
+
+  </details>
+- [UNAM-CERT](https://www.cert.unam.mx/incidentes) 📩
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Bahasa: ES
+  - Domain: `cert.unam.mx`
+  - Kanal: portal
+  - "semua laporan ditangani"; izin dulu.
+
+  </details>
+- [UV-CSIRT (Universidad Veracruzana)](https://www.uv.mx/csirt/) 📩 🔒 Layanan pelaporan insiden disebutkan tersedia bagi pengguna komunitas Universidad Veracruzana, dan CSIRT melayani unit akademik universitas tersebut.
+  <details>
+  <summary>Informasi tambahan</summary>
+
+  - Kontak: `contactocsirt@uv.mx`
+  - Kebijakan: https://www.uv.mx/csirt/rfc-2350/
+  - Pengajuan: https://www.uv.mx/csirt/reporta-un-incidente-de-ciberseguridad/
+  - Bahasa: ES/EN
+  - Domain: `uv.mx`
+  - Kanal: email, form, cert
+  - UV-CSIRT adalah departemen penanganan insiden keamanan siber Universidad Veracruzana. Halaman pelaporan menyebut layanan ini tersedia bagi "a los usuarios de la comunidad universitaria" (pengguna komunitas universitas) untuk melaporkan insiden pada sistem atau layanan TI institusional, melalui email contactocsirt@uv.mx atau formulir web. Profil RFC 2350 menyatakan tim melayani koordinator regional dan pimpinan unit akademik universitas. Tidak ada safe harbor atau hadiah yang dinyatakan.
+
+  </details>
 
 ---
 *Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

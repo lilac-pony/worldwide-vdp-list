@@ -4,6 +4,9 @@
 
 **3 active VDPs/bounties** · **4 passive channels** · [National government (3)](#national-government-3) · [Companies & platforms (4)](#companies--platforms-4)
 
+> 💰 Monetary bounty · 🛡️ Safe harbor (as stated) · 🏆 Hall of Fame · 📜 Certificate · 🏅 Public credit · ✉️ Appreciation letter · 🎁 Swag · 🔒 Restricted / invite-only · 📩 Passive only
+> *Absence of an icon does not prove a feature is unavailable — always check the official policy.*
+
 ## National government (3)
 
 ### Passive reporting channels (3)
@@ -11,29 +14,84 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**DarCulture book portal**](https://book.darculture.gov.iq/.well-known/security.txt) (`tech@darculture.gov.iq`, AR) - book.darculture.gov.iq security.txt, contact tech@darculture.gov.iq; small cultural-portal surface; file contents unverified; passive first.
-- [**Ministry of Communications - MOC**](https://moc.gov.iq/security-policy.txt) (`cybersecurity@moc.gov.iq`, EN/AR) - Ministry communications channel; official portal security contact; operational reporting mechanism.
-- [**National CyberSecurity Center (Iraq)**](https://www.ncc.gov.iq/) (`info@ncc.gov.iq`, AR) - Iraq's National CyberSecurity Center was established by law published in the Iraqi Gazette (No. 4847 of 10 November 2025) and handles national cyber incident response, risk management and early warning. It publishes info@ncc.gov.iq and +964 0788 393 9400 as contacts and operates an incident reporting center. No public bounty, recognition program or safe-harbor statement was found.
+- [DarCulture book portal](https://book.darculture.gov.iq/.well-known/security.txt) 📩
+  <details>
+  <summary>Additional information</summary>
 
-## Companies & platforms (4)
+  - Contact: `tech@darculture.gov.iq`
+  - Languages: AR
+  - Domains: `book.darculture.gov.iq`
+  - Channels: email, security_txt
+  - book.darculture.gov.iq security.txt, contact tech@darculture.gov.iq; small cultural-portal surface; file contents unverified; passive first.
 
-- [**DigiFort**](https://digifort.iq/en/legal/responsible-disclosure/) · `sales@digifort.iq` · **Safe harbor:** Explicit · EN/AR
-  DigiFort, a software, AI and cybersecurity company in Baghdad, publishes a responsible disclosure policy for digifort.iq and its subdomains along with an RFC 9116 security.txt. Reports go to sales@digifort.iq with 'Security report' in the subject line. No bounty is paid, and good-faith researchers are promised authorized status and no legal action or authority referral.
-  <details><summary>Safe harbor quote</summary>
+  </details>
+- [Ministry of Communications - MOC](https://moc.gov.iq/security-policy.txt) 📩 🛡️ (partial)
+  <details>
+  <summary>Additional information</summary>
 
-  - **Safe harbor quote:** "If you act in good faith and follow this policy, we will treat your research as authorised, we will not take legal action against you for it, and we will not report it to the authorities."
+  - Contact: `cybersecurity@moc.gov.iq`
+  - Safe harbor: Partial
+  - Languages: EN/AR
+  - Domains: `moc.gov.iq`
+  - Channels: email
+  - Ministry communications channel; official portal security contact; operational reporting mechanism.
+
+  </details>
+- [National CyberSecurity Center (Iraq)](https://www.ncc.gov.iq/) 📩
+  <details>
+  <summary>Additional information</summary>
+
+  - Contact: `info@ncc.gov.iq`
+  - Languages: AR
+  - Domains: `ncc.gov.iq`
+  - Channels: email, cert
+  - Iraq's National CyberSecurity Center was established by law published in the Iraqi Gazette (No. 4847 of 10 November 2025) and handles national cyber incident response, risk management and early warning. It publishes info@ncc.gov.iq and +964 0788 393 9400 as contacts and operates an incident reporting center. No public bounty, recognition program or safe-harbor statement was found.
 
   </details>
 
-- [**Earthlink Iraq**](https://earthlink.iq/en/bug-bounty-program/) · **Safe harbor:** None · **Reward:** Paid bounty ($250-$2,000 by CVSS; discretionary) · EN/IS
-  Iraqi ISP. Scope: RCE, SQLi, unrestricted file-system access, auth/authz bypass, XSS, critical-action CSRF, "any vulnerability affecting users/servers"; DDoS excluded. No SLA and no safe harbor stated.
+## Companies & platforms (4)
 
-- [**Miswag**](https://miswag.com/.well-known/security.txt) · `security@miswag.com` · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · **Reward:** Discretionary reward (No bug bounty program; exceptional critical-severity reports with clear, detailed write-ups may be rewarded at Miswag's discretion.) · EN
-  Miswag, Iraq's largest online store, publishes an RFC 9116 security.txt containing its full vulnerability disclosure policy. Reports go to security@miswag.com or the HackerOne submission form at misw.ag/srt; scope covers *.miswag.com and the Android and iOS apps. There is no bounty program, though exceptional critical reports may be rewarded, and researchers may be acknowledged on a Hall of Fame page. **Restriction:** Reporters must be 18+, participate as individuals, add an X-VDP header, avoid automated scanning, and not disclose publicly before remediation..
-  <details><summary>Policy links</summary>
+- [DigiFort](https://digifort.iq/en/legal/responsible-disclosure/) 🛡️
+  <details>
+  <summary>Additional information</summary>
 
-  - **Safe harbor quote:** "It is clarified that, any vulnerability security testing done in compliance with this Policy will be deemed to be authorized by Miswag"
-  - **Submission URL:** https://misw.ag/srt
+  - Contact: `sales@digifort.iq`
+  - security.txt: https://digifort.iq/.well-known/security.txt
+  - Safe harbor: Explicit
+  - Safe harbor quote: "If you act in good faith and follow this policy, we will treat your research as authorised, we will not take legal action against you for it, and we will not report it to the authorities."
+  - Languages: EN/AR
+  - Domains: `digifort.iq`
+  - Channels: email, security_txt
+  - DigiFort, a software, AI and cybersecurity company in Baghdad, publishes a responsible disclosure policy for digifort.iq and its subdomains along with an RFC 9116 security.txt. Reports go to sales@digifort.iq with 'Security report' in the subject line. No bounty is paid, and good-faith researchers are promised authorized status and no legal action or authority referral.
+
+  </details>
+
+- [Earthlink Iraq](https://earthlink.iq/en/bug-bounty-program/) 💰
+  <details>
+  <summary>Additional information</summary>
+
+  - Reward: Paid bounty ($250-$2,000 by CVSS; discretionary)
+  - Languages: EN/IS
+  - Domains: `earthlink.iq`
+  - Channels: portal
+  - Iraqi ISP. Scope: RCE, SQLi, unrestricted file-system access, auth/authz bypass, XSS, critical-action CSRF, "any vulnerability affecting users/servers"; DDoS excluded. No SLA and no safe harbor stated.
+
+  </details>
+
+- [Miswag](https://miswag.com/.well-known/security.txt) 🛡️ 🏆 🔒 Reporters must be 18+, participate as individuals, add an X-VDP header, avoid automated scanning, and not disclose publicly before remediation.
+  <details>
+  <summary>Additional information</summary>
+
+  - Contact: `security@miswag.com`
+  - Submission: https://misw.ag/srt
+  - Safe harbor: Explicit
+  - Safe harbor quote: "It is clarified that, any vulnerability security testing done in compliance with this Policy will be deemed to be authorized by Miswag"
+  - Recognition: Hall of Fame
+  - Reward: Discretionary reward (No bug bounty program; exceptional critical-severity reports with clear, detailed write-ups may be rewarded at Miswag's discretion.)
+  - Languages: EN
+  - Domains: `miswag.com`
+  - Channels: email, security_txt
+  - Miswag, Iraq's largest online store, publishes an RFC 9116 security.txt containing its full vulnerability disclosure policy. Reports go to security@miswag.com or the HackerOne submission form at misw.ag/srt; scope covers *.miswag.com and the Android and iOS apps. There is no bounty program, though exceptional critical reports may be rewarded, and researchers may be acknowledged on a Hall of Fame page.
 
   </details>
 
@@ -42,7 +100,17 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**Industrial Bank of Iraq**](https://indbk.gov.iq/.well-known/security.txt) (`is@indbk.gov.iq`, AR/EN) - Financial institution security contact; portal vulnerability reporting channel; operational security handling.
+- [Industrial Bank of Iraq](https://indbk.gov.iq/.well-known/security.txt) 📩
+  <details>
+  <summary>Additional information</summary>
+
+  - Contact: `is@indbk.gov.iq`
+  - Languages: AR/EN
+  - Domains: `indbk.gov.iq`
+  - Channels: email, security_txt
+  - Financial institution security contact; portal vulnerability reporting channel; operational security handling.
+
+  </details>
 
 ---
 *Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*
